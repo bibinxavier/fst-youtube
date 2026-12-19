@@ -64,6 +64,25 @@ def _find(page, st):
     raise RuntimeError(f"not found: {t}")
 
 
+CHECK_JS = "() => !!(document.body && document.body.innerText.includes('Checking your browser'))"
+READY_JS = "document.body && document.querySelector('h1') && !document.body.innerText.includes('Checking your browser')"
+
+
+def wait_ready(page, t0, cuts):
+    """If the site's automatic 'Checking your browser' page is showing, wait for it and note the span to cut."""
+    try:
+        showing = page.evaluate(CHECK_JS)
+    except Exception:
+        showing = True  # mid-navigation
+    if not showing:
+        return
+    a = time.time() - t0
+    page.wait_for_function(READY_JS, timeout=30000); page.wait_for_load_state("networkidle"); page.wait_for_timeout(600)
+    try: page.evaluate(OVERLAY_JS)
+    except Exception: pass
+    cuts.append((a - 0.3, time.time() - t0))
+
+
 def smooth_scroll(page, el, block="center"):
     page.evaluate("""([el, block]) => el.scrollIntoView({behavior:'smooth', block})""", [el.element_handle(), block])
     page.wait_for_timeout(1100)
@@ -98,9 +117,10 @@ def record(spec, out_dir, fmt):
         cdp.on("Page.screencastFrame", on_frame)
         cdp.send("Page.startScreencast", {"format": "jpeg", "quality": 88, "maxWidth": size["width"], "maxHeight": size["height"], "everyNthFrame": 1})
         t0 = time.time()
+        cuts = []
         page.goto(spec["url"], wait_until="networkidle")
         # the site shows a short automatic "Checking your browser" wait page first; let it pass by itself
-        page.wait_for_function("document.body && document.querySelector('h1') && !document.body.innerText.includes('Checking your browser')", timeout=30000)
+        page.wait_for_function(READY_JS, timeout=30000)
         page.wait_for_load_state("networkidle"); page.wait_for_timeout(800)
         page.evaluate(OVERLAY_JS)
         page.on("load", lambda: page.evaluate(OVERLAY_JS))
@@ -110,6 +130,7 @@ def record(spec, out_dir, fmt):
             if loc.count(): loc.first.click(); break
         page.wait_for_timeout(600)
         for st in spec["steps"]:
+            wait_ready(page, t0, cuts)
             marks.append(round(time.time() - t0, 3))
             do = st["do"]
             if do == "wait":
@@ -128,6 +149,7 @@ def record(spec, out_dir, fmt):
                     if pick is None: raise RuntimeError(f"option {st['value']!r} not in {opts}")
                     el.select_option(label=pick)
                 page.wait_for_timeout(int(st.get("after", 900)))
+                wait_ready(page, t0, cuts)
             elif do == "scroll":
                 page.evaluate("() => (window.__fst && window.__fst.hl(null))")
                 smooth_scroll(page, el, st.get("block", "start")); page.wait_for_timeout(int(st.get("after", 500)))
@@ -154,6 +176,16 @@ def record(spec, out_dir, fmt):
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", os.path.join(out_dir, "clip.mp4")], check=True)
     shutil.rmtree(vdir, ignore_errors=True)
     marks = [round(m - lead, 3) for m in marks]
+    cuts = [(max(0, a - lead), b - lead) for a, b in cuts if b - lead > 0]
+    if cuts:
+        clip = os.path.join(out_dir, "clip.mp4"); tmp = clip + ".tmp.mp4"
+        expr = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in cuts)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-vf", f"select='not({expr})',setpts=N/30/TB",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", tmp], check=True)
+        os.replace(tmp, clip)
+        shift = lambda m: m - sum(min(b, m) - a for a, b in cuts if a < m)
+        marks = [round(shift(m), 3) for m in marks]
+    json.dump({"cuts": cuts}, open(os.path.join(out_dir, "cuts.json"), "w"))
     json.dump({"marks": marks, "size": size}, open(os.path.join(out_dir, "marks.json"), "w"))
     return marks
 

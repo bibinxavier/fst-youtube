@@ -36,7 +36,10 @@ def main(script_path, video):
         ch = chapters(meta)
         desc = yt["description"]
         block = "Chapters\n" + "\n".join(ch)
-        desc = re.sub(r"Chapters\n(.*?)(\n\n|$)", block + r"\2", desc, flags=re.S) if "Chapters" in desc else desc.rstrip() + "\n\n" + block
+        if "Chapters" in desc:  # replace the "Chapters" line and any old timestamp lines under it, keep everything else
+            desc = re.sub(r"Chapters[^\n]*(\n(\d+:\d\d)[^\n]*)*", lambda m: block, desc, count=1)
+        else:
+            desc = desc.rstrip() + "\n\n" + block
         yt["description"] = desc
     tmp = tempfile.mkdtemp()
     open(os.path.join(tmp, "d.txt"), "w").write(yt["description"])

@@ -1,6 +1,6 @@
 ---
 name: fst-youtube-channel
-description: Runs the FreeStatisticalTools YouTube channel each day - researches a topic, writes and renders one narrated tutorial and one Short with live screen recordings of freestatisticaltools.com, SEO metadata and thumbnails, then queues them with cross-posts to Instagram, Facebook, LinkedIn, X and Threads behind a review window. Use for the daily video run or any FST YouTube production task.
+description: Runs the FreeStatisticalTools YouTube channel each day - researches a topic, writes and renders one narrated tutorial and one Short with live screen recordings of freestatisticaltools.com, SEO metadata and thumbnails, then uploads them to YouTube on a scheduled go-live time (review window) and cross-posts public videos to Instagram, Facebook, LinkedIn, X and Threads. Use for the daily video run or any FST YouTube production task.
 ---
 
 # FreeStatisticalTools daily video run
@@ -65,28 +65,43 @@ python3 seo_pack.py scripts/<short>.json out/short.mp4
 ```
 
 Then look before you queue anything:
+- The recorder cuts the site's "Checking your browser" wait page automatically (see cuts.json next to each recording);
+  still confirm no frame shows it.
 - Frames every ~10 s of both videos (`ffmpeg -ss T -i out/x.mp4 -frames:v 1 f.png`, view them): no overflowing text,
   highlights on the right rows, captions readable, numbers match the tool.
 - Thumbnails: view all three, pick the strongest one that is readable at phone size and honest.
 - Fix every `--` line seo_pack prints (title length, keywords, chapters, tags) and re-run until clean.
 - The Short must be under 3 minutes and vertical; the tutorial between 2 and 6 minutes.
 
-## 5. Queue with the review window (never publish immediately)
+## 5. Upload with the review window (never publish immediately)
 
-Through Composio `upload_post_mcp` (Upload-Post): stage each file with `create_media_upload`, PUT the bytes to the
-returned upload URL from the shell, `complete_media_upload`, then one upload call per video with a `scheduledDate`:
-- Short: today 13:00 Asia/Kolkata. Tutorial: today 18:30 Asia/Kolkata (8:00 AM US Eastern).
-- Platforms: youtube, instagram (Reels), facebook (Page), linkedin, x, threads. YouTube title/description/tags/
-  thumbnail from `*.youtube.json`; for the others write a native caption: Instagram/Threads 1-3 lines + "link in bio",
-  LinkedIn 3-5 lines aimed at researchers with the tool URL, X under 280 characters with the tool URL.
-  Facebook: tutorial as a Page video, Short as a Reel.
-- If staging fails because a host is blocked, stop and report the host name to Bibin; do not try other routes.
+Files reach YouTube like this (this workspace cannot reach Composio storage directly):
+1. Push the day's files to the `media` branch of github.com/bibinxavier/fst-youtube as a fresh orphan commit
+   (force-push, so old videos do not pile up): `today/<tutorial>.mp4`, `today/<short>.mp4`, `today/thumb.jpg`.
+2. In COMPOSIO_REMOTE_WORKBENCH: download each file from
+   `https://raw.githubusercontent.com/bibinxavier/fst-youtube/media/today/<file>` and stage it with `upload_local_file`
+   (gives an `s3key`). Check the downloaded size equals the local size.
+3. Upload with **YOUTUBE_MULTIPART_UPLOAD_VIDEO** (privacyStatus "private"). Do NOT use YOUTUBE_UPLOAD_VIDEO: its uploads
+   ended in "Processing abandoned". Upload the tutorial first, then the Short with the tutorial's link in its description.
+4. Set the go-live time with `proxy_execute("PUT", "https://www.googleapis.com/youtube/v3/videos", "youtube",
+   query_params={"part": "status"}, body={"id": ID, "status": {"privacyStatus": "private", "publishAt": ISO_UTC,
+   "selfDeclaredMadeForKids": False, "embeddable": True, "license": "youtube"}})`.
+   Short: 13:00 Asia/Kolkata (07:30Z). Tutorial: 18:30 Asia/Kolkata (13:00Z).
+5. Thumbnail: YOUTUBE_UPDATE_THUMBNAIL with the raw GitHub URL of thumb.jpg (needs the channel phone-verified;
+   if refused, say so in the report and carry on).
+6. After 2 minutes, YOUTUBE_LIST_CHANNEL_VIDEOS (mine=true): both videos must show their title and thumbnails.
+   "Deleted video" means processing failed: re-upload once with the multipart tool, then report.
+
+Cross-posting (Instagram Reels, Facebook Page, LinkedIn, X, Threads) runs in the evening task, only for videos that are
+public on YouTube by then, so stopping a video on YouTube also stops its cross-posts. Use the Composio toolkit for each
+platform with the staged file URL; captions: Instagram/Threads 1-3 lines + "link in bio", LinkedIn 3-5 lines for
+researchers with the tool URL, X under 280 characters with the tool URL. Skip any platform that is not connected.
 
 ## 6. Report
 
 Send Bibin one message (push notification) with: the two titles, the thumbnail chosen, the go-live times, each
 platform caption, anything odd found on the tool page, and: "To stop or edit anything before it goes live, open
-app.upload-post.com > Scheduled."
+YouTube Studio > Content: set the video to Private (remove the schedule) or delete it."
 
 Never: publish without a scheduled review window, invent numbers, use other creators' footage or words, post the same
 caption twice, or change account settings.
