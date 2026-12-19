@@ -22,6 +22,7 @@ C = {"bg": (11, 17, 32), "panel": (27, 38, 59), "text": (241, 245, 249), "muted"
      "accent": (45, 212, 191), "accent2": (251, 191, 36), "pink": (244, 114, 182), "line": (51, 65, 85)}
 SITE = "freestatisticaltools.com"
 FPS = 30
+COVER_SECS = 0.6  # Shorts: first frames show the designed cover
 SR = 24000
 _fc = {}
 
@@ -438,6 +439,9 @@ def render(spec, out, voice_name):
                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out],
                           stdin=subprocess.PIPE)
     nf = int(total * FPS)
+    cover = None
+    if spec.get("cover_image") and os.path.exists(spec["cover_image"]):
+        cover = Image.open(spec["cover_image"]).convert("RGBA").resize((cv.W, cv.H), Image.LANCZOS)
     for S in scenes:
         S.cache = Image.new("RGBA", (cv.W, cv.H), (0, 0, 0, 0)); S.baked = set()
     for fi in range(nf):
@@ -474,12 +478,16 @@ def render(spec, out, voice_name):
                 else:
                     e.draw(d, layer, t)
         frame.alpha_composite(layer)
+        if T < COVER_SECS and cover is not None:  # Shorts open on the designed cover
+            frame = cover.copy()
         d = ImageDraw.Draw(frame)
-        caption_layer(cv, d, t, S.lines, pill=S.sc["type"] == "screen")
+        if not (T < COVER_SECS and cover is not None):
+            caption_layer(cv, d, t, S.lines, pill=S.sc["type"] == "screen")
         # progress bar + scene fades
         d.rectangle([0, 0, int(cv.W * T / total), 10], fill=C["accent"])
         fr = frame.convert("RGB")
         fade = min(1, t / 0.25, (S.dur - t) / 0.25) if S is not scenes[0] or t > 0.25 else min(1, t / 0.25)
+        if T < COVER_SECS and cover is not None: fade = 1
         if fade < 1: fr = Image.blend(Image.new("RGB", fr.size, C["bg"]), fr, max(0, fade))
         ff.stdin.write(fr.tobytes())
     ff.stdin.close(); ff.wait(); os.remove(wav)

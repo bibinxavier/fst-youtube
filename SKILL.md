@@ -54,11 +54,15 @@ Rules:
 
 ## 4. Render and check
 
+Covers come first, because the Short opens on its cover (set `"cover_image": "out/thumbs/thumb_S_short_vertical.jpg"`
+in the Short's script). The Short's script needs its own `thumbnail` block (same fields) or reuse the tutorial's.
+
 ```bash
 cd pipeline
+python3 thumbs_fst.py scripts/<tutorial>.json out/thumbs      # A/B/C 16:9 covers for the tutorial
+python3 thumbs_fst.py scripts/<short>.json out/thumbs_short   # S = 9:16 cover for the Short
 python3 render2.py scripts/<tutorial>.json out/tutorial.mp4
 python3 render2.py scripts/<short>.json out/short.mp4
-python3 thumbs_fst.py scripts/<tutorial>.json out/thumbs
 python3 seo_pack.py scripts/<tutorial>.json out/tutorial.mp4
 python3 seo_pack.py scripts/<short>.json out/short.mp4
 ```
@@ -86,8 +90,9 @@ Files reach YouTube like this (this workspace cannot reach Composio storage dire
    query_params={"part": "status"}, body={"id": ID, "status": {"privacyStatus": "private", "publishAt": ISO_UTC,
    "selfDeclaredMadeForKids": False, "embeddable": True, "license": "youtube"}})`.
    Short: 13:00 Asia/Kolkata (07:30Z). Tutorial: 18:30 Asia/Kolkata (13:00Z).
-5. Thumbnail: YOUTUBE_UPDATE_THUMBNAIL with the raw GitHub URL of thumb.jpg (needs the channel phone-verified;
-   if refused, say so in the report and carry on).
+5. Covers, for BOTH videos: YOUTUBE_UPDATE_THUMBNAIL with the raw GitHub URL of the chosen 16:9 cover (tutorial) and of
+   `thumb_S_short_vertical.jpg` (Short). Push both covers to the media branch with the videos. If refused (channel not
+   phone-verified), say so in the report and carry on; the Short still shows its cover as its opening frame.
 6. After 2 minutes, YOUTUBE_LIST_CHANNEL_VIDEOS (mine=true): both videos must show their title and thumbnails.
    "Deleted video" means processing failed: re-upload once with the multipart tool, then report.
 

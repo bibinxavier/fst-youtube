@@ -221,8 +221,52 @@ def layout_chart(spec):
     sticker(im, xy=(1010, 30)); site(im); return im
 
 
+def layout_short(spec):
+    """Vertical 1080x1920 cover for Shorts: test tag, big hook, result card, mascot."""
+    global W, H
+    W0, H0 = W, H; W, H = 1080 * S, 1920 * S
+    try:
+        acc = CAT.get(spec.get("category"), CAT["Compare means"]); im = stage(acc); d = ImageDraw.Draw(im)
+        name = spec["test"].upper(); f = fit(d, name, 900, 76); tw = d.textlength(name, font=f)
+        tag = Image.new("RGBA", (int(tw + 80 * S), int(f.size + 50 * S)), (0, 0, 0, 0)); td = ImageDraw.Draw(tag)
+        td.rounded_rectangle([0, 0, tag.width - 1, tag.height - 1], 22 * S, fill=WHITE)
+        td.rounded_rectangle([0, 0, 18 * S, tag.height - 1], 9 * S, fill=acc); td.text((44 * S, 22 * S), name, font=f, fill=INK)
+        shadow(im, tag, ((W - tag.width) // 2, 150 * S), blur=10, off=(6, 8))
+        words = spec["hook"].split(); lines, cur = [], ""
+        for w_ in words:
+            t = (cur + " " + w_).strip()
+            if cur and d.textlength(t, font=F(170)) > 960 * S: lines.append(cur); cur = w_
+            else: cur = t
+        lines.append(cur); y = 330 * S
+        for i, ln in enumerate(lines[:3]):
+            ff = fit(d, ln, 960, 190)
+            txt = Image.new("RGBA", (int(d.textlength(ln, font=ff) + 60 * S), int(ff.size * 1.3)), (0, 0, 0, 0))
+            ImageDraw.Draw(txt).text((20 * S, 0), ln, font=ff, fill=YEL if i == len(lines) - 1 else WHITE, stroke_width=13 * S, stroke_fill=BLACK)
+            shadow(im, txt, ((W - txt.width) // 2, y), blur=8, off=(8, 10), a=200); y += int(ff.size * 1.02)
+        if spec.get("number"):
+            card = Image.new("RGBA", P(760, 470), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
+            cd.rounded_rectangle([0, 0, card.width - 1, card.height - 1], 44 * S, fill=WHITE)
+            cd.text(P(380, 80), spec.get("number_label", "Result"), font=F(54, "b"), fill=(100, 116, 139), anchor="mm")
+            nf = fit(cd, spec["number"], 680, 200); cd.text(P(380, 240), spec["number"], font=nf, fill=INK, anchor="mm")
+            if spec.get("verdict"):
+                vf = F(52, "b"); vw = cd.textlength(spec["verdict"], font=vf) / S
+                cd.rounded_rectangle(P(380 - vw / 2 - 34, 350, 380 + vw / 2 + 34, 426), 38 * S, fill=(255, 228, 230))
+                cd.text(P(380, 388), spec["verdict"], font=vf, fill=RED, anchor="mm")
+            card = card.rotate(-3, expand=True, resample=Image.BICUBIC)
+            cx = (W - card.width) // 2; cy = y + 70 * S
+            neon_glow(im, card, (cx, cy), acc); shadow(im, card, (cx, cy))
+            d = ImageDraw.Draw(im); scribble_circle(d, (cx / S - 40, cy / S - 30, cx / S + card.width / S + 40, cy / S + card.height / S + 30))
+        m = mascot("shocked", YEL, 380); shadow(im, m, (W - m.width - 40 * S, H - m.height - 150 * S), blur=14)
+        sticker(im, xy=(70, 1610))
+        d = ImageDraw.Draw(im); d.text(P(70, 1800), "freestatisticaltools.com", font=F(40, "b"), fill=(225, 232, 245))
+        return im.convert("RGB").resize((1080, 1920), Image.LANCZOS)
+    finally:
+        W, H = W0, H0
+
+
 def save(im, path):
-    im = im.convert("RGB").resize((1280, 720), Image.LANCZOS); q = 93
+    if im.size != (1080, 1920): im = im.convert("RGB").resize((1280, 720), Image.LANCZOS)
+    im = im.convert("RGB"); q = 93
     while True:
         im.save(path, "JPEG", quality=q)
         if os.path.getsize(path) < 1_900_000 or q < 60: return path
@@ -235,4 +279,5 @@ if __name__ == "__main__":
     if spec.get("number"): made.append(save(layout_result(spec), os.path.join(out, "thumb_A_result.jpg")))
     if spec.get("a") and spec.get("b"): made.append(save(layout_versus(spec), os.path.join(out, "thumb_B_versus.jpg")))
     if spec.get("groups"): made.append(save(layout_chart(spec), os.path.join(out, "thumb_C_chart.jpg")))
+    if spec.get("number"): made.append(save(layout_short(spec), os.path.join(out, "thumb_S_short_vertical.jpg")))
     for m_ in made: print(m_, os.path.getsize(m_) // 1024, "KB")
