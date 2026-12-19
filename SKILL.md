@@ -46,8 +46,10 @@ Rules:
 - `youtube`: title at most 60 characters with the main search phrase first (formulas: `python3 pipeline/vendor/yt-title/titlecheck.py formulas`,
   but only claims the video keeps); description whose first 150 characters contain the 3 `keywords`; a "Chapters" line
   (filled in automatically); 8-15 tags; categoryId "27"; 3 hashtags. The Short's description links the tutorial.
-- `thumbnail` (tutorial only): 2-4 huge words that add to the title, true to the video; fields for the layouts in
-  `pipeline/thumbs_fst.py` (versus a/b, number + number_label, wrong/right).
+- `thumbnail` (tutorial only): `test` (the test name, always shown in the top banner), `category` (from the plan; sets
+  the colour scheme), `hook` (2-4 huge words that add to the title, true to the video), and the visuals: `number` +
+  `number_label` + `verdict` (result card), `a`/`b` (versus), `groups` with mean and CI half-width (chart). Use only
+  numbers from the tool's real output.
 
 ## 4. Render and check
 

@@ -177,14 +177,25 @@
   ],
   "voice": "am_michael",
   "thumbnail": {
-    "headline": "STOP GUESSING",
-    "kicker": "FREE TOOL",
+    "test": "Independent T-Test",
+    "category": "Compare means",
+    "hook": "STUDENT OR WELCH?",
+    "number": "p = .266",
+    "number_label": "Welch t-test",
+    "verdict": "not significant",
     "a": "STUDENT",
     "b": "WELCH",
-    "number": "p = .266",
-    "number_label": "Welch p-value",
-    "wrong": "Guess",
-    "right": "Levene's test",
-    "headline_versus": "WHICH T-TEST?"
+    "groups": [
+      {
+        "name": "Female",
+        "mean": 66.1,
+        "ci": 2.73
+      },
+      {
+        "name": "Male",
+        "mean": 63.25,
+        "ci": 4.37
+      }
+    ]
   }
 }
