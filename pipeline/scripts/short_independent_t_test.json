@@ -2,8 +2,8 @@
   "format": "short",
   "seed": 3,
   "youtube": {
-    "title": "Student or Welch t-test? Check Levene's first #statistics #shorts",
-    "description": "Comparing two separate groups? Run an independent samples t-test free in your browser, no SPSS needed:\nhttps://freestatisticaltools.com/independent-t-test-calculator/\n\nThe tool gives group statistics, Levene's test, Student and Welch rows, Cohen's d and Hedges' g, a CI chart and an APA-style sentence.\n\nNeed help with a thesis or paper analysis? https://freestatisticaltools.com/\n\n#statistics #ttest #research #spss",
+    "title": "Student or Welch t-test? Check This First #shorts",
+    "description": "Student or Welch t test? Use Levene's test to decide which independent t test row to report, in under a minute.\n\nFree tool, no SPSS: https://freestatisticaltools.com/independent-t-test-calculator/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #ttest #research",
     "tags": [
       "independent t test",
       "welch t test",
@@ -13,7 +13,12 @@
       "spss alternative",
       "free statistics calculator"
     ],
-    "categoryId": "27"
+    "categoryId": "27",
+    "keywords": [
+      "welch t test",
+      "levene's test",
+      "independent t test"
+    ]
   },
   "scenes": [
     {
@@ -80,7 +85,8 @@
           },
           {
             "do": "highlight",
-            "text": "Equal variances not assumed (Welch)",
+            "text": "Welch p",
+            "parent": 1,
             "point": false
           },
           {

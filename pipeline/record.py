@@ -72,7 +72,7 @@ def smooth_scroll(page, el, block="center"):
 def cursor_to(page, el):
     b = el.bounding_box()
     x, y = b["x"] + b["width"] * 0.5, b["y"] + b["height"] * 0.5
-    page.evaluate("([x,y]) => window.__fst.move(x,y)", [x, y]); page.wait_for_timeout(950)
+    page.evaluate("([x,y]) => (window.__fst && window.__fst.move(x,y))", [x, y]); page.wait_for_timeout(950)
     return x, y
 
 
@@ -88,6 +88,7 @@ def record(spec, out_dir, fmt):
     with sync_playwright() as p:
         b = p.chromium.launch(channel="chrome", args=["--hide-scrollbars"])
         ctx = b.new_context(viewport=vp, device_scale_factor=dsf, color_scheme=spec.get("theme", "light"))
+        ctx.add_init_script("document.addEventListener('DOMContentLoaded', () => (" + OVERLAY_JS.strip() + ")());")
         page = ctx.new_page()
         # Chrome screencast: full device-pixel frames with timestamps
         frames = []; cdp = ctx.new_cdp_session(page)
@@ -98,7 +99,11 @@ def record(spec, out_dir, fmt):
         cdp.send("Page.startScreencast", {"format": "jpeg", "quality": 88, "maxWidth": size["width"], "maxHeight": size["height"], "everyNthFrame": 1})
         t0 = time.time()
         page.goto(spec["url"], wait_until="networkidle")
+        # the site shows a short automatic "Checking your browser" wait page first; let it pass by itself
+        page.wait_for_function("document.body && document.querySelector('h1') && !document.body.innerText.includes('Checking your browser')", timeout=30000)
+        page.wait_for_load_state("networkidle"); page.wait_for_timeout(800)
         page.evaluate(OVERLAY_JS)
+        page.on("load", lambda: page.evaluate(OVERLAY_JS))
         # dismiss cookie/consent banners politely if present (decline non-essential)
         for txt in ("Decline", "Reject all", "Only necessary"):
             loc = page.get_by_role("button", name=txt)
@@ -111,9 +116,9 @@ def record(spec, out_dir, fmt):
                 page.wait_for_timeout(int(st.get("ms", 1500))); continue
             el = find(page, st)
             if do in ("click", "select"):
-                smooth_scroll(page, el); page.evaluate("() => window.__fst.hl(null)")
+                smooth_scroll(page, el); page.evaluate("() => (window.__fst && window.__fst.hl(null))")
                 x, y = cursor_to(page, el)
-                page.evaluate("([x,y]) => window.__fst.ripple(x,y)", [x, y]); page.wait_for_timeout(150)
+                page.evaluate("([x,y]) => (window.__fst && window.__fst.ripple(x,y))", [x, y]); page.wait_for_timeout(150)
                 if do == "click": el.click()
                 else:
                     opts = el.evaluate("s => [...s.options].map(o => o.label)")
@@ -124,10 +129,10 @@ def record(spec, out_dir, fmt):
                     el.select_option(label=pick)
                 page.wait_for_timeout(int(st.get("after", 900)))
             elif do == "scroll":
-                page.evaluate("() => window.__fst.hl(null)")
+                page.evaluate("() => (window.__fst && window.__fst.hl(null))")
                 smooth_scroll(page, el, st.get("block", "start")); page.wait_for_timeout(int(st.get("after", 500)))
             elif do == "highlight":
-                page.evaluate("(el) => window.__fst.hl(el)", el.element_handle())
+                page.evaluate("(el) => (window.__fst && window.__fst.hl(el))", el.element_handle())
                 smooth_scroll(page, el, st.get("block", "center"))
                 if st.get("point", True): cursor_to(page, el)
                 page.wait_for_timeout(int(st.get("after", 900)))

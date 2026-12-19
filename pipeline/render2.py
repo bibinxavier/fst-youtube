@@ -326,7 +326,7 @@ def fit_clip(clip, marks, lines, scene_dur, box, out):
     """Retime a recording so step k starts on narration line k(+lead); hold or speed up each step."""
     steps = len(marks) - 1; lead = max(0, len(lines) - steps)
     starts = [lines[min(k + lead, len(lines) - 1)][0] for k in range(steps)]
-    segs = [(0.0, marks[0], 0.0, starts[0])]  # page-load part, over the lead lines
+    segs = [(max(0.0, marks[0] - 0.6), marks[0], 0.0, starts[0])]  # loaded page (skip the blank load), over the lead lines
     for k in range(steps):
         tgt_end = starts[k + 1] if k + 1 < steps else scene_dur
         segs.append((marks[k], marks[k + 1], starts[k], tgt_end))
