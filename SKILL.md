@@ -137,6 +137,13 @@ LinkedIn: post ONLY as the company Page(s) listed in pipeline/plan/social.json (
 NEVER as Bibin's personal profile (no urn:li:person author, ever). Post the YouTube link with the caption (LinkedIn
 shows a playable preview). If social.json lists no LinkedIn Page, skip LinkedIn.
 Facebook: post to the Page in social.json, never to a personal timeline.
+Methods that work (tested 2026-12-19):
+- Instagram Reel: INSTAGRAM_POST_IG_USER_MEDIA {ig_user_id: "29819696430994037", media_type: "REELS",
+  video_url: raw GitHub media URL of the mp4, cover_url: raw URL of the cover jpg, caption (write # as %23),
+  share_to_feed: true}, then INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH {creation_id, max_wait_seconds: 160}
+  (video processing takes 45-75 s; one workbench cell per video because of the 180 s limit).
+- Facebook Page video: FACEBOOK_CREATE_VIDEO_POST {page_id, file_url: raw GitHub mp4 URL, title, description,
+  published: true}. Vertical Shorts appear as Facebook Reels; longer videos take a few minutes to appear.
 
 ## 6. Report
 
