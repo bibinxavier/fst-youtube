@@ -13,8 +13,7 @@ Pipeline code is in `pipeline/` next to this file. Copy it to a working folder a
 
 ## 1. Pick today's topic
 
-- History: list what was already published (Upload-Post history via the `upload_post_mcp` toolkit in Composio, or the
-  channel's uploads). The next tool is the first entry in `pipeline/plan/content_plan.json` not yet covered.
+- History: list what was already published (YOUTUBE_LIST_CHANNEL_VIDEOS, mine=true; ignore "Deleted video" entries). The next tool is the first entry in `pipeline/plan/content_plan.json` not yet covered.
 - Demand check (Composio `google_search_console`, last 28 days, page filter = each candidate tool URL): if a tool among
   the next ten has clearly more impressions, take that one instead. Note the top 3 queries for that page: they are the
   real search phrases and become the title, first description line and tags.
