@@ -1,6 +1,11 @@
 {
  "linkedin_pages": [],
- "facebook_pages": [],
+ "facebook_pages": [
+  {
+   "name": "Free Statistical Tools",
+   "id": "171467196883335"
+  }
+ ],
  "instagram": "freestatisticaltools",
  "note": "LinkedIn and Facebook posts go only to these Pages, never to personal profiles."
 }
