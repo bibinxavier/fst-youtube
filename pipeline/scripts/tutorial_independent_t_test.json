@@ -32,7 +32,8 @@
       "say": [
         "Do two separate groups really differ, or is the gap just chance?",
         "In this tutorial, you'll run an independent samples t-test for free in your browser, pick the right row, and report it in APA style."
-      ]
+      ],
+      "chapter": "Why compare two groups?"
     },
     {
       "type": "bullets",
@@ -48,7 +49,25 @@
         "You need one continuous outcome, like an exam score.",
         "And two independent groups, such as treatment and control, or female and male.",
         "If you have three or more groups, use one-way ANOVA instead."
-      ]
+      ],
+      "chapter": "What the independent t-test is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions checklist",
+      "items": [
+        "Independent observations (different people in each group)",
+        "Roughly normal outcome per group, or about 30+ per group (check: Shapiro-Wilk tool)",
+        "Equal variances for Student's version (check: Levene's test; otherwise Welch)"
+      ],
+      "dur": 9,
+      "say": [
+        "Before running it, check three assumptions.",
+        "Each person belongs to only one group, and observations are independent.",
+        "The outcome is roughly normal in each group, or you have about thirty or more per group. The free Shapiro-Wilk tool on the site checks this. If it fails with small samples, use the Mann-Whitney U test instead.",
+        "And Student's version assumes equal variances. Levene's test checks it, and if it fails, use Welch's version."
+      ],
+      "chapter": "Assumptions and how to check them"
     },
     {
       "type": "screen",
@@ -78,13 +97,13 @@
         ]
       },
       "say": [
-        "Let's run it on the live tool.",
+        "Now let's run it on freestatisticaltools dot com. It's free, runs in your browser, needs no login, and your data never leaves your device.",
         "Click load example data, or paste your own columns straight from Excel.",
         "Choose post score as the dependent variable.",
         "Set gender as the grouping variable, so we compare female and male students.",
         "Then click run analysis. Results appear instantly."
       ],
-      "chapter": "Run the test on the free tool"
+      "chapter": "Run it free on freestatisticaltools.com"
     },
     {
       "type": "screen",
@@ -130,7 +149,7 @@
         "The chart shows both group means with ninety-five percent confidence intervals. They overlap, which matches the non-significant result.",
         "And the tool writes your APA sentence. Click copy, and paste it straight into your thesis."
       ],
-      "chapter": "Read the results: Levene, Welch, Cohen's d, APA"
+      "chapter": "Interpret the results and report in APA"
     },
     {
       "type": "bullets",
@@ -145,29 +164,14 @@
         "If Levene's p is above point zero five, either row is fine.",
         "If it's below, you must report Welch.",
         "And when in doubt, report Welch."
-      ]
-    },
-    {
-      "type": "bullets",
-      "heading": "Assumptions checklist",
-      "items": [
-        "Observations are independent",
-        "Outcome roughly normal in each group, or about 30+ per group",
-        "Long format: one outcome column + one group column"
       ],
-      "dur": 9,
-      "say": [
-        "Before you report, check three assumptions.",
-        "Observations must be independent.",
-        "The outcome should be roughly normal in each group, or have about thirty cases per group.",
-        "And your data should be in long format, with one outcome column and one group column."
-      ]
+      "chapter": "Common mistake: Student or Welch?"
     },
     {
       "type": "cta",
       "title": "Try it on your own data",
       "url": "freestatisticaltools.com/independent-t-test-calculator",
-      "subtitle": "Free · runs in your browser · your data never leaves your device",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
       "dur": 6,
       "say": [
         "Try it on your own data at freestatisticaltools dot com.",

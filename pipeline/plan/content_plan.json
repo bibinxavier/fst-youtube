@@ -1,5 +1,26 @@
 {
- "tools": [
+ "about": "Content calendar. Weekday decides the slot; the next not-yet-published item in that slot's list is today's topic (see published.json).",
+ "weekly": {
+  "Mon": "standard",
+  "Tue": "process",
+  "Wed": "standard",
+  "Thu": "sem",
+  "Fri": "standard",
+  "Sat": "deep",
+  "Sun": "standard"
+ },
+ "sem_alternates": [
+  "plssem",
+  "cbsem"
+ ],
+ "lengths": {
+  "standard": "3-5 min",
+  "process": "4-7 min",
+  "plssem": "5-8 min",
+  "cbsem": "5-8 min",
+  "deep": "12-20 min, chapters for every step"
+ },
+ "standard": [
   {
    "name": "Independent Samples T-Test",
    "category": "Compare means",
@@ -41,16 +62,6 @@
    "url": "https://freestatisticaltools.com/correlation-calculator/"
   },
   {
-   "name": "PLS-SEM with fsQCA",
-   "category": "Structural equation modeling",
-   "url": "https://freestatisticaltools.com/pls-sem/"
-  },
-  {
-   "name": "Mediation Analysis",
-   "category": "Correlation and regression",
-   "url": "https://freestatisticaltools.com/mediation-analysis-calculator/"
-  },
-  {
    "name": "Mann-Whitney U",
    "category": "Nonparametric tests",
    "url": "https://freestatisticaltools.com/mann-whitney-u-test-calculator/"
@@ -59,11 +70,6 @@
    "name": "Binary Logistic Regression",
    "category": "Correlation and regression",
    "url": "https://freestatisticaltools.com/logistic-regression-calculator/"
-  },
-  {
-   "name": "Confirmatory Factor Analysis",
-   "category": "Structural equation modeling",
-   "url": "https://freestatisticaltools.com/confirmatory-factor-analysis/"
   },
   {
    "name": "Shapiro-Wilk Normality Test",
@@ -81,11 +87,6 @@
    "url": "https://freestatisticaltools.com/descriptive-statistics-calculator/"
   },
   {
-   "name": "Moderation Analysis",
-   "category": "Correlation and regression",
-   "url": "https://freestatisticaltools.com/moderation-analysis-calculator/"
-  },
-  {
    "name": "Kruskal-Wallis H",
    "category": "Nonparametric tests",
    "url": "https://freestatisticaltools.com/kruskal-wallis-test-calculator/"
@@ -99,11 +100,6 @@
    "name": "Survey Sample Size",
    "category": "Study planning and sample size",
    "url": "https://freestatisticaltools.com/survey-sample-size-calculator/"
-  },
-  {
-   "name": "PROCESS Macro Online",
-   "category": "Correlation and regression",
-   "url": "https://freestatisticaltools.com/process-macro-online/"
   },
   {
    "name": "Repeated Measures ANOVA",
@@ -124,16 +120,6 @@
    "name": "Wilcoxon Signed-Rank",
    "category": "Nonparametric tests",
    "url": "https://freestatisticaltools.com/wilcoxon-signed-rank-test-calculator/"
-  },
-  {
-   "name": "Bibliometrics Studio",
-   "category": "Survival, clinical and meta-analysis",
-   "url": "https://freestatisticaltools.com/bibliometric-analysis/"
-  },
-  {
-   "name": "CB-SEM Studio",
-   "category": "Structural equation modeling",
-   "url": "https://freestatisticaltools.com/cb-sem/"
   },
   {
    "name": "Harman's Single Factor Test",
@@ -194,11 +180,6 @@
    "name": "Principal Component Analysis",
    "category": "Multivariate analysis",
    "url": "https://freestatisticaltools.com/principal-component-analysis/"
-  },
-  {
-   "name": "CB-SEM",
-   "category": "Structural equation modeling",
-   "url": "https://freestatisticaltools.com/cb-sem-structural-equation-modeling/"
   },
   {
    "name": "OLS with Robust SEs and Diagnostics",
@@ -386,11 +367,6 @@
    "url": "https://freestatisticaltools.com/scatter-plot-maker/"
   },
   {
-   "name": "Moderated Mediation",
-   "category": "Correlation and regression",
-   "url": "https://freestatisticaltools.com/moderated-mediation-analysis/"
-  },
-  {
    "name": "Bayesian Linear Regression",
    "category": "Bayesian statistics",
    "url": "https://freestatisticaltools.com/bayesian-linear-regression/"
@@ -444,11 +420,6 @@
    "name": "Bar Graph with Error Bars",
    "category": "Describe and explore",
    "url": "https://freestatisticaltools.com/bar-graph-with-error-bars/"
-  },
-  {
-   "name": "Serial Mediation",
-   "category": "Correlation and regression",
-   "url": "https://freestatisticaltools.com/serial-mediation-analysis/"
   },
   {
    "name": "Bayesian Binomial Test",
@@ -599,6 +570,266 @@
    "name": "SERVQUAL Gap Analysis",
    "category": "Marketing research",
    "url": "https://freestatisticaltools.com/servqual-gap-analysis/"
+  }
+ ],
+ "process": [
+  {
+   "key": "process-m4",
+   "title": "PROCESS Model 4: Simple Mediation",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "X -> M -> Y; indirect effect with bootstrap CI; direct vs total effect"
+  },
+  {
+   "key": "process-m1",
+   "title": "PROCESS Model 1: Simple Moderation",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "X*W interaction, conditional effects at 16th/50th/84th percentiles, mean-centering, interaction plot"
+  },
+  {
+   "key": "process-m4p",
+   "title": "PROCESS Model 4: Parallel Mediation (Multiple Mediators)",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "several M in Model 4, specific indirect effects, comparing them"
+  },
+  {
+   "key": "process-m6",
+   "title": "PROCESS Model 6: Serial Mediation",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "X -> M1 -> M2 -> Y, all indirect routes"
+  },
+  {
+   "key": "process-m7",
+   "title": "PROCESS Model 7: First-Stage Moderated Mediation",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W moderates X->M; conditional indirect effects; index of moderated mediation (example: Leadership, Trust, Autonomy, Performance)"
+  },
+  {
+   "key": "process-m14",
+   "title": "PROCESS Model 14: Second-Stage Moderated Mediation",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W moderates M->Y; index of moderated mediation"
+  },
+  {
+   "key": "process-m8",
+   "title": "PROCESS Model 8: Moderated Mediation with Moderated Direct Effect",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W moderates X->M and X->Y"
+  },
+  {
+   "key": "process-m5",
+   "title": "PROCESS Model 5: Mediation with Moderated Direct Effect",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W moderates only X->Y"
+  },
+  {
+   "key": "process-m58",
+   "title": "PROCESS Model 58: Moderation of Both Stages by One Moderator",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W on X->M and M->Y"
+  },
+  {
+   "key": "process-m59",
+   "title": "PROCESS Model 59: Moderation of All Paths",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W on every path"
+  },
+  {
+   "key": "process-m2",
+   "title": "PROCESS Model 2: Two Moderators",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W and Z each moderate X->Y"
+  },
+  {
+   "key": "process-m3",
+   "title": "PROCESS Model 3: Moderated Moderation (Three-Way)",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "X*W*Z, highest-order interaction test"
+  },
+  {
+   "key": "process-m15",
+   "title": "PROCESS Model 15: Moderated Mediation (Second Stage + Direct)",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W moderates M->Y and X->Y"
+  },
+  {
+   "key": "process-m21",
+   "title": "PROCESS Model 21: Two Moderators on Two Stages",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "W on X->M, Z on M->Y"
+  },
+  {
+   "key": "process-mcov",
+   "title": "PROCESS Covariates, HC3 Robust SEs and Bootstrap Settings",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "when to add covariates, HC3, 5,000 vs 10,000 bootstrap samples, CI level"
+  },
+  {
+   "key": "process-mcustom",
+   "title": "PROCESS Custom Model: Build Your Own",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "choosing which paths are moderated"
+  }
+ ],
+ "plssem": [
+  {
+   "key": "plssem-model",
+   "title": "PLS-SEM Part 1: Load Data and Draw the Model",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "data load with skewness/kurtosis, constructs from item names, paths, reflective vs formative"
+  },
+  {
+   "key": "plssem-reliability",
+   "title": "PLS-SEM Part 2: Reliability and Convergent Validity",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "outer loadings, Cronbach alpha, rho_A, rho_C, AVE"
+  },
+  {
+   "key": "plssem-discriminant",
+   "title": "PLS-SEM Part 3: Discriminant Validity (HTMT, Fornell-Larcker)",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "HTMT with CIs, Fornell-Larcker, cross-loadings"
+  },
+  {
+   "key": "plssem-formative",
+   "title": "PLS-SEM Part 4: Formative Constructs",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "outer weights, indicator VIF"
+  },
+  {
+   "key": "plssem-structural",
+   "title": "PLS-SEM Part 5: Structural Model and Bootstrapping",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "path coefficients, bootstrapped t/p/CI, R2, f2, inner VIF, SRMR, hypothesis decisions"
+  },
+  {
+   "key": "plssem-predictive",
+   "title": "PLS-SEM Part 6: Predictive Power (Q2 and PLSpredict)",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "blindfolding Q2, PLSpredict vs linear benchmark"
+  },
+  {
+   "key": "plssem-mediation",
+   "title": "PLS-SEM Part 7: Mediation Analysis",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "specific/total/serial indirect effects, complementary/competitive/indirect-only"
+  },
+  {
+   "key": "plssem-moderation",
+   "title": "PLS-SEM Part 8: Moderation (Two-Stage Approach)",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "interaction term, f2, simple slopes plot"
+  },
+  {
+   "key": "plssem-modmed",
+   "title": "PLS-SEM Part 9: Moderated Mediation",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "conditional indirect effects, index of moderated mediation"
+  },
+  {
+   "key": "plssem-fsqca",
+   "title": "PLS-SEM Part 10: fsQCA on PLS Scores",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "calibration, necessity analysis, truth table, solutions, configuration chart"
+  },
+  {
+   "key": "plssem-ipma",
+   "title": "PLS-SEM Part 11: IPMA and cIPMA",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "importance-performance map; separate free tools /importance-performance-map-analysis/ and /combined-importance-performance-map-analysis/"
+  },
+  {
+   "key": "plssem-report",
+   "title": "PLS-SEM Part 12: Reporting and Exports",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "tables to Word/Excel/LaTeX, 300 dpi diagram, methods paragraph"
+  }
+ ],
+ "cbsem": [
+  {
+   "key": "cbsem-cfa",
+   "title": "CB-SEM Part 1: Confirmatory Factor Analysis (CFA)",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "build the measurement model from item names, standardized loadings, run ML"
+  },
+  {
+   "key": "cbsem-validity",
+   "title": "CB-SEM Part 2: Reliability and Validity (CR, AVE, MSV, HTMT)",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "Cronbach alpha, CR, AVE, MSV, HTMT, Fornell-Larcker with thresholds"
+  },
+  {
+   "key": "cbsem-fit",
+   "title": "CB-SEM Part 3: Model Fit Indices Explained",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "chi-square, CFI, TLI, RMSEA with 90% CI and PCLOSE, SRMR, GFI, AIC/BIC, Hu & Bentler cut-offs"
+  },
+  {
+   "key": "cbsem-mi",
+   "title": "CB-SEM Part 4: Modification Indices and Residual Covariances",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "largest MIs, expected parameter change, when freeing a covariance is justified"
+  },
+  {
+   "key": "cbsem-structural",
+   "title": "CB-SEM Part 5: Structural Model and Hypothesis Testing",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "paths, standardized vs unstandardized, R2, hypothesis table"
+  },
+  {
+   "key": "cbsem-mediation",
+   "title": "CB-SEM Part 6: Mediation with Monte Carlo CIs",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "all indirect routes, Monte Carlo CI, full/partial/no mediation"
+  },
+  {
+   "key": "cbsem-moderation",
+   "title": "CB-SEM Part 7: Latent Moderation (Interaction Terms)",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "double-mean-centred product indicators, simple slopes plot"
+  },
+  {
+   "key": "cbsem-modmed",
+   "title": "CB-SEM Part 8: Moderated Mediation",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "index of moderated mediation"
+  },
+  {
+   "key": "cbsem-screening",
+   "title": "CB-SEM Part 9: Data Screening and Normality (Mardia)",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "descriptives, skewness, kurtosis, Mardia test"
+  },
+  {
+   "key": "cbsem-report",
+   "title": "CB-SEM Part 10: Reporting and Exports",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "methods paragraph, journal-ready diagram, Word/Excel/LaTeX tables, lavaan syntax"
+  }
+ ],
+ "deep": [
+  {
+   "key": "deep-plssem",
+   "title": "PLS-SEM Complete Tutorial: From Data to Write-Up (Free, No Login)",
+   "url": "https://freestatisticaltools.com/pls-sem/",
+   "focus": "every step: data, model, measurement model, structural model, mediation, moderation, prediction, fsQCA, reporting"
+  },
+  {
+   "key": "deep-cbsem",
+   "title": "CB-SEM Complete Tutorial: CFA to Structural Model (Free, No Login)",
+   "url": "https://freestatisticaltools.com/cb-sem/",
+   "focus": "every step: data screening, CFA, reliability/validity, fit, modification indices, structural model, mediation, moderation, reporting"
+  },
+  {
+   "key": "deep-biblio",
+   "title": "Bibliometric Analysis Complete Tutorial (Free, No Login)",
+   "url": "https://freestatisticaltools.com/bibliometric-analysis/",
+   "focus": "export from Scopus/WoS, import/merge/dedupe, cleaning, performance analysis, Bradford/Lotka, networks, thematic map/evolution, trends, PRISMA, Word report, VOSviewer export"
+  },
+  {
+   "key": "deep-process",
+   "title": "PROCESS Macro Complete Guide: Mediation, Moderation, Moderated Mediation",
+   "url": "https://freestatisticaltools.com/process-macro-online/",
+   "focus": "choosing a model, roles X/M/W/Y, bootstrap, conditional effects, index of moderated mediation, reporting"
   }
  ],
  "short_formats": [
