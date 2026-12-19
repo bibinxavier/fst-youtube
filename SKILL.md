@@ -50,6 +50,8 @@ Rules:
   the colour scheme), `hook` (2-4 huge words that add to the title, true to the video), and the visuals: `number` +
   `number_label` + `verdict` (result card), `a`/`b` (versus), `groups` with mean and CI half-width (chart). Use only
   numbers from the tool's real output.
+  Look at all three results (A result card + shocked mascot, B versus + confused mascot, C chart + happy mascot) and
+  pick the one whose message is clearest at phone size. Charts always start at zero; never exaggerate a difference.
 
 ## 4. Render and check
 
