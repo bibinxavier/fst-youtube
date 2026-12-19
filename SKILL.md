@@ -133,6 +133,10 @@ Cross-posting (Instagram Reels, Facebook Page, LinkedIn, X, Threads) runs in the
 public on YouTube by then, so stopping a video on YouTube also stops its cross-posts. Use the Composio toolkit for each
 platform with the staged file URL; captions: Instagram/Threads 1-3 lines + "link in bio", LinkedIn 3-5 lines for
 researchers with the tool URL, X under 280 characters with the tool URL. Skip any platform that is not connected.
+LinkedIn: post ONLY as the company Page(s) listed in pipeline/plan/social.json (author urn:li:organization:<id>),
+NEVER as Bibin's personal profile (no urn:li:person author, ever). Post the YouTube link with the caption (LinkedIn
+shows a playable preview). If social.json lists no LinkedIn Page, skip LinkedIn.
+Facebook: post to the Page in social.json, never to a personal timeline.
 
 ## 6. Report
 
