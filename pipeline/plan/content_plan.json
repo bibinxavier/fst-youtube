@@ -1,0 +1,626 @@
+{
+ "tools": [
+  {
+   "name": "Independent Samples T-Test",
+   "category": "Compare means",
+   "url": "https://freestatisticaltools.com/independent-t-test-calculator/"
+  },
+  {
+   "name": "One-Way ANOVA",
+   "category": "Compare means",
+   "url": "https://freestatisticaltools.com/one-way-anova-calculator/"
+  },
+  {
+   "name": "Cronbach's Alpha",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/cronbachs-alpha-calculator/"
+  },
+  {
+   "name": "Chi-Square Test of Independence",
+   "category": "Categorical data",
+   "url": "https://freestatisticaltools.com/chi-square-test-calculator/"
+  },
+  {
+   "name": "Multiple Linear Regression",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/multiple-regression-calculator/"
+  },
+  {
+   "name": "Exploratory Factor Analysis",
+   "category": "Multivariate analysis",
+   "url": "https://freestatisticaltools.com/exploratory-factor-analysis/"
+  },
+  {
+   "name": "Paired Samples T-Test",
+   "category": "Compare means",
+   "url": "https://freestatisticaltools.com/paired-t-test-calculator/"
+  },
+  {
+   "name": "Correlation Coefficient",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/correlation-calculator/"
+  },
+  {
+   "name": "PLS-SEM with fsQCA",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/pls-sem/"
+  },
+  {
+   "name": "Mediation Analysis",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/mediation-analysis-calculator/"
+  },
+  {
+   "name": "Mann-Whitney U",
+   "category": "Nonparametric tests",
+   "url": "https://freestatisticaltools.com/mann-whitney-u-test-calculator/"
+  },
+  {
+   "name": "Binary Logistic Regression",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/logistic-regression-calculator/"
+  },
+  {
+   "name": "Confirmatory Factor Analysis",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/confirmatory-factor-analysis/"
+  },
+  {
+   "name": "Shapiro-Wilk Normality Test",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/shapiro-wilk-test-calculator/"
+  },
+  {
+   "name": "Power Analysis and Sample Size",
+   "category": "Study planning and sample size",
+   "url": "https://freestatisticaltools.com/power-analysis-sample-size-calculator/"
+  },
+  {
+   "name": "Descriptive Statistics Calculator",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/descriptive-statistics-calculator/"
+  },
+  {
+   "name": "Moderation Analysis",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/moderation-analysis-calculator/"
+  },
+  {
+   "name": "Kruskal-Wallis H",
+   "category": "Nonparametric tests",
+   "url": "https://freestatisticaltools.com/kruskal-wallis-test-calculator/"
+  },
+  {
+   "name": "Two-Way ANOVA",
+   "category": "Compare means",
+   "url": "https://freestatisticaltools.com/two-way-anova-calculator/"
+  },
+  {
+   "name": "Survey Sample Size",
+   "category": "Study planning and sample size",
+   "url": "https://freestatisticaltools.com/survey-sample-size-calculator/"
+  },
+  {
+   "name": "PROCESS Macro Online",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/process-macro-online/"
+  },
+  {
+   "name": "Repeated Measures ANOVA",
+   "category": "Compare means",
+   "url": "https://freestatisticaltools.com/repeated-measures-anova-calculator/"
+  },
+  {
+   "name": "HTMT Calculator",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/htmt-calculator/"
+  },
+  {
+   "name": "Composite Reliability and AVE",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/composite-reliability-ave-calculator/"
+  },
+  {
+   "name": "Wilcoxon Signed-Rank",
+   "category": "Nonparametric tests",
+   "url": "https://freestatisticaltools.com/wilcoxon-signed-rank-test-calculator/"
+  },
+  {
+   "name": "Bibliometrics Studio",
+   "category": "Survival, clinical and meta-analysis",
+   "url": "https://freestatisticaltools.com/bibliometric-analysis/"
+  },
+  {
+   "name": "CB-SEM Studio",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/cb-sem/"
+  },
+  {
+   "name": "Harman's Single Factor Test",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/harmans-single-factor-test/"
+  },
+  {
+   "name": "Simple Linear Regression",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/linear-regression-calculator/"
+  },
+  {
+   "name": "Meta-Analysis and Forest Plot",
+   "category": "Survival, clinical and meta-analysis",
+   "url": "https://freestatisticaltools.com/meta-analysis-calculator/"
+  },
+  {
+   "name": "Data Cleaning and Coding Tool",
+   "category": "Data prep",
+   "url": "https://freestatisticaltools.com/data-cleaning-tool/"
+  },
+  {
+   "name": "Pie Chart Maker",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/pie-chart-maker/"
+  },
+  {
+   "name": "One-Sample T-Test",
+   "category": "Compare means",
+   "url": "https://freestatisticaltools.com/one-sample-t-test-calculator/"
+  },
+  {
+   "name": "Friedman Test",
+   "category": "Nonparametric tests",
+   "url": "https://freestatisticaltools.com/friedman-test-calculator/"
+  },
+  {
+   "name": "Partial Correlation",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/partial-correlation-calculator/"
+  },
+  {
+   "name": "Bayesian T-Test",
+   "category": "Bayesian statistics",
+   "url": "https://freestatisticaltools.com/bayesian-t-test/"
+  },
+  {
+   "name": "Chi-Square Goodness of Fit",
+   "category": "Categorical data",
+   "url": "https://freestatisticaltools.com/chi-square-goodness-of-fit-calculator/"
+  },
+  {
+   "name": "Cohen's Kappa",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/cohens-kappa-calculator/"
+  },
+  {
+   "name": "Principal Component Analysis",
+   "category": "Multivariate analysis",
+   "url": "https://freestatisticaltools.com/principal-component-analysis/"
+  },
+  {
+   "name": "CB-SEM",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/cb-sem-structural-equation-modeling/"
+  },
+  {
+   "name": "OLS with Robust SEs and Diagnostics",
+   "category": "Econometrics and time series",
+   "url": "https://freestatisticaltools.com/robust-standard-errors-regression-diagnostics/"
+  },
+  {
+   "name": "Panel Data Regression (FE/RE)",
+   "category": "Panel data and causal inference",
+   "url": "https://freestatisticaltools.com/panel-data-regression-fixed-random-effects/"
+  },
+  {
+   "name": "Conjoint Analysis (rating-based)",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/conjoint-analysis-calculator/"
+  },
+  {
+   "name": "RFM Analysis",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/rfm-analysis/"
+  },
+  {
+   "name": "Kaplan-Meier Survival Analysis",
+   "category": "Survival, clinical and meta-analysis",
+   "url": "https://freestatisticaltools.com/kaplan-meier-survival-analysis/"
+  },
+  {
+   "name": "A/B Test Significance",
+   "category": "Study planning and sample size",
+   "url": "https://freestatisticaltools.com/ab-test-significance-calculator/"
+  },
+  {
+   "name": "Little's MCAR Test",
+   "category": "Data prep",
+   "url": "https://freestatisticaltools.com/littles-mcar-test/"
+  },
+  {
+   "name": "Box Plot Maker",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/box-plot-maker/"
+  },
+  {
+   "name": "ANCOVA",
+   "category": "Compare means",
+   "url": "https://freestatisticaltools.com/ancova-calculator/"
+  },
+  {
+   "name": "Ordinal Logistic Regression",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/ordinal-logistic-regression/"
+  },
+  {
+   "name": "Bayesian Correlation",
+   "category": "Bayesian statistics",
+   "url": "https://freestatisticaltools.com/bayesian-correlation/"
+  },
+  {
+   "name": "Fisher's Exact Test",
+   "category": "Categorical data",
+   "url": "https://freestatisticaltools.com/fishers-exact-test-calculator/"
+  },
+  {
+   "name": "Fleiss' Kappa",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/fleiss-kappa-calculator/"
+  },
+  {
+   "name": "Discriminant Analysis",
+   "category": "Multivariate analysis",
+   "url": "https://freestatisticaltools.com/discriminant-analysis/"
+  },
+  {
+   "name": "Meta-Analytic SEM (MASEM)",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/meta-analytic-structural-equation-modeling/"
+  },
+  {
+   "name": "Instrumental Variables (2SLS)",
+   "category": "Econometrics and time series",
+   "url": "https://freestatisticaltools.com/instrumental-variables-2sls-regression/"
+  },
+  {
+   "name": "Hausman Test",
+   "category": "Panel data and causal inference",
+   "url": "https://freestatisticaltools.com/hausman-test-fixed-vs-random-effects/"
+  },
+  {
+   "name": "Choice-Based Conjoint",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/choice-based-conjoint-analysis/"
+  },
+  {
+   "name": "Customer Lifetime Value",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/customer-lifetime-value-clv/"
+  },
+  {
+   "name": "Cox Regression",
+   "category": "Survival, clinical and meta-analysis",
+   "url": "https://freestatisticaltools.com/cox-regression/"
+  },
+  {
+   "name": "Sample Ratio Mismatch Checker",
+   "category": "Study planning and sample size",
+   "url": "https://freestatisticaltools.com/sample-ratio-mismatch-checker/"
+  },
+  {
+   "name": "Outlier Calculator",
+   "category": "Data prep",
+   "url": "https://freestatisticaltools.com/outlier-calculator/"
+  },
+  {
+   "name": "Histogram Maker",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/histogram-maker/"
+  },
+  {
+   "name": "MANOVA",
+   "category": "Compare means",
+   "url": "https://freestatisticaltools.com/manova-calculator/"
+  },
+  {
+   "name": "Multinomial Logistic Regression",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/multinomial-logistic-regression/"
+  },
+  {
+   "name": "Bayesian One-Way ANOVA",
+   "category": "Bayesian statistics",
+   "url": "https://freestatisticaltools.com/bayesian-anova/"
+  },
+  {
+   "name": "McNemar Test",
+   "category": "Categorical data",
+   "url": "https://freestatisticaltools.com/mcnemar-test-calculator/"
+  },
+  {
+   "name": "Intraclass Correlation (ICC)",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/icc-calculator/"
+  },
+  {
+   "name": "Cluster Analysis",
+   "category": "Multivariate analysis",
+   "url": "https://freestatisticaltools.com/cluster-analysis/"
+  },
+  {
+   "name": "Multi-Group Analysis (PLS-MGA)",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/multi-group-analysis/"
+  },
+  {
+   "name": "Probit and Logit with Marginal Effects",
+   "category": "Econometrics and time series",
+   "url": "https://freestatisticaltools.com/probit-logit-marginal-effects/"
+  },
+  {
+   "name": "Difference-in-Differences",
+   "category": "Panel data and causal inference",
+   "url": "https://freestatisticaltools.com/difference-in-differences-calculator/"
+  },
+  {
+   "name": "MaxDiff Analysis",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/maxdiff-analysis/"
+  },
+  {
+   "name": "Cohort Retention Analysis",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/cohort-retention-analysis/"
+  },
+  {
+   "name": "ROC Curve and AUC",
+   "category": "Survival, clinical and meta-analysis",
+   "url": "https://freestatisticaltools.com/roc-curve-auc-calculator/"
+  },
+  {
+   "name": "A/B Test Sample Size and Duration",
+   "category": "Study planning and sample size",
+   "url": "https://freestatisticaltools.com/ab-test-sample-size-calculator/"
+  },
+  {
+   "name": "Scatter Plot Maker",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/scatter-plot-maker/"
+  },
+  {
+   "name": "Moderated Mediation",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/moderated-mediation-analysis/"
+  },
+  {
+   "name": "Bayesian Linear Regression",
+   "category": "Bayesian statistics",
+   "url": "https://freestatisticaltools.com/bayesian-linear-regression/"
+  },
+  {
+   "name": "Reliability and Validity Analysis",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/reliability-and-validity-analysis/"
+  },
+  {
+   "name": "Latent Class and Latent Profile Analysis",
+   "category": "Multivariate analysis",
+   "url": "https://freestatisticaltools.com/latent-class-latent-profile-analysis/"
+  },
+  {
+   "name": "Importance-Performance Map (IPMA)",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/importance-performance-map-analysis/"
+  },
+  {
+   "name": "Poisson and Negative Binomial Regression",
+   "category": "Econometrics and time series",
+   "url": "https://freestatisticaltools.com/poisson-negative-binomial-regression/"
+  },
+  {
+   "name": "Interrupted Time Series",
+   "category": "Panel data and causal inference",
+   "url": "https://freestatisticaltools.com/interrupted-time-series-analysis/"
+  },
+  {
+   "name": "TURF Analysis",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/turf-analysis/"
+  },
+  {
+   "name": "Market Basket Analysis",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/market-basket-analysis/"
+  },
+  {
+   "name": "Bland-Altman Plot",
+   "category": "Survival, clinical and meta-analysis",
+   "url": "https://freestatisticaltools.com/bland-altman-plot/"
+  },
+  {
+   "name": "A/B/n Test with Multiple-Comparison Correction",
+   "category": "Study planning and sample size",
+   "url": "https://freestatisticaltools.com/multivariate-ab-test-calculator/"
+  },
+  {
+   "name": "Bar Graph with Error Bars",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/bar-graph-with-error-bars/"
+  },
+  {
+   "name": "Serial Mediation",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/serial-mediation-analysis/"
+  },
+  {
+   "name": "Bayesian Binomial Test",
+   "category": "Bayesian statistics",
+   "url": "https://freestatisticaltools.com/bayesian-binomial-test/"
+  },
+  {
+   "name": "McDonald's Omega",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/mcdonalds-omega-calculator/"
+  },
+  {
+   "name": "Combined IPMA (cIPMA)",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/combined-importance-performance-map-analysis/"
+  },
+  {
+   "name": "Unit Root Tests (ADF and KPSS)",
+   "category": "Econometrics and time series",
+   "url": "https://freestatisticaltools.com/unit-root-test-adf-kpss/"
+  },
+  {
+   "name": "Synthetic Control Method",
+   "category": "Panel data and causal inference",
+   "url": "https://freestatisticaltools.com/synthetic-control-method/"
+  },
+  {
+   "name": "Van Westendorp Price Sensitivity Meter",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/van-westendorp-price-sensitivity-meter/"
+  },
+  {
+   "name": "Marketing Mix Modeling",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/marketing-mix-modeling/"
+  },
+  {
+   "name": "Confidence Interval Calculator",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/confidence-interval-calculator/"
+  },
+  {
+   "name": "Three-Way Interaction",
+   "category": "Correlation and regression",
+   "url": "https://freestatisticaltools.com/three-way-interaction-calculator/"
+  },
+  {
+   "name": "Bayesian A/B Test",
+   "category": "Bayesian statistics",
+   "url": "https://freestatisticaltools.com/bayesian-ab-test-calculator/"
+  },
+  {
+   "name": "Split-Half Reliability",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/split-half-reliability-calculator/"
+  },
+  {
+   "name": "Necessary Condition Analysis",
+   "category": "Structural equation modeling",
+   "url": "https://freestatisticaltools.com/necessary-condition-analysis/"
+  },
+  {
+   "name": "Engle-Granger Cointegration",
+   "category": "Econometrics and time series",
+   "url": "https://freestatisticaltools.com/engle-granger-cointegration-test/"
+  },
+  {
+   "name": "Gabor-Granger Pricing",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/gabor-granger-pricing/"
+  },
+  {
+   "name": "Price Elasticity of Demand",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/price-elasticity-calculator/"
+  },
+  {
+   "name": "Z-Score Calculator",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/z-score-calculator/"
+  },
+  {
+   "name": "Bayes Factor Calculator",
+   "category": "Bayesian statistics",
+   "url": "https://freestatisticaltools.com/bayes-factor-calculator/"
+  },
+  {
+   "name": "Content Validity Index (CVI/CVR)",
+   "category": "Reliability and agreement",
+   "url": "https://freestatisticaltools.com/content-validity-index-calculator/"
+  },
+  {
+   "name": "Granger Causality",
+   "category": "Econometrics and time series",
+   "url": "https://freestatisticaltools.com/granger-causality-test/"
+  },
+  {
+   "name": "Kano Model Analysis",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/kano-model-analysis/"
+  },
+  {
+   "name": "Bass Diffusion Model",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/bass-diffusion-model/"
+  },
+  {
+   "name": "P-Value Calculator",
+   "category": "Describe and explore",
+   "url": "https://freestatisticaltools.com/p-value-calculator/"
+  },
+  {
+   "name": "Bayes' Theorem Calculator",
+   "category": "Bayesian statistics",
+   "url": "https://freestatisticaltools.com/bayes-theorem-calculator/"
+  },
+  {
+   "name": "Key Driver Analysis",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/key-driver-analysis/"
+  },
+  {
+   "name": "Markov Chain Attribution",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/marketing-attribution-markov-chain/"
+  },
+  {
+   "name": "Correspondence Analysis",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/correspondence-analysis/"
+  },
+  {
+   "name": "Sales Forecasting",
+   "category": "Marketing analytics",
+   "url": "https://freestatisticaltools.com/sales-forecasting/"
+  },
+  {
+   "name": "Multidimensional Scaling Perceptual Map",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/multidimensional-scaling-perceptual-map/"
+  },
+  {
+   "name": "Net Promoter Score (NPS)",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/nps-calculator/"
+  },
+  {
+   "name": "SERVQUAL Gap Analysis",
+   "category": "Marketing research",
+   "url": "https://freestatisticaltools.com/servqual-gap-analysis/"
+  }
+ ],
+ "short_formats": [
+  {
+   "id": "rule",
+   "desc": "one decision rule in 45 s (e.g. which row/test to report), live demo highlight"
+  },
+  {
+   "id": "mistake",
+   "desc": "a common mistake students make with this test and the fix"
+  },
+  {
+   "id": "read",
+   "desc": "how to read the key output number(s) in 40 s, live demo highlight"
+  },
+  {
+   "id": "apa",
+   "desc": "how to report it in APA style, showing the tool's copy-ready sentence"
+  },
+  {
+   "id": "when",
+   "desc": "when to use this test vs its closest alternative (X vs Y)"
+  }
+ ]
+}

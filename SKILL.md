@@ -1,0 +1,88 @@
+---
+name: fst-youtube-channel
+description: Runs the FreeStatisticalTools YouTube channel each day - researches a topic, writes and renders one narrated tutorial and one Short with live screen recordings of freestatisticaltools.com, SEO metadata and thumbnails, then queues them with cross-posts to Instagram, Facebook, LinkedIn, X and Threads behind a review window. Use for the daily video run or any FST YouTube production task.
+---
+
+# FreeStatisticalTools daily video run
+
+Goal: every day, one tutorial (2-4 min, 16:9) and one Short (35-60 s, 9:16) that teach one tool on
+freestatisticaltools.com and send viewers to it. Bibin reviews the queue during a window before anything goes public.
+
+Pipeline code is in `pipeline/` next to this file. Copy it to a working folder and run `bash pipeline/setup.sh` first
+(installs the free Kokoro voice, Playwright; about 1 minute).
+
+## 1. Pick today's topic
+
+- History: list what was already published (Upload-Post history via the `upload_post_mcp` toolkit in Composio, or the
+  channel's uploads). The next tool is the first entry in `pipeline/plan/content_plan.json` not yet covered.
+- Demand check (Composio `google_search_console`, last 28 days, page filter = each candidate tool URL): if a tool among
+  the next ten has clearly more impressions, take that one instead. Note the top 3 queries for that page: they are the
+  real search phrases and become the title, first description line and tags.
+- Short format: rotate `short_formats` in the plan (rule, mistake, read, apa, when), the next one after yesterday's.
+
+## 2. Research (15 minutes, no more)
+
+- Open the tool page in a browser (or read it): note the exact button and dropdown labels, which example data loads, and
+  the real output numbers with the example data. Every number in a video must come from the tool's own output.
+- YouTube search for the main phrase (Composio YouTube search or web search): look at the titles and thumbnails of the
+  top 5 results. Plan a title and thumbnail that are clearer and more specific than all of them. Do not copy anyone.
+- If the page shows something wrong or inconsistent, note it for Bibin in the run summary; do not put it in the video.
+
+## 3. Write the two scripts
+
+Copy `pipeline/scripts/tutorial_independent_t_test.json` and `short_independent_t_test.json` as templates.
+Scene types: title, bullets, stats, table, chart, quote, cta, screen. Every scene has `say` (narration lines).
+`screen` scenes record the live tool: steps are click (button text), select (label + value), scroll, highlight
+(text, optional `parent`), wait; step k starts on narration line k (+1 if there is an extra lead-in line).
+
+Rules:
+- Tutorial: hook in the first 5 seconds (the viewer's problem in their words, no "in this video"), when to use it,
+  live setup, live results walkthrough, one decision rule or common mistake, assumptions, CTA to the tool page.
+- Short: hook line first, one idea only, a live demo in the middle, CTA "free on freestatisticaltools dot com".
+- Narration: plain spoken English, short sentences. Write numbers as words ("point two four three"), say
+  "freestatisticaltools dot com". Vary openings and structure from previous days: no fixed template feel.
+- Every video promotes the site: CTA scene with the exact tool URL, URL in the first description line, link to the
+  paid analysis service (https://freestatisticaltools.com/) at the end of the description.
+- `youtube`: title at most 60 characters with the main search phrase first (formulas: `python3 pipeline/vendor/yt-title/titlecheck.py formulas`,
+  but only claims the video keeps); description whose first 150 characters contain the 3 `keywords`; a "Chapters" line
+  (filled in automatically); 8-15 tags; categoryId "27"; 3 hashtags. The Short's description links the tutorial.
+- `thumbnail` (tutorial only): 2-4 huge words that add to the title, true to the video; fields for the layouts in
+  `pipeline/thumbs_fst.py` (versus a/b, number + number_label, wrong/right).
+
+## 4. Render and check
+
+```bash
+cd pipeline
+python3 render2.py scripts/<tutorial>.json out/tutorial.mp4
+python3 render2.py scripts/<short>.json out/short.mp4
+python3 thumbs_fst.py scripts/<tutorial>.json out/thumbs
+python3 seo_pack.py scripts/<tutorial>.json out/tutorial.mp4
+python3 seo_pack.py scripts/<short>.json out/short.mp4
+```
+
+Then look before you queue anything:
+- Frames every ~10 s of both videos (`ffmpeg -ss T -i out/x.mp4 -frames:v 1 f.png`, view them): no overflowing text,
+  highlights on the right rows, captions readable, numbers match the tool.
+- Thumbnails: view all three, pick the strongest one that is readable at phone size and honest.
+- Fix every `--` line seo_pack prints (title length, keywords, chapters, tags) and re-run until clean.
+- The Short must be under 3 minutes and vertical; the tutorial between 2 and 6 minutes.
+
+## 5. Queue with the review window (never publish immediately)
+
+Through Composio `upload_post_mcp` (Upload-Post): stage each file with `create_media_upload`, PUT the bytes to the
+returned upload URL from the shell, `complete_media_upload`, then one upload call per video with a `scheduledDate`:
+- Short: today 13:00 Asia/Kolkata. Tutorial: today 18:30 Asia/Kolkata (8:00 AM US Eastern).
+- Platforms: youtube, instagram (Reels), facebook (Page), linkedin, x, threads. YouTube title/description/tags/
+  thumbnail from `*.youtube.json`; for the others write a native caption: Instagram/Threads 1-3 lines + "link in bio",
+  LinkedIn 3-5 lines aimed at researchers with the tool URL, X under 280 characters with the tool URL.
+  Facebook: tutorial as a Page video, Short as a Reel.
+- If staging fails because a host is blocked, stop and report the host name to Bibin; do not try other routes.
+
+## 6. Report
+
+Send Bibin one message (push notification) with: the two titles, the thumbnail chosen, the go-live times, each
+platform caption, anything odd found on the tool page, and: "To stop or edit anything before it goes live, open
+app.upload-post.com > Scheduled."
+
+Never: publish without a scheduled review window, invent numbers, use other creators' footage or words, post the same
+caption twice, or change account settings.

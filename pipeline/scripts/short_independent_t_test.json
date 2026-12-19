@@ -1,0 +1,116 @@
+{
+  "format": "short",
+  "seed": 3,
+  "youtube": {
+    "title": "Student or Welch t-test? Check Levene's first #statistics #shorts",
+    "description": "Comparing two separate groups? Run an independent samples t-test free in your browser, no SPSS needed:\nhttps://freestatisticaltools.com/independent-t-test-calculator/\n\nThe tool gives group statistics, Levene's test, Student and Welch rows, Cohen's d and Hedges' g, a CI chart and an APA-style sentence.\n\nNeed help with a thesis or paper analysis? https://freestatisticaltools.com/\n\n#statistics #ttest #research #spss",
+    "tags": [
+      "independent t test",
+      "welch t test",
+      "levene test",
+      "statistics",
+      "research methods",
+      "spss alternative",
+      "free statistics calculator"
+    ],
+    "categoryId": "27"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Stats in 40 seconds",
+      "title": "Student or Welch t-test?",
+      "subtitle": "One number decides.",
+      "dur": 3.5,
+      "say": [
+        "Student or Welch t-test? Most students pick the wrong one.",
+        "One number decides it. Here's how."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Use it when…",
+      "items": [
+        "One numeric outcome",
+        "Two separate groups",
+        "e.g. female vs male exam scores"
+      ],
+      "dur": 7,
+      "say": [
+        "Use an independent t-test when you have one numeric outcome,",
+        "and two separate groups,",
+        "like exam scores of female versus male students."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Check Levene's test",
+      "items": [
+        "p > .05 → Student is fine",
+        "p < .05 → use Welch",
+        "Unsure? Report Welch"
+      ],
+      "dur": 8.5,
+      "say": [
+        "Now look at Levene's test.",
+        "If p is above point zero five, the Student row is fine.",
+        "If it's below, use the Welch row.",
+        "Not sure? Welch is the safe default."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/independent-t-test-calculator/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 500
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 900
+          },
+          {
+            "do": "highlight",
+            "text": "Equal variances assumed (Student)",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Equal variances not assumed (Welch)",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "small effect",
+            "parent": 1,
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Here it is on a real example with ninety students.",
+        "Load the example data,",
+        "and run the analysis.",
+        "Levene's p is point three three one, so variances look equal.",
+        "Welch p is point two six six, not significant,",
+        "and Cohen's d is zero point two six, a small effect."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Do it free in your browser",
+      "url": "freestatisticaltools.com/independent-t-test-calculator",
+      "subtitle": "Tables, chart and APA sentence in one click. No sign-up.",
+      "dur": 5,
+      "say": [
+        "Run it free on freestatisticaltools dot com.",
+        "Tables, chart, and an APA sentence in one click. Follow for more stats in seconds."
+      ]
+    }
+  ],
+  "voice": "am_michael"
+}

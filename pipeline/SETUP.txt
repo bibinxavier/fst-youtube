@@ -1,0 +1,16 @@
+Setup (once):
+  pip install kokoro-onnx soundfile numpy pillow scipy
+  mkdir models && cd models
+  curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+  curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+  (also needs ffmpeg and the Inter font)
+Render:
+  python3 render2.py scripts/short_independent_t_test.json short.mp4
+Voices: am_michael (default), af_heart, bf_emma, and others in voices-v1.0.bin. Set "voice" in the script JSON.
+
+Screen recording (record.py):
+  pip install playwright && playwright install chrome   (or use an installed Google Chrome)
+  Scenes with "type": "screen" are recorded live from the tool page, then retimed so
+  each step lands on its narration line. Steps: click (button text), select (label + option),
+  scroll (to heading/text), highlight (text; "parent": n to outline the surrounding card), wait.
+  The machine running it must be able to reach freestatisticaltools.com.

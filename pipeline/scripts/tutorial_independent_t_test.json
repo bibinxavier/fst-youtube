@@ -1,0 +1,190 @@
+{
+  "format": "tutorial",
+  "seed": 7,
+  "youtube": {
+    "title": "Independent Samples t-test: Student or Welch? (Free Tool)",
+    "description": "How to run an independent samples t test free online, and choose Student or Welch t test with Levene's test. No SPSS needed.\n\nIn this tutorial you load data, run the test, read Levene's test, interpret Cohen's d and copy an APA-style results sentence.\n\nFree tool: https://freestatisticaltools.com/independent-t-test-calculator/\n\nChapters\n\nNeed your thesis or paper analysed end to end? https://freestatisticaltools.com/\n\n#statistics #ttest #spss",
+    "tags": [
+      "independent samples t test",
+      "t test online",
+      "welch t test",
+      "levene's test",
+      "cohen's d",
+      "apa format t test",
+      "spss alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "independent samples t test",
+      "welch t test",
+      "levene's test"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "Independent Samples t-test, Step by Step",
+      "subtitle": "Do two separate groups differ on one numeric outcome? Free, in your browser, no SPSS.",
+      "dur": 5,
+      "say": [
+        "Do two separate groups really differ, or is the gap just chance?",
+        "In this tutorial, you'll run an independent samples t-test for free in your browser, pick the right row, and report it in APA style."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "When to use it",
+      "items": [
+        "One continuous outcome (e.g. exam score)",
+        "Two independent groups (treatment vs control, female vs male)",
+        "More than two groups? Use one-way ANOVA instead"
+      ],
+      "dur": 10,
+      "say": [
+        "First, when should you use it?",
+        "You need one continuous outcome, like an exam score.",
+        "And two independent groups, such as treatment and control, or female and male.",
+        "If you have three or more groups, use one-way ANOVA instead."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Set up",
+      "screen": {
+        "url": "https://freestatisticaltools.com/independent-t-test-calculator/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data"
+          },
+          {
+            "do": "select",
+            "label": "Dependent variable",
+            "value": "Post_Score"
+          },
+          {
+            "do": "select",
+            "label": "Grouping variable",
+            "value": "Gender"
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Let's run it on the live tool.",
+        "Click load example data, or paste your own columns straight from Excel.",
+        "Choose post score as the dependent variable.",
+        "Set gender as the grouping variable, so we compare female and male students.",
+        "Then click run analysis. Results appear instantly."
+      ],
+      "chapter": "Run the test on the free tool"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Read results",
+      "screen": {
+        "url": "https://freestatisticaltools.com/independent-t-test-calculator/",
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Female 58 66.10"
+          },
+          {
+            "do": "highlight",
+            "text": "Equal variances assumed (Student)"
+          },
+          {
+            "do": "highlight",
+            "text": "Equal variances not assumed (Welch)"
+          },
+          {
+            "do": "highlight",
+            "text": "small effect",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Group means with 95% CI",
+            "parent": 2,
+            "block": "center"
+          },
+          {
+            "do": "highlight",
+            "text": "t(88) = 1.18",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Table one gives the group statistics. Female students averaged sixty-six point one, and male students sixty-three point two five.",
+        "In table two, Levene's test gives p equals point three three one, so equal variances look plausible, and the Student row shows p equals point two four three.",
+        "The Welch row gives p equals point two six six. Reporting Welch is the safe default, and it's required when Levene's test is significant.",
+        "Cohen's d is zero point two six, a small effect. Always report the effect size, not just the p-value.",
+        "The chart shows both group means with ninety-five percent confidence intervals. They overlap, which matches the non-significant result.",
+        "And the tool writes your APA sentence. Click copy, and paste it straight into your thesis."
+      ],
+      "chapter": "Read the results: Levene, Welch, Cohen's d, APA"
+    },
+    {
+      "type": "bullets",
+      "heading": "Student or Welch? Quick rule",
+      "items": [
+        "Levene's p > .05 → either row is fine",
+        "Levene's p < .05 → report Welch",
+        "When in doubt → report Welch"
+      ],
+      "say": [
+        "Here's the quick rule to remember.",
+        "If Levene's p is above point zero five, either row is fine.",
+        "If it's below, you must report Welch.",
+        "And when in doubt, report Welch."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions checklist",
+      "items": [
+        "Observations are independent",
+        "Outcome roughly normal in each group, or about 30+ per group",
+        "Long format: one outcome column + one group column"
+      ],
+      "dur": 9,
+      "say": [
+        "Before you report, check three assumptions.",
+        "Observations must be independent.",
+        "The outcome should be roughly normal in each group, or have about thirty cases per group.",
+        "And your data should be in long format, with one outcome column and one group column."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Try it on your own data",
+      "url": "freestatisticaltools.com/independent-t-test-calculator",
+      "subtitle": "Free · runs in your browser · your data never leaves your device",
+      "dur": 6,
+      "say": [
+        "Try it on your own data at freestatisticaltools dot com.",
+        "It's free, and your data stays in your browser. Subscribe for more step-by-step statistics tutorials."
+      ]
+    }
+  ],
+  "voice": "am_michael",
+  "thumbnail": {
+    "headline": "STOP GUESSING",
+    "kicker": "FREE TOOL",
+    "a": "STUDENT",
+    "b": "WELCH",
+    "number": "p = .266",
+    "number_label": "Welch p-value",
+    "wrong": "Guess",
+    "right": "Levene's test",
+    "headline_versus": "WHICH T-TEST?"
+  }
+}
