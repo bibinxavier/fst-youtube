@@ -1,0 +1,190 @@
+{
+  "format": "tutorial",
+  "seed": 11,
+  "youtube": {
+    "title": "One-Way ANOVA Step by Step: Tukey Post Hoc + APA (Free)",
+    "description": "One way ANOVA step by step, free online: https://freestatisticaltools.com/one-way-anova-calculator/ Run it, read Tukey post hoc tests and eta squared, and report it in APA style. No SPSS needed.\n\nIn this tutorial you compare three teaching groups (Control, Online, Workshop), check the assumptions with Levene's test, read the F test, eta squared and omega squared, find which groups differ with Tukey HSD, and copy an APA-style results sentence.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/one-way-anova-calculator/\nCheck normality: https://freestatisticaltools.com/shapiro-wilk-test-calculator/\nIf assumptions fail: https://freestatisticaltools.com/kruskal-wallis-test-calculator/\n\nChapters\n\n#statistics #anova #spss\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "one way anova",
+      "one way anova step by step",
+      "tukey post hoc",
+      "tukey hsd",
+      "eta squared",
+      "anova apa format",
+      "levene's test",
+      "welch anova",
+      "anova online calculator",
+      "spss alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "one way anova",
+      "tukey post hoc",
+      "eta squared"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "One-Way ANOVA, Step by Step",
+      "subtitle": "Three or more groups, one outcome. Run it, find which groups differ, report it in APA.",
+      "dur": 5,
+      "say": [
+        "You have three groups, one outcome, and a supervisor asking which group did best.",
+        "By the end of this video you'll run a one-way ANOVA for free, find exactly which groups differ, and write the APA sentence for your results chapter."
+      ],
+      "chapter": "Three groups, one question"
+    },
+    {
+      "type": "bullets",
+      "heading": "What a one-way ANOVA answers",
+      "items": [
+        "Do 3+ independent group means differ on one numeric outcome?",
+        "Example: post-test scores of Control, Online and Workshop students",
+        "Why not three t-tests? False-positive risk rises to about 14%",
+        "Only two groups? Use the independent samples t-test"
+      ],
+      "dur": 12,
+      "say": [
+        "A one-way ANOVA asks one question.",
+        "Do the means of three or more independent groups differ on one numeric outcome?",
+        "Picture a thesis comparing post-test scores of students taught three ways: a control class, an online course, and a workshop.",
+        "Why not just run three t-tests? Because each test carries a five percent false-positive risk, and with three tests that risk climbs to about fourteen percent. ANOVA tests everything at once.",
+        "If you only have two groups, use the independent samples t-test instead."
+      ],
+      "chapter": "What one-way ANOVA is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "Independent observations: each person in one group only",
+        "Roughly normal scores per group → Shapiro-Wilk tool (fails, small groups → Kruskal-Wallis)",
+        "Equal variances → Levene's test (fails → Welch's F + Games-Howell)"
+      ],
+      "dur": 12,
+      "say": [
+        "Check three assumptions first.",
+        "Observations are independent. Each student belongs to one group only.",
+        "Scores are roughly normal within each group. Check this with the free Shapiro-Wilk tool on the site. If it fails and your groups are small, use the Kruskal-Wallis test instead.",
+        "And the groups have similar variances. The ANOVA tool reports Levene's test for you. If Levene's test is significant, report Welch's F, and use Games-Howell comparisons."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Set up and run",
+      "screen": {
+        "url": "https://freestatisticaltools.com/one-way-anova-calculator/",
+        "steps": [
+          {"do": "click", "text": "Load example data"},
+          {"do": "select", "label": "Dependent variable", "value": "Post_Score"},
+          {"do": "select", "label": "Factor (groups)", "value": "Group"},
+          {"do": "click", "text": "Run analysis", "after": 1500}
+        ]
+      },
+      "say": [
+        "Let's run it on freestatisticaltools dot com. It's free, runs in your browser, needs no login, and your data never leaves your device.",
+        "Click load example data. It has ninety students, thirty in each group. For your own study, paste columns from Excel or upload a CSV, with one outcome column and one group column.",
+        "Set the dependent variable to post score.",
+        "Set the factor to group, which holds control, online and workshop.",
+        "Then click run analysis. The tables appear straight away."
+      ],
+      "chapter": "Run it free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Read the output",
+      "screen": {
+        "url": "https://freestatisticaltools.com/one-way-anova-calculator/",
+        "steps": [
+          {"do": "click", "text": "Load example data", "after": 600},
+          {"do": "highlight", "text": "Workshop 30 68.70"},
+          {"do": "highlight", "text": "Between groups 890.56"},
+          {"do": "highlight", "text": "Between groups 890.56", "after": 1200},
+          {"do": "highlight", "text": "Levene’s test", "parent": 1},
+          {"do": "highlight", "text": "Control − Workshop"},
+          {"do": "highlight", "text": "Control − Online"},
+          {"do": "highlight", "text": "A one-way ANOVA showed a significant effect", "parent": 1}
+        ]
+      },
+      "say": [
+        "Now let's read every table.",
+        "Table one gives the descriptives. Control averaged sixty-one point zero three, online sixty-five point five three, and workshop sixty-eight point seven.",
+        "Table two is the ANOVA. F with two and eighty-seven degrees of freedom is three point eight eight, and p is point zero two four, below point zero five, so the group means are not all equal.",
+        "For effect size, eta squared is point zero eight two. Group explains about eight percent of the variance, a medium effect by the usual benchmarks of point zero one, point zero six and point one four. Omega squared, point zero six, is the less biased version.",
+        "The note under the table shows Levene's test, p equals point three nine nine, so equal variances hold and the standard F is fine. Welch's F, p equals point zero three three, agrees.",
+        "Table three answers which groups differ. Tukey's test shows workshop beat control by seven point six seven points, with an adjusted p of point zero one eight.",
+        "Control versus online, p point two four, and online versus workshop, p point four eight nine, are not significant.",
+        "And here's your APA sentence: F two, eighty-seven equals three point eight eight, p equals point zero two four, eta squared equals point zero eight two. Click copy, paste it into your thesis, and add the Tukey result."
+      ],
+      "chapter": "Interpret the F test, eta squared and Tukey post hoc"
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistake",
+      "items": [
+        "✗ \"All three groups differed\" after a significant F",
+        "✓ F says at least one pair differs; Tukey says which",
+        "Here: only Workshop vs Control (p = .018)"
+      ],
+      "dur": 9,
+      "say": [
+        "Here's the mistake I see most often.",
+        "A student gets a significant F and writes that all three groups differed.",
+        "But the F test only says at least one pair differs. The post hoc test tells you which.",
+        "In this example, only workshop versus control was significant."
+      ],
+      "chapter": "Common mistake: reading a significant F"
+    },
+    {
+      "type": "bullets",
+      "heading": "What to report",
+      "items": [
+        "Group means and SDs (Table 1)",
+        "F(df between, df within), p, and η²",
+        "Levene's test (or Welch's F if it fails)",
+        "Tukey pairs with adjusted p"
+      ],
+      "dur": 9,
+      "say": [
+        "So, what goes in your results section?",
+        "The mean and standard deviation of each group.",
+        "F with both degrees of freedom, the p-value, and eta squared.",
+        "Levene's test, or Welch's F if variances differ.",
+        "And the Tukey comparisons with their adjusted p-values."
+      ],
+      "chapter": "What to report"
+    },
+    {
+      "type": "cta",
+      "title": "Run it on your own data",
+      "url": "freestatisticaltools.com/one-way-anova-calculator",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "say": [
+        "Run your own ANOVA at freestatisticaltools dot com, and if you'd like your whole thesis analysis done for you, that's on the site too.",
+        "Subscribe for a new free statistics tutorial every day."
+      ]
+    }
+  ],
+  "voice": "am_michael",
+  "thumbnail": {
+    "test": "One-Way ANOVA",
+    "category": "Compare means",
+    "hook": "WHICH GROUP DIFFERS?",
+    "number": "p = .024",
+    "number_label": "F(2, 87) = 3.88",
+    "verdict": "significant",
+    "a": "ANOVA",
+    "b": "3 T-TESTS",
+    "groups": [
+      {"name": "Control", "mean": 61.03, "ci": 3.86},
+      {"name": "Online", "mean": 65.53, "ci": 3.64},
+      {"name": "Workshop", "mean": 68.70, "ci": 4.45}
+    ]
+  }
+}

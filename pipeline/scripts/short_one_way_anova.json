@@ -1,0 +1,148 @@
+{
+  "format": "short",
+  "seed": 5,
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Significant ANOVA? Don't Make This Mistake #shorts",
+    "description": "One way ANOVA mistake: a significant F doesn't mean all groups differ. Read the Tukey post hoc test to see which pair differs.\n\nFree tool, no SPSS: https://freestatisticaltools.com/one-way-anova-calculator/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #anova #research",
+    "tags": [
+      "one way anova",
+      "tukey post hoc",
+      "anova mistake",
+      "post hoc test",
+      "statistics",
+      "research methods",
+      "spss alternative",
+      "free statistics calculator"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "one way anova",
+      "tukey post hoc",
+      "significant F"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Stats mistake #1",
+      "title": "Significant ANOVA? Not so fast.",
+      "subtitle": "It doesn't mean every group differs.",
+      "dur": 3.5,
+      "say": [
+        "Your ANOVA is significant. So all your groups differ, right?",
+        "Wrong. Here's the fix."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "What F really says",
+      "items": [
+        "Significant F → at least one pair differs",
+        "It does NOT say which pair",
+        "Fix: read the Tukey post hoc table"
+      ],
+      "dur": 7.5,
+      "say": [
+        "A significant F only says at least one pair of groups differs.",
+        "Not which pair.",
+        "For that, read the post hoc table, like Tukey's."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/one-way-anova-calculator/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 700
+          },
+          {
+            "do": "highlight",
+            "text": "Between groups 890.56",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Control − Workshop",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Control − Online",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Online − Workshop",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Real example, three teaching groups.",
+        "Load the example data.",
+        "The ANOVA is significant, p equals point zero two four.",
+        "But Tukey shows only workshop versus control differs, p point zero one eight.",
+        "Control versus online, p point two four.",
+        "Online versus workshop, p point four eight nine. Neither is significant."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Write it like this",
+      "items": [
+        "F(2, 87) = 3.88, p = .024, η² = .082",
+        "Tukey: Workshop > Control, p = .018",
+        "Other pairs: not significant"
+      ],
+      "dur": 7,
+      "say": [
+        "So report F with eta squared,",
+        "name the one pair that differed,",
+        "and say the others did not."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Do it free in your browser",
+      "url": "freestatisticaltools.com/one-way-anova-calculator",
+      "subtitle": "F test, Tukey and APA sentence in one click. No login.",
+      "dur": 5,
+      "say": [
+        "Run it free in your browser at freestatisticaltools dot com. No login, and your data stays on your device.",
+        "Full tutorial linked below."
+      ]
+    }
+  ],
+  "voice": "am_michael",
+  "thumbnail": {
+    "test": "One-Way ANOVA",
+    "category": "Compare means",
+    "hook": "NOT ALL GROUPS DIFFER",
+    "number": "p = .024",
+    "number_label": "F(2, 87) = 3.88",
+    "verdict": "significant",
+    "a": "F TEST",
+    "b": "TUKEY",
+    "groups": [
+      {
+        "name": "Control",
+        "mean": 61.03,
+        "ci": 3.86
+      },
+      {
+        "name": "Online",
+        "mean": 65.53,
+        "ci": 3.64
+      },
+      {
+        "name": "Workshop",
+        "mean": 68.7,
+        "ci": 4.45
+      }
+    ]
+  }
+}
