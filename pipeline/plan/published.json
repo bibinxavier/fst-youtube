@@ -54,7 +54,23 @@
     "tutorial": "2026-12-21T13:00:00Z",
     "short": "2026-12-21T11:13:00Z"
    },
-   "note": "first uploads (lG3VToo_AYM, HX0Er1goEiU) failed processing under shared API quota; re-uploaded after reset"
+   "note": "first uploads (lG3VToo_AYM, HX0Er1goEiU) failed processing under shared API quota; re-uploaded after reset",
+   "crossposted": [
+    {
+     "platform": "instagram",
+     "short": "18655359739004588",
+     "tutorial": "18078295103493416"
+    },
+    {
+     "platform": "facebook_page",
+     "short": "1176501624869166",
+     "tutorial": "1825264262037308"
+    },
+    {
+     "platform": "linkedin_page",
+     "skipped": "connection lacks organization posting permission (w_organization_social)"
+    }
+   ]
   }
  ]
 }
