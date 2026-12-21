@@ -42,6 +42,19 @@
      "skipped": "connection lacks organization posting permission (w_organization_social)"
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "standard",
+   "key": "Cronbach's Alpha",
+   "tutorial": "p54OZu76pfQ",
+   "short": "BIGHyAbUx6w",
+   "short_format": "read",
+   "publish_at": {
+    "tutorial": "2026-12-21T13:00:00Z",
+    "short": "2026-12-21T11:13:00Z"
+   },
+   "note": "first uploads (lG3VToo_AYM, HX0Er1goEiU) failed processing under shared API quota; re-uploaded after reset"
   }
  ]
 }
