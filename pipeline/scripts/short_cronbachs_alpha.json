@@ -1,0 +1,109 @@
+{
+  "format": "short",
+  "seed": 9,
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Cronbach's Alpha: Which Item to Delete? #shorts",
+    "description": "Cronbach's alpha, alpha if item deleted: compare each value with the overall alpha. Higher means that item weakens the scale; check its corrected item-total correlation (below .30 is a warning).\n\nFree tool, no SPSS: https://freestatisticaltools.com/cronbachs-alpha-calculator/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #cronbachsalpha #research",
+    "tags": [
+      "cronbach's alpha",
+      "alpha if item deleted",
+      "item-total correlation",
+      "reliability analysis",
+      "questionnaire reliability",
+      "statistics",
+      "spss alternative",
+      "free statistics calculator"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "cronbach's alpha",
+      "alpha if item deleted",
+      "item"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Read it in 40 seconds",
+      "title": "Which item should you delete?",
+      "subtitle": "One column in your Cronbach's alpha output tells you.",
+      "dur": 3.5,
+      "say": [
+        "Should you delete an item from your questionnaire scale?",
+        "One column answers it."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cronbachs-alpha-calculator/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 700
+          },
+          {
+            "do": "highlight",
+            "text": "Cronbach’s α",
+            "parent": 1,
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//tr[td[normalize-space()='TR3']]/td[last()]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//tr[td[normalize-space()='TR1']]/td[4]",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Here's a real four-item trust scale.",
+        "Load the example data.",
+        "Overall alpha is point eight three eight.",
+        "Now read alpha if item deleted, and compare it with the overall alpha. Trust three: point seven nine one. Lower, so deleting it hurts.",
+        "Then check the item-total correlation. Below point three is a warning. Trust one: point six five seven. It fits."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The rule",
+      "items": [
+        "α if deleted > overall α → item weakens the scale",
+        "Item-total r < .30 → item doesn't fit",
+        "Here: all four lower than .838 → keep all"
+      ],
+      "dur": 8,
+      "say": [
+        "So the rule: if alpha if deleted is higher than your overall alpha, that item weakens the scale.",
+        "Here all four are lower, so keep all four.",
+        "And only drop an item if its wording also doesn't fit."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Check your scale free",
+      "url": "freestatisticaltools.com/cronbachs-alpha-calculator",
+      "subtitle": "Alpha, item table and APA sentence. No login.",
+      "dur": 5,
+      "say": [
+        "Check yours free at freestatisticaltools dot com. It runs in your browser, no login, and your data stays on your device.",
+        "Full tutorial linked below."
+      ]
+    }
+  ],
+  "voice": "am_michael",
+  "thumbnail": {
+    "test": "Cronbach's Alpha",
+    "category": "Reliability and agreement",
+    "hook": "DELETE THIS ITEM?",
+    "number": "α = .838",
+    "number_label": "α if deleted: all lower",
+    "verdict": "keep all 4"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "format": "tutorial",
+  "seed": 17,
+  "youtube": {
+    "title": "Cronbach's Alpha Step by Step: Read It + APA (Free Tool)",
+    "description": "Cronbach's alpha step by step: check scale reliability, read alpha if item deleted and item-total r, report it in APA. Free tool: https://freestatisticaltools.com/cronbachs-alpha-calculator/\n\nIn this tutorial you test a 4-item trust scale (180 respondents), check the assumptions, read Cronbach's alpha, its 95% confidence interval, the corrected item-total correlations and alpha if item deleted, and copy an APA-style results sentence. You also see why one alpha for two constructs is a mistake.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/cronbachs-alpha-calculator/\nCheck dimensionality first: https://freestatisticaltools.com/exploratory-factor-analysis/\nMcDonald's omega, CR and AVE for all constructs: https://freestatisticaltools.com/reliability-and-validity-analysis/\n\nChapters\n\n#statistics #cronbachsalpha #questionnaire\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "cronbach's alpha",
+      "cronbach alpha",
+      "cronbach's alpha step by step",
+      "alpha if item deleted",
+      "item-total correlation",
+      "reliability analysis",
+      "questionnaire reliability",
+      "internal consistency",
+      "cronbach's alpha apa",
+      "spss reliability alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "cronbach's alpha",
+      "alpha if item deleted",
+      "reliability"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "Cronbach's Alpha, Step by Step",
+      "subtitle": "Is your questionnaire scale reliable? Check it, read it, report it in APA.",
+      "dur": 5,
+      "say": [
+        "Your examiner writes one line in the margin: is this scale reliable?",
+        "In the next few minutes you'll check it with Cronbach's alpha for free, see which items weaken it, and write the APA sentence that answers that comment."
+      ],
+      "chapter": "Is your scale reliable?"
+    },
+    {
+      "type": "bullets",
+      "heading": "What Cronbach's alpha tells you",
+      "items": [
+        "Do the items of one scale measure the same thing?",
+        "Example: 4 trust items, 180 customers, 1 to 5 Likert",
+        ".70 acceptable · .80 good · .90 excellent · above .95 redundant",
+        "Ratings by judges? Use kappa or ICC instead"
+      ],
+      "dur": 12,
+      "say": [
+        "Cronbach's alpha measures internal consistency: whether the items of one scale move together, so you can add them into one score.",
+        "Picture a thesis on customer trust. Four questions, trust one to trust four, answered by a hundred and eighty customers on a one to five scale.",
+        "Before you average those four answers into a trust score, you need to show they measure the same thing.",
+        "The usual benchmarks: point seven is acceptable, point eight good, point nine excellent, and above point nine five the items may simply repeat each other.",
+        "If instead you want agreement between raters or judges, use Cohen's kappa or the ICC, which are also on the site."
+      ],
+      "chapter": "What Cronbach's alpha is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "One construct per scale → Exploratory Factor Analysis tool",
+        "Reverse-worded items recoded first (else alpha drops, can turn negative)",
+        "Similar loadings (tau-equivalence) → if not, also report McDonald's ω"
+      ],
+      "dur": 12,
+      "say": [
+        "Check three things first.",
+        "One. The items measure one construct. Check this with the free exploratory factor analysis tool. If your questionnaire has several factors, run alpha separately for each subscale.",
+        "Two. Negatively worded items are reverse-coded before you run it. Otherwise alpha drops, and it can even turn negative.",
+        "Three. Alpha assumes the items load about equally on the construct. If the loadings differ a lot, also report McDonald's omega, which the reliability and validity tool on the site gives you."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Set up and run",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cronbachs-alpha-calculator/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "text": "Scale items",
+            "parent": 1,
+            "point": false
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Let's do it on freestatisticaltools dot com. It's free, runs in your browser, needs no login, and your data never leaves your device.",
+        "Click load example data. A hundred and eighty respondents answering trust, satisfaction and loyalty items. For your own study, paste your item columns from Excel or upload a CSV.",
+        "Under scale items, pick the items of one scale only. Here, trust one to trust four are selected.",
+        "Click run analysis. Results also update automatically when you change the items."
+      ],
+      "chapter": "Run it free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Read the output",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cronbachs-alpha-calculator/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 900
+          },
+          {
+            "do": "highlight",
+            "text": "Cronbach’s α",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "95% CI (Feldt)",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Mean inter-item r",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "TR1 3.13"
+          },
+          {
+            "do": "highlight",
+            "text": "TR3 3.11"
+          },
+          {
+            "do": "highlight",
+            "text": "The 4-item scale showed good internal consistency",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Now let's read every number.",
+        "Cronbach's alpha is point eight three eight. Good internal consistency.",
+        "The ninety-five percent confidence interval runs from point seven nine six to point eight seven four, so even the lower bound clears point seven.",
+        "The mean inter-item correlation is point five six five. Values between about point two and point five are typical, so these items are strongly related, but alpha is still well below the redundant zone.",
+        "Table one checks each item. The corrected item-total correlation shows how well an item fits the rest of the scale. Trust one has point six five seven. Anything below point three is a warning sign.",
+        "The last column, alpha if item deleted, tells you what would happen without that item. Trust three gives point seven nine one. Every value here is below point eight three eight, so removing any item would make the scale worse. Keep all four.",
+        "And here is your APA sentence: the four-item scale showed good internal consistency, Cronbach's alpha equals point eight four, ninety-five percent confidence interval point eight zero to point eight seven. Click copy and paste it into your methods chapter."
+      ],
+      "chapter": "Interpret alpha, item-total r and alpha if item deleted"
+    },
+    {
+      "type": "screen",
+      "chip": "Common mistake · one alpha for two scales",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cronbachs-alpha-calculator/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 900
+          },
+          {
+            "do": "click",
+            "text": "SAT1",
+            "after": 300
+          },
+          {
+            "do": "click",
+            "text": "SAT2",
+            "after": 300
+          },
+          {
+            "do": "click",
+            "text": "SAT3",
+            "after": 300
+          },
+          {
+            "do": "click",
+            "text": "SAT4",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "text": "Cronbach’s α",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Now the mistake I see most often.",
+        "A student puts every questionnaire item into one alpha.",
+        "Watch. I add the four satisfaction items to the four trust items.",
+        "Eight items from two different constructs.",
+        "And alpha goes up.",
+        "Point eight five zero, higher than the trust scale alone. That's because alpha rises with the number of items. A high alpha does not prove your items measure one thing. Run it per subscale, and check the structure with factor analysis."
+      ],
+      "chapter": "Common mistake: one alpha for the whole questionnaire"
+    },
+    {
+      "type": "bullets",
+      "heading": "Per subscale, from the same tool",
+      "items": [
+        "Trust (4 items): α = .838, 95% CI [.796, .874]",
+        "Satisfaction (4 items): α = .816, 95% CI [.768, .856]",
+        "Loyalty (3 items): α = .846, 95% CI [.802, .881]"
+      ],
+      "dur": 9,
+      "say": [
+        "Done properly, each subscale gets its own alpha.",
+        "Trust, point eight three eight.",
+        "Satisfaction, point eight one six.",
+        "Loyalty, point eight four six. All three are good."
+      ],
+      "chapter": "Alpha for each subscale"
+    },
+    {
+      "type": "bullets",
+      "heading": "What to report",
+      "items": [
+        "Number of items and α for each subscale",
+        "95% CI for α",
+        "Any item removed, and why (content, not just a higher α)",
+        "Reverse-coded items, if any"
+      ],
+      "dur": 9,
+      "say": [
+        "So, what goes in your thesis?",
+        "The number of items and alpha for each subscale, with its confidence interval.",
+        "Any item you removed, and the reason. Remove an item because of its content, not only to push alpha up.",
+        "And which items you reverse-coded."
+      ],
+      "chapter": "What to report"
+    },
+    {
+      "type": "cta",
+      "title": "Check your own scale",
+      "url": "freestatisticaltools.com/cronbachs-alpha-calculator",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "say": [
+        "Check your own scales at freestatisticaltools dot com, and if you'd like your whole thesis analysis done for you, that's on the site too.",
+        "Subscribe for a new free statistics tutorial every day."
+      ]
+    }
+  ],
+  "voice": "am_michael",
+  "thumbnail": {
+    "test": "Cronbach's Alpha",
+    "category": "Reliability and agreement",
+    "hook": "RELIABLE OR NOT?",
+    "number": "α = .838",
+    "number_label": "4 items · n = 180",
+    "verdict": "good",
+    "a": "ONE SCALE",
+    "b": "ALL ITEMS",
+    "groups": [
+      {
+        "name": "Trust",
+        "mean": 0.838
+      },
+      {
+        "name": "Satisf.",
+        "mean": 0.816
+      },
+      {
+        "name": "Loyalty",
+        "mean": 0.846
+      }
+    ]
+  }
+}
