@@ -71,6 +71,20 @@
      "skipped": "connection lacks organization posting permission (w_organization_social)"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "process",
+   "key": "process-m4",
+   "tutorial": "yE0EZ-LUQrU",
+   "short": "2dFlbhcu4ow",
+   "short_format": "apa",
+   "publish_at": {
+    "tutorial": "2026-12-22T13:00:00Z",
+    "short": "2026-12-22T11:15:00Z"
+   },
+   "playlist": "PLJP7Y6sticOM",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:15Z"
   }
  ]
 }
