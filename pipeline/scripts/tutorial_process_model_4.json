@@ -1,0 +1,308 @@
+{
+  "format": "tutorial",
+  "seed": 23,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "PROCESS Model 4: Simple Mediation | Free, No Login",
+    "description": "PROCESS Model 4 simple mediation analysis: test the indirect effect with a bootstrap confidence interval, no SPSS. Free tool: https://freestatisticaltools.com/process-macro-online/\n\nPart 1 of the PROCESS macro series. You test whether leadership improves performance through trust (250 employees), check the assumptions, read paths a, b, the direct, total and indirect effects, the completely standardized indirect effect, and copy the APA-style results sentence. You also see the two most common mediation mistakes.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/process-macro-online/\nCheck linearity and residuals: https://freestatisticaltools.com/multiple-regression-calculator/\nCheck scale reliability first: https://freestatisticaltools.com/cronbachs-alpha-calculator/\n\nNext in the series: Part 2, PROCESS Model 1 simple moderation.\n\nChapters\n\n#statistics #mediation #processmacro\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "process model 4",
+      "process macro",
+      "mediation analysis",
+      "simple mediation",
+      "indirect effect",
+      "bootstrap confidence interval",
+      "hayes process macro",
+      "process macro without spss",
+      "mediation analysis apa",
+      "partial mediation",
+      "complementary mediation",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "process model 4",
+      "mediation",
+      "indirect effect"
+    ]
+  },
+  "thumbnail": {
+    "test": "PROCESS Model 4",
+    "category": "Correlation and regression",
+    "hook": "THROUGH TRUST?",
+    "number": "a×b = 0.161",
+    "number_label": "95% CI [0.098, 0.232]",
+    "verdict": "mediated",
+    "a": "DIRECT",
+    "b": "INDIRECT",
+    "groups": [
+      {
+        "name": "Total",
+        "mean": 0.34
+      },
+      {
+        "name": "Direct",
+        "mean": 0.179
+      },
+      {
+        "name": "Indirect",
+        "mean": 0.161
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "PROCESS macro series · Part 1",
+      "title": "PROCESS Model 4: Simple Mediation",
+      "subtitle": "Test the indirect effect with a bootstrap CI. Free, no SPSS.",
+      "dur": 5,
+      "say": [
+        "Your hypothesis says leadership improves performance through trust. Your supervisor wants it tested with the PROCESS macro, and you don't have SPSS.",
+        "This is part one of our PROCESS macro series. By the end you'll run Model 4, read the indirect effect and its bootstrap interval, and write the APA sentence."
+      ],
+      "chapter": "Mediation without SPSS"
+    },
+    {
+      "type": "bullets",
+      "heading": "What Model 4 tests",
+      "items": [
+        "Example: Leadership → Trust → Performance (250 employees)",
+        "Paths: a (X→M), b (M→Y), c′ direct, c total",
+        "Indirect effect = a × b, tested with a bootstrap CI",
+        "\"When or for whom?\" → moderation (Model 1)"
+      ],
+      "dur": 12,
+      "say": [
+        "Mediation asks how an effect happens: does X influence Y through a mediator?",
+        "Example: two hundred and fifty employees rate their leader, their trust in that leader, and their own performance. Does leadership raise performance through trust?",
+        "Model 4 estimates path a, from X to the mediator, path b, from the mediator to Y, the direct effect c prime, and the total effect c.",
+        "The indirect effect is a times b, tested with a bootstrap confidence interval. That replaced the Sobel test and the Baron and Kenny steps.",
+        "Asking when, or for whom, an effect is stronger? That's moderation, Model 1, the next part of this series."
+      ],
+      "chapter": "What mediation and Model 4 are"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "Causal order X → M → Y (theory; ideally time-lagged data)",
+        "Linearity, residuals → Multiple Regression Calculator",
+        "Unequal residual variance? → choose HC3 standard errors",
+        "Independent cases · confounders as covariates · reliable scales"
+      ],
+      "dur": 12,
+      "say": [
+        "Check four things first.",
+        "One. Causal order: X before the mediator, the mediator before Y, by theory or by design. Time-lagged data makes this much stronger.",
+        "Two. Linear relationships. Check them in the free multiple regression calculator on the site: residual plot, Q-Q plot and Shapiro-Wilk.",
+        "Three. Constant residual variance. If the residual plot fans out, choose HC3 standard errors in the PROCESS tool.",
+        "Four. Independent cases, known confounders like tenure added as covariates, and reliable scales, checked with Cronbach's alpha."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Set up Model 4",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1200
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 4",
+            "after": 1500
+          },
+          {
+            "do": "select",
+            "label": "X (predictor)",
+            "value": "Leadership"
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//div[@role='group'][@aria-label='Mediators (M)']/..",
+            "point": false
+          },
+          {
+            "do": "select",
+            "label": "Y (outcome)",
+            "value": "Performance"
+          },
+          {
+            "do": "select",
+            "label": "Bootstrap samples",
+            "value": "5,000"
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "On freestatisticaltools dot com, open PROCESS macro online. It's free, runs in your browser, needs no login, and your data never leaves your device.",
+        "Click load example data. For your own study, paste columns from Excel or upload a CSV.",
+        "Under PROCESS model, choose Model 4, simple or parallel mediation.",
+        "X, the predictor, is leadership.",
+        "The mediator is trust. Select several and Model 4 becomes parallel mediation.",
+        "Y, the outcome, is performance.",
+        "Keep five thousand bootstrap samples, the same default as the SPSS macro.",
+        "Click run analysis."
+      ],
+      "chapter": "Run Model 4 free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Paths a, b and c′",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 900
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 4",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//*[contains(text(),'Conceptual diagram')]/ancestor::div[contains(@class,'rblock')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Leadership 0.3941"
+          },
+          {
+            "do": "highlight",
+            "text": "Trust 0.4087"
+          },
+          {
+            "do": "highlight",
+            "text": "Leadership 0.1793"
+          }
+        ]
+      },
+      "say": [
+        "Now read the output, one table at a time.",
+        "With Model 4 selected, the tool estimates two regressions.",
+        "The diagram confirms the setup: leadership, through trust, to performance, plus the direct path.",
+        "Table one is path a. Leadership predicts trust: b equals point three nine four, p below point zero zero one. Better leadership, more trust.",
+        "Table two gives path b. Trust predicts performance while holding leadership constant: point four zero nine, p below point zero zero one.",
+        "In the same table, leadership's coefficient of point one seven nine is the direct effect, c prime: what remains once trust is accounted for. It's still significant, p equals point zero zero six."
+      ],
+      "chapter": "Interpret paths a, b and the direct effect"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · Indirect effect and APA",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 900
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 4",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//*[contains(text(),'Total effect of Leadership')]/following::tr[td][1]"
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//*[contains(text(),'Direct effect of Leadership')]/following::tr[td][1]"
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//*[contains(text(),'Indirect effect: Leadership')]/following::tr[td][1]"
+          },
+          {
+            "do": "highlight",
+            "text": "which indicates partial"
+          },
+          {
+            "do": "highlight",
+            "text": "The indirect effect Leadership → Trust → Performance was significant",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Now the part your hypothesis depends on.",
+        "Further down are the effect tables.",
+        "Table three, the total effect c: point three four zero.",
+        "Table four, the direct effect: point one seven nine. Its interval excludes zero.",
+        "Table five, the indirect effect, a times b: point one six one, with a bootstrap interval from point zero nine eight to point two three two. Zero is not inside, so trust significantly mediates the effect.",
+        "Because the direct effect is also significant, this is partial mediation. And with both effects in the same direction, it's called complementary.",
+        "The APA sentence is written for you: b equals point one six one, ninety-five percent CI point zero nine eight to point two three two, five thousand bootstrap samples. Click copy and paste it into your results."
+      ],
+      "chapter": "Read the indirect effect and the APA sentence"
+    },
+    {
+      "type": "bullets",
+      "heading": "Effect size and two common mistakes",
+      "items": [
+        "Completely standardized indirect effect = .156",
+        "Share of total effect: .161 / .340 ≈ 47%",
+        "Mistake 1: \"total effect not significant, so stop\"",
+        "Mistake 2: claiming causation from one survey"
+      ],
+      "dur": 12,
+      "say": [
+        "How big is the effect?",
+        "The completely standardized indirect effect, in the last column of table five, is point one five six. There are no fixed cut-offs, so compare it with similar studies.",
+        "Trust carries about forty-seven percent of the total effect: point one six one over point three four zero.",
+        "The most common mistake: using the old Baron and Kenny rule and stopping when the total effect isn't significant. Always test a times b with the bootstrap interval.",
+        "Another: claiming causation from one survey. Your design, not the software, makes it causal."
+      ],
+      "chapter": "Effect size and common mistakes"
+    },
+    {
+      "type": "bullets",
+      "heading": "What to report",
+      "items": [
+        "Model 4, N = 250, 5,000 percentile bootstrap samples",
+        "Paths a, b, c′ and c with SE, p and CI",
+        "Indirect effect, 95% bootstrap CI, standardized effect",
+        "Type: partial (complementary) mediation"
+      ],
+      "dur": 9,
+      "say": [
+        "What goes in your thesis?",
+        "Model number, sample size and five thousand bootstrap samples.",
+        "Paths a and b, the direct and total effects, with standard errors and intervals. Copy table pastes them into Word.",
+        "The indirect effect, its bootstrap interval and the standardized effect.",
+        "And the type: partial, complementary mediation."
+      ],
+      "chapter": "What to report"
+    },
+    {
+      "type": "cta",
+      "title": "Run your own mediation",
+      "url": "freestatisticaltools.com/process-macro-online",
+      "subtitle": "Free · runs in your browser · no login · Next: Part 2, Model 1 moderation",
+      "dur": 6,
+      "say": [
+        "Run your own Model 4 at freestatisticaltools dot com. Next in the PROCESS series, part two: Model 1, simple moderation.",
+        "If you'd like your whole thesis analysis done for you, that's on the site too. Subscribe for a new free statistics tutorial every day."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "format": "short",
+  "seed": 11,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "How to Report Mediation in APA (PROCESS Model 4) #shorts",
+    "description": "How to report mediation in APA style from PROCESS Model 4: the indirect effect b, its 95% bootstrap CI, the number of bootstrap samples and the model number. Zero outside the CI means significant mediation.\n\nFree tool, no SPSS: https://freestatisticaltools.com/process-macro-online/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #mediation #processmacro",
+    "tags": [
+      "report mediation apa",
+      "process model 4",
+      "mediation analysis",
+      "indirect effect",
+      "bootstrap confidence interval",
+      "process macro",
+      "statistics",
+      "free statistics calculator"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "mediation",
+      "apa",
+      "process model 4"
+    ]
+  },
+  "thumbnail": {
+    "test": "PROCESS Model 4",
+    "category": "Correlation and regression",
+    "hook": "REPORT MEDIATION RIGHT",
+    "number": "b = 0.161",
+    "number_label": "95% CI [0.098, 0.232]",
+    "verdict": "zero not inside"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "APA in 45 seconds",
+      "title": "Report mediation in one sentence",
+      "subtitle": "PROCESS Model 4: the four things it must contain.",
+      "dur": 3.5,
+      "say": [
+        "Your mediation result needs one sentence in your results chapter.",
+        "Here's exactly what goes in it."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "steps": [
+          {"do": "click", "text": "Load example data", "after": 700},
+          {"do": "select", "label": "PROCESS model", "value": "Model 4", "after": 1500},
+          {"do": "highlight", "selector": "xpath=//*[contains(text(),'Indirect effect: Leadership')]/following::tr[td][1]", "point": false},
+          {"do": "highlight", "text": "The indirect effect Leadership → Trust → Performance was significant", "parent": 1, "point": false}
+        ]
+      },
+      "say": [
+        "Real data: does leadership raise performance through trust?",
+        "Load the example data.",
+        "Pick PROCESS Model 4.",
+        "Read the indirect effect: point one six one. Bootstrap interval, point zero nine eight to point two three two. Zero isn't inside, so it's significant.",
+        "And the tool writes the sentence for you. Copy it."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Your sentence needs",
+      "items": [
+        "The path: X → M → Y",
+        "b = 0.161 (the indirect effect)",
+        "95% CI [0.098, 0.232]",
+        "5,000 bootstrap samples, PROCESS Model 4"
+      ],
+      "dur": 8,
+      "say": [
+        "So the sentence needs four things.",
+        "The path.",
+        "The indirect effect, b.",
+        "Its ninety-five percent bootstrap interval.",
+        "And the bootstrap samples with the model number. No p value: the interval is the test."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Run PROCESS free",
+      "url": "freestatisticaltools.com/process-macro-online",
+      "subtitle": "Model 4 and every other model. No SPSS, no login.",
+      "dur": 5,
+      "say": [
+        "Run yours free at freestatisticaltools dot com. It runs in your browser, no login, and your data stays on your device.",
+        "Full tutorial linked below."
+      ]
+    }
+  ]
+}
