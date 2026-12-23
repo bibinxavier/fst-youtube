@@ -109,6 +109,19 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "standard",
+   "key": "Chi-Square Test of Independence",
+   "tutorial": "YvTRevpEmnk",
+   "short": "Kg8D6WYfhmM",
+   "short_format": "when",
+   "publish_at": {
+    "tutorial": "2026-12-23T13:00:00Z",
+    "short": "2026-12-23T11:15:00Z"
+   },
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:15Z"
   }
  ]
 }
