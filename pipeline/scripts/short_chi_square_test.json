@@ -1,0 +1,123 @@
+{
+  "format": "short",
+  "seed": 17,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Chi-Square or Fisher's Exact Test? One Simple Rule #shorts",
+    "description": "Chi square test or Fisher's exact test? Look at the expected counts: at least 5 in 80% of cells and none below 1 means chi-square is fine; a small 2x2 table that fails needs Fisher's exact test.\n\nFree tool, no SPSS: https://freestatisticaltools.com/chi-square-test-calculator/\nFisher's exact test: https://freestatisticaltools.com/fishers-exact-test-calculator/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #chisquare #research",
+    "tags": [
+      "chi square test",
+      "fisher's exact test",
+      "chi square vs fisher exact",
+      "expected counts",
+      "chi square assumptions",
+      "statistics",
+      "research methods",
+      "free statistics calculator"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "chi square",
+      "fisher's exact test",
+      "expected counts"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Which test?",
+      "title": "Chi-square or Fisher's exact?",
+      "subtitle": "One number decides it.",
+      "dur": 3.5,
+      "say": [
+        "Chi-square or Fisher's exact test? One number decides it."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The rule",
+      "items": [
+        "Look at EXPECTED counts, not observed",
+        "≥ 5 in 80% of cells, none below 1 → chi-square",
+        "Small 2×2 that fails → Fisher's exact"
+      ],
+      "dur": 8,
+      "say": [
+        "Look at the expected counts, not the counts you observed.",
+        "At least five in eighty percent of cells, and none below one? Chi-square is fine.",
+        "A small two by two table that fails? Use Fisher's exact test."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/chi-square-test-calculator/",
+        "steps": [
+          {
+            "do": "select",
+            "label": "Data format",
+            "value": "Contingency table (counts)",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "text": "Never 112 (93.5)",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "0% of cells have expected counts",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "χ²(4, N = 343) = 25.34",
+            "parent": 1,
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Real table: smoking and disease severity.",
+        "Switch to contingency table.",
+        "Numbers in brackets are expected counts.",
+        "The note checks them for you: none below five, the smallest is twelve.",
+        "So chi-square it is: twenty-five point three four, p below point zero zero one."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "One more case",
+      "items": [
+        "Same people measured twice (yes/no)?",
+        "Neither test → use McNemar"
+      ],
+      "dur": 5,
+      "say": [
+        "Same people answering yes or no twice? Use McNemar instead."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Check yours free",
+      "url": "freestatisticaltools.com/chi-square-test-calculator",
+      "subtitle": "Expected counts checked for you. No login.",
+      "dur": 5,
+      "say": [
+        "Run it free in your browser at freestatisticaltools dot com. No login, data stays on your device.",
+        "Full tutorial linked below."
+      ]
+    }
+  ],
+  "thumbnail": {
+    "test": "Chi-Square Test",
+    "category": "Categorical data",
+    "hook": "CHI-SQUARE OR FISHER?",
+    "number": "min 12.07",
+    "number_label": "Expected count",
+    "verdict": "chi-square OK",
+    "a": "CHI-SQUARE",
+    "b": "FISHER'S EXACT"
+  }
+}

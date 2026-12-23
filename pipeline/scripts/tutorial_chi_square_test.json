@@ -1,0 +1,226 @@
+{
+  "format": "tutorial",
+  "seed": 23,
+  "youtube": {
+    "title": "Chi-Square Test of Independence Step by Step + APA (Free)",
+    "description": "Chi square test of independence with Cramer's V and residuals, free: https://freestatisticaltools.com/chi-square-test-calculator/ Check expected counts, read the adjusted residuals, and report it in APA style. No SPSS needed.\n\nIn this tutorial you test whether smoking status is related to disease severity in 343 patients, check the expected-count assumption, read the Pearson chi-square, Cramer's V with the right benchmarks for your table size, and the adjusted standardized residuals that show which cells drive the association, then copy the APA-style results sentence. You also see the most common chi-square mistake.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/chi-square-test-calculator/\nSmall 2x2 table? Fisher's exact test: https://freestatisticaltools.com/fishers-exact-test-calculator/\nPaired yes/no data? McNemar test: https://freestatisticaltools.com/mcnemar-test-calculator/\n\nChapters\n\n#statistics #chisquare #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "chi square test of independence",
+      "chi square test",
+      "chi square test step by step",
+      "cramer's v",
+      "adjusted standardized residuals",
+      "expected counts",
+      "chi square apa format",
+      "contingency table",
+      "crosstabs",
+      "fisher's exact test",
+      "spss alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "chi square test of independence",
+      "cramer's v",
+      "residuals"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "Chi-Square Test of Independence",
+      "subtitle": "Two categorical variables. Are they related, how strongly, and which cells drive it?",
+      "dur": 5,
+      "say": [
+        "Your survey has two category questions, and your supervisor wants to know if they are related.",
+        "In the next few minutes you'll run a chi-square test of independence for free, see exactly which categories drive the result, and write the APA sentence for your thesis."
+      ],
+      "chapter": "Are two categories related?"
+    },
+    {
+      "type": "bullets",
+      "heading": "What the chi-square test answers",
+      "items": [
+        "Are two categorical variables associated, or independent?",
+        "Example: smoking status × disease severity in 343 patients",
+        "Compares observed counts with counts expected if unrelated",
+        "Small 2×2 table → Fisher's exact · paired data → McNemar"
+      ],
+      "dur": 12,
+      "say": [
+        "The chi-square test of independence asks one question.",
+        "Are two categorical variables associated, or are they independent of each other?",
+        "Picture a health study of three hundred and forty-three patients. Is smoking status, never, former or current, related to disease severity, none, mild or severe?",
+        "The test compares the counts you observed with the counts you would expect if the two variables had nothing to do with each other.",
+        "If your table is a small two by two, use Fisher's exact test instead. And if the same people are measured twice, use the McNemar test."
+      ],
+      "chapter": "What the chi-square test is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "Raw counts, not percentages",
+        "Independent cases: each person counted in one cell only",
+        "Expected counts ≥ 5 in 80% of cells, none below 1 → the tool checks this",
+        "Fails → Fisher's exact test, or merge sparse categories"
+      ],
+      "dur": 12,
+      "say": [
+        "Check three things first.",
+        "Your table holds raw counts, not percentages.",
+        "Each case is independent, so every person appears in exactly one cell. Repeated measures on the same people break this.",
+        "And the expected counts are large enough: at least five in eighty percent of cells, and none below one. You don't need to calculate this. The tool checks it and tells you in a note under the results.",
+        "If it fails, use the free Fisher's exact test on the site, or merge categories that have very few cases."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Enter the table and run",
+      "screen": {
+        "url": "https://freestatisticaltools.com/chi-square-test-calculator/",
+        "steps": [
+          {
+            "do": "select",
+            "label": "Data format",
+            "value": "Contingency table (counts)",
+            "after": 1400
+          },
+          {
+            "do": "highlight",
+            "text": "3 rows, 4 variables",
+            "parent": 1
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Let's run it on freestatisticaltools dot com. It's free, runs in your browser, needs no login, and your data never leaves your device.",
+        "Set the data format to contingency table. If you have one row per person instead, keep raw data and pick a row variable and a column variable.",
+        "The example table loads: smoking status in the first column, and the counts for no disease, mild and severe beside it. For your own study, paste your table from Excel with labels in the first column.",
+        "Click run analysis. Results also update automatically when you change an option."
+      ],
+      "chapter": "Run it free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Read the output",
+      "screen": {
+        "url": "https://freestatisticaltools.com/chi-square-test-calculator/",
+        "steps": [
+          {
+            "do": "select",
+            "label": "Data format",
+            "value": "Contingency table (counts)",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "text": "Never 112 (93.5)"
+          },
+          {
+            "do": "highlight",
+            "text": "0% of cells have expected counts"
+          },
+          {
+            "do": "highlight",
+            "text": "Pearson χ² 25.34"
+          },
+          {
+            "do": "highlight",
+            "text": "Cramér’s V .192"
+          },
+          {
+            "do": "highlight",
+            "text": "Never 4.13"
+          },
+          {
+            "do": "highlight",
+            "text": "Current -3.91"
+          },
+          {
+            "do": "highlight",
+            "text": "χ²(4, N = 343) = 25.34",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Now let's read every table.",
+        "Table one is the crosstab. Each cell shows the observed count, with the expected count in brackets. Among never smokers, nine had severe disease, where about twenty were expected.",
+        "The note under table two checks the assumption. No cells have expected counts below five, the smallest is twelve point zero seven, so the chi-square test is valid here.",
+        "Table two gives the test. Pearson chi-square is twenty-five point three four, with four degrees of freedom, and p is below point zero zero one. Smoking status and disease severity are associated.",
+        "For strength, read Cramér's V, point one nine two. The tool labels this weak. For a table with three columns, Cohen's benchmarks are about point zero seven small, point two one medium and point three five large, so it sits between small and medium.",
+        "Table three shows where the association comes from. Adjusted residuals beyond plus or minus one point nine six matter. Never smokers have more cases with no disease than expected, four point one three, and fewer severe cases, minus three point five two.",
+        "Current smokers show the opposite pattern: fewer with no disease, minus three point nine one, and more severe cases, three point five eight.",
+        "And here is your APA sentence: chi-square, four, N equals three hundred forty-three, equals twenty-five point three four, p less than point zero zero one, V equals point one nine two. Click copy and paste it into your results chapter."
+      ],
+      "chapter": "Interpret chi-square, Cramer's V and residuals"
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistake",
+      "items": [
+        "✗ Entering percentages instead of counts",
+        "Chi-square depends on sample size: % changes N and the p-value",
+        "✓ Enter raw counts · report percentages in the text"
+      ],
+      "dur": 9,
+      "say": [
+        "Here's the mistake I see most often.",
+        "A student types percentages into the table instead of counts.",
+        "But chi-square depends on how many people are in each cell, so percentages change the sample size and give the wrong p-value.",
+        "Always enter raw counts, and mention the percentages in your text."
+      ],
+      "chapter": "Common mistake: percentages instead of counts"
+    },
+    {
+      "type": "bullets",
+      "heading": "What to report",
+      "items": [
+        "The crosstab with counts (and row %)",
+        "χ²(df, N = …) = value, p",
+        "Cramér's V as effect size",
+        "Cells with residuals beyond ±1.96"
+      ],
+      "dur": 9,
+      "say": [
+        "So, what goes in your results section?",
+        "The crosstab with counts, and row percentages if they help.",
+        "Chi-square with its degrees of freedom, the sample size, and the p-value.",
+        "Cramér's V as the effect size.",
+        "And the cells whose residuals go beyond one point nine six, so readers see where the association lies."
+      ],
+      "chapter": "What to report"
+    },
+    {
+      "type": "cta",
+      "title": "Run it on your own data",
+      "url": "freestatisticaltools.com/chi-square-test-calculator",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "say": [
+        "Run your own chi-square test at freestatisticaltools dot com, and if you'd like your whole thesis analysis done for you, that's on the site too.",
+        "Subscribe for a new free statistics tutorial every day."
+      ]
+    }
+  ],
+  "voice": "am_michael",
+  "thumbnail": {
+    "test": "Chi-Square Test",
+    "category": "Categorical data",
+    "hook": "ARE THEY RELATED?",
+    "number": "p < .001",
+    "number_label": "χ²(4) = 25.34",
+    "verdict": "significant",
+    "a": "CHI-SQUARE",
+    "b": "FISHER'S EXACT"
+  }
+}
