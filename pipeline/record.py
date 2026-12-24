@@ -108,6 +108,10 @@ def record(spec, out_dir, fmt):
         b = p.chromium.launch(channel="chrome", args=["--hide-scrollbars"])
         ctx = b.new_context(viewport=vp, device_scale_factor=dsf, color_scheme=spec.get("theme", "light"))
         ctx.add_init_script("document.addEventListener('DOMContentLoaded', () => (" + OVERLAY_JS.strip() + ")());")
+        if spec.get("hide"):  # CSS selectors of pop-ups to keep out of the recording (e.g. a timed promo slide-in)
+            css = ",".join(spec["hide"]) + "{display:none !important}"
+            ctx.add_init_script("document.addEventListener('DOMContentLoaded', () => { const s=document.createElement('style');"
+                                " s.textContent=" + json.dumps(css) + "; document.head.appendChild(s); });")
         page = ctx.new_page()
         # Chrome screencast: full device-pixel frames with timestamps
         frames = []; cdp = ctx.new_cdp_session(page)

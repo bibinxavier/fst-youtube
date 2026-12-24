@@ -1,0 +1,116 @@
+{
+  "format": "short",
+  "seed": 19,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Reflective or Formative? One Question Decides #shorts",
+    "description": "Reflective vs formative constructs in PLS-SEM: ask whether dropping one item changes the construct's meaning. No means reflective (interchangeable items), yes means formative (each item a facet).\n\nFree PLS-SEM tool, no login: https://freestatisticaltools.com/pls-sem/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\n#plssem #sem #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "reflective vs formative",
+      "pls-sem",
+      "reflective and formative constructs",
+      "formative measurement model",
+      "structural equation modeling",
+      "pls-sem tutorial",
+      "research methods",
+      "free statistics software"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "reflective vs formative",
+      "pls-sem",
+      "constructs"
+    ]
+  },
+  "thumbnail": {
+    "test": "PLS-SEM",
+    "category": "Structural equation modeling",
+    "hook": "REFLECTIVE OR FORMATIVE?",
+    "number": "Drop 1 item",
+    "number_label": "The test",
+    "verdict": "meaning changes?",
+    "a": "REFLECTIVE",
+    "b": "FORMATIVE"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "PLS-SEM rule",
+      "title": "Reflective or formative?",
+      "subtitle": "One question decides it.",
+      "dur": 3.5,
+      "say": [
+        "Reflective or formative construct? One question decides it."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The rule",
+      "dur": 8,
+      "items": [
+        "Drop one item. Does the meaning change?",
+        "No → REFLECTIVE (items interchangeable)",
+        "Yes → FORMATIVE (each item a facet)"
+      ],
+      "say": [
+        "Imagine dropping one item. Does the meaning of the construct change?",
+        "No? It's reflective. Three trust items saying the same thing in different words.",
+        "Yes? It's formative. Income, education and occupation each build socioeconomic status."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1300
+          },
+          {
+            "do": "highlight",
+            "selector": "[data-cc=TR] .seg"
+          },
+          {
+            "do": "click",
+            "selector": "[data-mode='TR|B']",
+            "after": 900
+          },
+          {
+            "do": "click",
+            "text": "Text",
+            "after": 1100
+          },
+          {
+            "do": "highlight",
+            "selector": "#syntax",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "In the free PLS-SEM tool, load the sample data,",
+        "and click build the model.",
+        "Every construct has a reflective or formative switch.",
+        "Click formative,",
+        "then open text.",
+        "The syntax changes from equals tilde to less than tilde. Formative constructs are judged by weights and VIF, not alpha and AVE."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Try it free",
+      "url": "freestatisticaltools.com/pls-sem",
+      "subtitle": "Free · no login · runs in your browser",
+      "dur": 4,
+      "say": [
+        "Free, runs in your browser, no login, and your data stays on your device: freestatisticaltools dot com. Full tutorial linked."
+      ]
+    }
+  ]
+}

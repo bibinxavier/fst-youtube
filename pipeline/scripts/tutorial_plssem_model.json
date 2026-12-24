@@ -1,0 +1,357 @@
+{
+  "format": "tutorial",
+  "seed": 31,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "PLS-SEM Tutorial Part 1: Data and Model | Free, No Login",
+    "description": "PLS-SEM tutorial, Part 1: load your survey data, screen skewness and kurtosis, and draw a structural equation model with reflective vs formative constructs, free: https://freestatisticaltools.com/pls-sem/\n\nPart 1 of the PLS-SEM Step by Step series. Using a technology acceptance study (300 respondents, 20 survey items, 6 constructs), you load the data, read the descriptive statistics table, group items into constructs by their prefix, decide reflective or formative, add paths, a moderator and the automatically detected mediation routes, check the model in text syntax, run a first estimate (R², SRMR) and copy the methods paragraph the tool writes for you.\n\nFree PLS-SEM software (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/pls-sem/\nTry it with sample data: https://freestatisticaltools.com/pls-sem/app/?sample=1\nReverse-code or clean items first: https://freestatisticaltools.com/data-cleaning-tool/\n\nNext in the series: Part 2, reliability and convergent validity (loadings, Cronbach's alpha, rho_A, composite reliability, AVE).\n\nChapters\n\n#plssem #sem #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "pls-sem tutorial",
+      "pls-sem",
+      "partial least squares structural equation modeling",
+      "structural equation modeling",
+      "reflective vs formative",
+      "reflective and formative constructs",
+      "pls-sem free software",
+      "smartpls alternative free",
+      "sem model drawing",
+      "skewness and kurtosis",
+      "measurement model",
+      "structural model",
+      "thesis data analysis",
+      "free statistics software"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "pls-sem tutorial",
+      "reflective vs formative",
+      "structural equation model"
+    ]
+  },
+  "thumbnail": {
+    "test": "PLS-SEM Part 1",
+    "category": "Structural equation modeling",
+    "hook": "DRAW YOUR MODEL",
+    "number": "R² = .413",
+    "number_label": "Intention · 300 cases",
+    "verdict": "model runs",
+    "a": "REFLECTIVE",
+    "b": "FORMATIVE",
+    "groups": [
+      {
+        "name": "R² BI",
+        "mean": 0.413
+      },
+      {
+        "name": "R² UB",
+        "mean": 0.241
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "PLS-SEM series · Part 1",
+      "title": "PLS-SEM: Load Data and Draw the Model",
+      "subtitle": "Screen your items, build constructs, add paths. Free, no login.",
+      "dur": 5,
+      "chapter": "Your SEM model, without paid software",
+      "say": [
+        "Your thesis has six constructs, twenty survey items, and a model your supervisor wants tested with PLS-SEM. Your software trial has run out.",
+        "This is part one of our PLS-SEM step by step series. By the end you'll have your data loaded and screened, your model drawn, and a first estimate running, free."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "What PLS-SEM does and when to use it",
+      "dur": 12,
+      "chapter": "What PLS-SEM is and when to use it",
+      "items": [
+        "Measures constructs from survey items AND tests the paths between them",
+        "Example: technology acceptance, 300 users: PE, EE, SI, Trust → Intention → Use",
+        "Choose PLS-SEM to predict, for complex models, formative constructs",
+        "Testing whether a theory fits as a whole? → CB-SEM (model fit)"
+      ],
+      "say": [
+        "PLS-SEM does two jobs at once. It measures each construct from its survey items, and it estimates the paths between those constructs.",
+        "Our example is a technology acceptance study, built on the well known UTAUT model. Three hundred users rate performance expectancy, effort expectancy, social influence and trust. Do these predict their intention to use a system, and does intention predict actual use?",
+        "Choose PLS-SEM when your goal is explaining and predicting outcomes, when the model is complex, or when some constructs are formative.",
+        "If you need to confirm that a theory fits the data as a whole, with chi-square and fit indices, that's covariance-based SEM, our CB-SEM series."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Data requirements and checks",
+      "dur": 12,
+      "chapter": "Data requirements and assumptions",
+      "items": [
+        "One row per respondent, one column per item, shared prefix: PE1, PE2 …",
+        "Sample size: inverse square root method → ~155 cases for a path of 0.2",
+        "Missing data under ~5% · no normality needed, but report skewness/kurtosis",
+        "Negatively worded items? Reverse-code first → Data Cleaning Tool"
+      ],
+      "say": [
+        "Before you load anything, check four things.",
+        "One. Layout: one row per respondent, one column per item, and item names that share a prefix, like P E one, P E two. The tool uses that prefix to build constructs.",
+        "Two. Sample size. The old ten times rule is outdated. The inverse square root method says you need about one hundred and fifty five cases to detect a path of point two at the five percent level.",
+        "Three. Missing data: keep it under about five percent per item. And PLS-SEM doesn't assume normal data, but reviewers expect skewness and kurtosis in your methods section.",
+        "Four. Reverse-code negatively worded items first. The free data cleaning and coding tool on the site does that."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load and screen the data",
+      "chapter": "Load and screen data free on freestatisticaltools.com",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "#dataSummary",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "PE1 300",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "EE4 300",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Highlighted: |skewness|",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "#missingMode"
+          }
+        ]
+      },
+      "say": [
+        "Open freestatisticaltools dot com, P L S dash S E M, and click try it with sample data. It's free, runs in your browser, needs no login, and your data never leaves your device.",
+        "The sample study loads: three hundred cases, twenty one numeric columns, zero missing cells. For your own study, drop a CSV or Excel file into the box on the left.",
+        "Below is the descriptive statistics table. Performance expectancy item one: mean four point six three on a seven point scale, standard deviation one point two four.",
+        "The most skewed item is effort expectancy item four, at minus point two seven. Across all twenty items, skewness runs from minus point two seven to point one zero, and excess kurtosis from minus point seven five to point two five.",
+        "The tool highlights any item with absolute skewness above two, or excess kurtosis above seven. None are highlighted here, so the distributions are unremarkable.",
+        "If your file has gaps, choose how to handle them here: remove incomplete cases, or replace with the item mean."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Constructs, paths, moderation",
+      "chapter": "Draw the model: constructs and paths",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "[data-cc=PE]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "[data-cc=PE] .seg"
+          },
+          {
+            "do": "highlight",
+            "selector": "#pool",
+            "parent": 1,
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()='Paths']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "moderates",
+            "parent": 1,
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()='Mediation']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "click",
+            "text": "Text",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "selector": "#syntax",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Step two is the model.",
+        "Click build the model. Constructs are on the left, the path diagram on the right.",
+        "Each construct is a group of items. Performance expectancy, P E, holds items one to four. With your own data, click an unassigned item and the tool places it in a construct named after its prefix.",
+        "Under each construct, choose reflective or formative. All six here are reflective. We'll come back to that choice in a moment.",
+        "Age isn't a survey item, so it stays unassigned. Keep demographics out of your constructs.",
+        "Paths are arrows from cause to effect: pick a cause, pick an effect, click add. Here there are six. Four constructs predict intention, then intention and effort expectancy predict use behaviour.",
+        "Moderation has its own box. Here trust moderates the effect of performance expectancy on intention. That's part eight of this series.",
+        "Mediation is found for you. The tool lists four indirect routes, such as performance expectancy, through intention, to use, and tests each one automatically.",
+        "Prefer typing? Click text.",
+        "Here is the same model as syntax. Equals tilde means reflective, less than tilde means formative, and a single tilde lists an outcome's predictors. Edits here update the visual builder, and the reverse."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Reflective or formative? One test",
+      "dur": 12,
+      "chapter": "Reflective vs formative constructs",
+      "items": [
+        "Ask: if I drop one item, does the construct's meaning change?",
+        "No → REFLECTIVE: items interchangeable, correlated (Trust: TR1–TR3)",
+        "Yes → FORMATIVE: each item a different facet (SES: income, education, job)",
+        "Reflective → loadings, α, AVE (Part 2) · Formative → weights, VIF (Part 4)"
+      ],
+      "say": [
+        "How do you decide reflective or formative? Ask one question.",
+        "If I drop one item, does the meaning of the construct change?",
+        "If not, it's reflective. The construct causes the items, so they are interchangeable and correlate highly. Three trust items asking the same thing in different words are reflective.",
+        "If yes, it's formative. Each item is a different facet that builds the construct, like income, education and occupation forming socioeconomic status. Drop education and you've changed what you're measuring.",
+        "The choice decides how you assess quality. Reflective constructs use loadings, alpha and AVE, part two. Formative constructs use weights and VIF, part four."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · First estimate and methods text",
+      "chapter": "Run a first estimate and read R² and SRMR",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "select",
+            "selector": "#setBoot",
+            "value": "None (estimates only)",
+            "after": 900
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1800
+          },
+          {
+            "do": "highlight",
+            "text": "converged after 5 iterations",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "R² BI",
+            "parent": 1,
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "SRMR (saturated)",
+            "parent": 1,
+            "point": false
+          },
+          {
+            "do": "click",
+            "text": "Export",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()='Methods paragraph']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Step three: a first estimate, to check the model works before the detailed parts of this series.",
+        "Click build the model,",
+        "then continue to run. The summary confirms three hundred cases, six constructs, twenty items and six paths.",
+        "For a quick check, set bootstrap subsamples to none, estimates only. For your final results you'll use five thousand, in part five.",
+        "Click run analysis.",
+        "It converged after five iterations. If a model fails to converge, check for a construct with a single item or an item that never varies.",
+        "R squared for intention is point four one three: the four predictors explain forty one percent of its variance. By the common benchmarks, point two five is weak, point five moderate and point seven five substantial, so this sits between weak and moderate. Use behaviour has point two four one.",
+        "SRMR is point zero four six, under the point zero eight cut-off. Treat it as a rough guide in PLS-SEM, not a strict fit test.",
+        "Now open export.",
+        "The tool drafts your methods paragraph: the algorithm, weighting scheme, number of constructs and cases, and the criteria you'll report. Click copy, paste it into your methods chapter, and check it against your study."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistake",
+      "dur": 9,
+      "chapter": "Common mistake: unreversed items",
+      "items": [
+        "✗ Loading negatively worded items as they are",
+        "They load negatively and drag down α and AVE",
+        "✓ Reverse-code first (8 − score on a 7-point scale), then load"
+      ],
+      "say": [
+        "The most common mistake at this stage: loading negatively worded items without reverse-coding them.",
+        "An item like, I find this system confusing, runs opposite to the rest of its construct. It loads negatively and drags down alpha and AVE.",
+        "Reverse-code it first. On a seven point scale, the new score is eight minus the old score. Then load the clean file."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "What to report from Part 1",
+      "dur": 9,
+      "chapter": "What to report",
+      "items": [
+        "Sample size and its justification (inverse square root method)",
+        "Missing data and how it was handled",
+        "Skewness −0.27 to 0.10 · excess kurtosis −0.75 to 0.25",
+        "Each construct's mode (reflective/formative) + software citation"
+      ],
+      "say": [
+        "From this part, your methods section reports four things.",
+        "Your sample size, and how you justified it.",
+        "How much data was missing and how you handled it.",
+        "The range of skewness and kurtosis. For this sample: skewness from minus point two seven to point one zero, and excess kurtosis from minus point seven five to point two five.",
+        "And whether each construct is reflective or formative, with the software citation. The drafted methods paragraph covers that last part for you."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build your model now",
+      "url": "freestatisticaltools.com/pls-sem",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "chapter": "Next: Part 2, reliability and validity",
+      "say": [
+        "Build your own model at freestatisticaltools dot com, slash P L S dash S E M. Free, browser-based, no login.",
+        "Next is part two: reliability and convergent validity, with loadings, alpha, composite reliability and AVE. And if you need your thesis analysed, the link is in the description."
+      ]
+    }
+  ]
+}
