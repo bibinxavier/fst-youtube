@@ -146,6 +146,20 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "sem",
+   "key": "plssem-model",
+   "tutorial": "DN5LMEKDtSs",
+   "short": "HRGpBvLKAao",
+   "short_format": "rule",
+   "publish_at": {
+    "tutorial": "2026-12-24T13:00:00Z",
+    "short": "2026-12-24T11:15:00Z"
+   },
+   "playlist": "PLLPiCfinO9t8",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:15Z"
   }
  ]
 }
