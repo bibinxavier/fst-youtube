@@ -184,6 +184,19 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "standard",
+   "key": "Multiple Linear Regression",
+   "tutorial": "zz7BgsUIhAM",
+   "short": "XWhi8-Ipnu8",
+   "short_format": "mistake",
+   "publish_at": {
+    "tutorial": "2026-12-25T13:00:00Z",
+    "short": "2026-12-25T11:15:00Z"
+   },
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:15Z"
   }
  ]
 }
