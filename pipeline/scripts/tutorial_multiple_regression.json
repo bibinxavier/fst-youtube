@@ -1,0 +1,275 @@
+{
+  "format": "tutorial",
+  "seed": 25,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "Multiple Linear Regression Step by Step + APA (Free)",
+    "description": "Multiple linear regression with VIF, standardized beta and APA reporting, free: https://freestatisticaltools.com/multiple-regression-calculator/ Check the assumptions, read R squared, B and beta, and copy the APA sentence. No SPSS needed.\n\nIn this tutorial you predict exam scores of 90 students from study hours, motivation, anxiety and teaching group. You check sample size, linearity, constant variance, normal residuals (Shapiro-Wilk), independence (Durbin-Watson) and multicollinearity (VIF), then read R squared, adjusted R squared, the model F test and every coefficient, learn how text predictors become dummy variables, and see why the biggest B is not the most important predictor.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/multiple-regression-calculator/\nOne predictor only? Simple linear regression: https://freestatisticaltools.com/simple-linear-regression-calculator/\nYes/no outcome? Binary logistic regression: https://freestatisticaltools.com/binary-logistic-regression-calculator/\n\nChapters\n0:00 Which predictors really matter?\n0:17 What multiple regression is and when to use it\n0:46 Assumptions and how to check them\n1:21 Run it free on freestatisticaltools.com\n1:55 Interpret R², the F test and the assumption checks\n2:48 Interpret B, beta, p and the APA sentence\n3:56 Common mistake: ranking predictors by B\n4:17 What to report\n4:37 Run it on your own data\n\n#statistics #regression #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "multiple linear regression",
+      "multiple regression",
+      "multiple regression step by step",
+      "regression analysis",
+      "standardized beta",
+      "vif multicollinearity",
+      "r squared",
+      "adjusted r squared",
+      "dummy variables regression",
+      "regression apa format",
+      "regression assumptions",
+      "spss alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "multiple linear regression",
+      "vif",
+      "apa"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "Multiple Linear Regression",
+      "subtitle": "Several predictors, one outcome. Which ones really matter?",
+      "dur": 5,
+      "say": [
+        "Four possible predictors, one outcome, and your supervisor asks which ones actually matter once the others are controlled.",
+        "In the next few minutes you'll run a multiple regression free, check every assumption, and report it the way journals expect."
+      ],
+      "chapter": "Which predictors really matter?"
+    },
+    {
+      "type": "bullets",
+      "heading": "What multiple regression answers",
+      "items": [
+        "Together: how much do the predictors explain?",
+        "Alone: each predictor's unique effect, others held constant",
+        "Example: exam score of 90 students ~ study hours, motivation, anxiety, group",
+        "One predictor → simple regression · yes/no outcome → logistic"
+      ],
+      "dur": 12,
+      "say": [
+        "Multiple regression answers two questions: how much do all the predictors explain together, and what is each one's unique effect, holding the others constant?",
+        "Our example: ninety students. Do study hours, motivation, exam anxiety and teaching group, control, online or workshop, predict the exam score?",
+        "With one predictor, use simple linear regression. With a yes or no outcome, use binary logistic regression."
+      ],
+      "chapter": "What multiple regression is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "Enough cases: 10–20 per predictor (Green: N ≥ 50 + 8k)",
+        "Linear, constant spread → residuals vs fitted plot",
+        "Normal residuals → Shapiro-Wilk + Q-Q plot · independent → Durbin-Watson ≈ 2",
+        "No multicollinearity → VIF below 5",
+        "Fails → transform, drop or combine predictors"
+      ],
+      "dur": 14,
+      "say": [
+        "Check five things.",
+        "Enough cases: ten to twenty per predictor, or Green's rule, fifty plus eight per predictor.",
+        "Linearity and constant spread: the residuals against fitted plot should be a shapeless cloud, not a curve or a funnel.",
+        "Normal, independent residuals: the tool gives a Shapiro-Wilk test, a Q-Q plot, and Durbin-Watson, which should be near two.",
+        "No multicollinearity: every VIF below five.",
+        "If a check fails, transform the outcome, or drop or combine overlapping predictors."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load data, choose variables, run",
+      "screen": {
+        "url": "https://freestatisticaltools.com/multiple-regression-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "select",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "selector": ".lab:has-text('Predictors')",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Text variables become dummy variables"
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Here's the multiple regression calculator on freestatisticaltools dot com. It's free, runs in your browser, needs no login, and your data never leaves your device.",
+        "Load the example data: ninety students. For your own study, paste from Excel or upload a CSV.",
+        "Pick the outcome, exam score.",
+        "Tick the predictors: study hours, motivation, anxiety and group.",
+        "Group is text, so it becomes dummy variables automatically, with control as the reference.",
+        "Click run analysis."
+      ],
+      "chapter": "Run it free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Model fit and assumption checks",
+      "screen": {
+        "url": "https://freestatisticaltools.com/multiple-regression-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Model F test",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Adjusted R²",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "VIF above 5 suggests"
+          },
+          {
+            "do": "highlight",
+            "text": "Residuals against fitted values",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Residual normality: Shapiro-Wilk"
+          }
+        ]
+      },
+      "say": [
+        "First, the model as a whole.",
+        "The F test: ten point zero nine, with five and eighty-four degrees of freedom, p below point zero zero one. The predictors explain exam scores better than chance.",
+        "R squared is point three seven five, so thirty-seven and a half percent of the variance; adjusted, point three three eight. Against Cohen's benchmarks of point zero two, point one three and point two six, that's a large effect.",
+        "Assumptions: every VIF is below two, so no multicollinearity. Durbin-Watson is one point nine six, close to two. And ninety cases for five terms meets Green's rule.",
+        "The residual plot should look like an even cloud around zero.",
+        "And Shapiro-Wilk on the residuals gives p equals point seven five two, so they look normal."
+      ],
+      "chapter": "Interpret R², the F test and the assumption checks"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · Read each predictor",
+      "screen": {
+        "url": "https://freestatisticaltools.com/multiple-regression-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Hours_Study 1.144"
+          },
+          {
+            "do": "highlight",
+            "text": "Anxiety -0.533"
+          },
+          {
+            "do": "highlight",
+            "text": "Motivation 2.766"
+          },
+          {
+            "do": "highlight",
+            "text": "Group [Workshop] 4.158"
+          },
+          {
+            "do": "highlight",
+            "text": "The model explained 37.5%",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Now each predictor. B is the change in exam score per unit, others held constant. Beta is that effect in standard deviations, so you can compare predictors.",
+        "Study hours: B one point one four four, about one extra mark per hour. Beta point three two nine, p point zero zero six. Significant.",
+        "Anxiety: B minus point five three three, p below point zero zero one, and beta minus point four two eight, the strongest predictor.",
+        "Motivation has the largest B, two point seven six six, but p is point zero nine four and its interval crosses zero. Not significant.",
+        "Workshop versus control: four point one six marks higher, p point zero three eight. Online versus control was not significant.",
+        "Your APA sentence: R squared equals point three seven five, F five, eighty-four equals ten point zero nine, p less than point zero zero one. Click copy, and copy table for Word."
+      ],
+      "chapter": "Interpret B, beta, p and the APA sentence"
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistake",
+      "items": [
+        "✗ Ranking predictors by B",
+        "B depends on each predictor's units",
+        "Motivation: B 2.766 · β .196 · p .094",
+        "Anxiety: B -0.533 · β -.428 · p < .001"
+      ],
+      "dur": 10,
+      "say": [
+        "The mistake I see most: ranking predictors by B.",
+        "B depends on units. Motivation sits on a short scale, anxiety on a long one.",
+        "So motivation has the biggest B but a small beta, and isn't significant,",
+        "while anxiety has a tiny B and the largest beta.",
+        "Compare predictors with beta."
+      ],
+      "chapter": "Common mistake: ranking predictors by B"
+    },
+    {
+      "type": "bullets",
+      "heading": "What to report",
+      "items": [
+        "R², adjusted R², F(df1, df2) and p for the model",
+        "Table: B, SE, β, t, p and 95% CI for each predictor",
+        "VIF, Durbin-Watson and residual checks in a sentence",
+        "Name the reference category for dummy predictors"
+      ],
+      "dur": 10,
+      "say": [
+        "In your results, report R squared, adjusted R squared, and F with both degrees of freedom and p.",
+        "A table with B, standard error, beta, t, p and the confidence interval.",
+        "One sentence on VIF, Durbin-Watson and the residuals.",
+        "And the reference category for group predictors."
+      ],
+      "chapter": "What to report"
+    },
+    {
+      "type": "cta",
+      "title": "Run it on your own data",
+      "url": "freestatisticaltools.com/multiple-regression-calculator",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "say": [
+        "Run your own multiple regression at freestatisticaltools dot com, and if you'd like your whole thesis analysis done for you, that's on the site too.",
+        "Subscribe for a new free statistics tutorial every day."
+      ]
+    }
+  ],
+  "thumbnail": {
+    "test": "Multiple Regression",
+    "category": "Correlation and regression",
+    "hook": "WHICH ONE MATTERS?",
+    "number": "R² = .375",
+    "number_label": "F(5, 84) = 10.09",
+    "verdict": "p < .001",
+    "a": "B",
+    "b": "β"
+  }
+}

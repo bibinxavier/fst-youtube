@@ -1,0 +1,117 @@
+{
+  "format": "short",
+  "seed": 19,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Biggest B = Most Important Predictor? No. #shorts",
+    "description": "Multiple regression mistake: ranking predictors by B. B depends on each predictor's units; compare predictors with the standardized beta instead. Real example: motivation has the largest B (2.766) but beta .196 and p = .094, while anxiety has B -0.533 and the largest beta, -.428.\n\nFree tool, no SPSS: https://freestatisticaltools.com/multiple-regression-calculator/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #regression #research",
+    "tags": [
+      "multiple regression",
+      "standardized beta",
+      "unstandardized coefficient",
+      "regression mistake",
+      "beta vs b regression",
+      "regression analysis",
+      "statistics",
+      "free statistics calculator"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "multiple regression",
+      "beta",
+      "predictor"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Regression mistake",
+      "title": "Biggest B = most important?",
+      "subtitle": "No. Here's why.",
+      "dur": 3.5,
+      "say": [
+        "In multiple regression, the biggest B is not the most important predictor."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Why",
+      "items": [
+        "B is in each predictor's own units",
+        "Change the scale → B changes",
+        "β puts every predictor on one scale"
+      ],
+      "dur": 7,
+      "say": [
+        "B is in each predictor's own units, so change the scale and B changes.",
+        "Beta, the standardized coefficient, puts every predictor on the same scale."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/multiple-regression-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Motivation 2.766",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Anxiety -0.533",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Hours_Study 1.144",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Ninety students' exam scores.",
+        "Motivation has the biggest B, two point seven seven. But beta is only point two, p point zero nine four. Not significant.",
+        "Anxiety: tiny B, yet the largest beta, minus point four three, p below point zero zero one.",
+        "Study hours comes second, beta point three three."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The fix",
+      "items": [
+        "Interpret effects with B",
+        "Compare predictors with β"
+      ],
+      "dur": 4,
+      "say": [
+        "Use B to describe each effect, and beta to compare predictors."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Try it free",
+      "url": "freestatisticaltools.com/multiple-regression-calculator",
+      "subtitle": "β, VIF and APA sentence. No login.",
+      "dur": 5,
+      "say": [
+        "Try it free in your browser at freestatisticaltools dot com. No login, data stays on your device. Full tutorial below."
+      ]
+    }
+  ],
+  "thumbnail": {
+    "test": "Multiple Regression",
+    "category": "Correlation and regression",
+    "hook": "BIGGEST B? WRONG",
+    "number": "β = -.428",
+    "number_label": "Strongest predictor",
+    "verdict": "B = -0.533",
+    "a": "B",
+    "b": "β"
+  }
+}
