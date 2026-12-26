@@ -1,0 +1,1025 @@
+{
+  "format": "tutorial",
+  "seed": 41,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "PLS-SEM Complete Tutorial: Data to Write-Up (Free, No Login)",
+    "description": "PLS-SEM tutorial, complete and free: run a full partial least squares structural equation model from data to write-up with free PLS-SEM software: https://freestatisticaltools.com/pls-sem/\n\nOne video, every step, on a real technology acceptance (UTAUT) example with 300 respondents and 6 constructs: data screening, drawing the model, reflective vs formative, bootstrapping with 5,000 subsamples, outer loadings, Cronbach's alpha, rho_A, composite reliability, AVE, HTMT and Fornell-Larcker, inner VIF, path coefficients, f², R², Q², SRMR, mediation (Zhao et al.), moderation with simple slopes and the index of moderated mediation, PLSpredict, fsQCA configurations, the path diagram, the Word report and the methods paragraph. Every number shown comes from the tool's own output.\n\nFree PLS-SEM software (runs in your browser, no login, your data stays on your device): https://freestatisticaltools.com/pls-sem/\nTry it with the sample data: https://freestatisticaltools.com/pls-sem/app/?sample=1\nReverse-code or clean your items first: https://freestatisticaltools.com/data-cleaning-tool/\n\nThresholds used: loadings ≥ 0.708, alpha/rho_A/rho_C 0.70-0.95, AVE ≥ 0.50, HTMT below 0.85, inner VIF below 3, f² 0.02/0.15/0.35, R² 0.25/0.50/0.75, Q² above 0, SRMR below 0.08, fsQCA consistency ≥ 0.80.\n\nWant it one step at a time? See the PLS-SEM Step by Step playlist on this channel.\n\nChapters\n\n#plssem #sem #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "pls-sem tutorial",
+      "pls-sem",
+      "pls-sem complete tutorial",
+      "partial least squares structural equation modeling",
+      "smartpls alternative free",
+      "htmt discriminant validity",
+      "measurement model and structural model",
+      "mediation analysis pls-sem",
+      "moderation pls-sem",
+      "fsqca tutorial",
+      "composite reliability and ave",
+      "structural equation modeling",
+      "thesis data analysis",
+      "free statistics software"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "pls-sem tutorial",
+      "structural equation model",
+      "free pls-sem software"
+    ]
+  },
+  "thumbnail": {
+    "test": "PLS-SEM Complete",
+    "category": "Structural equation modeling",
+    "hook": "EVERY STEP, FREE",
+    "number": "R² = .413",
+    "number_label": "Intention · 300 cases",
+    "verdict": "7 of 7 supported",
+    "a": "MEASUREMENT",
+    "b": "STRUCTURAL",
+    "groups": [
+      {
+        "name": "R² BI",
+        "mean": 0.413
+      },
+      {
+        "name": "R² UB",
+        "mean": 0.241
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Complete tutorial · PLS-SEM",
+      "title": "PLS-SEM From Data to Write-Up",
+      "subtitle": "Every step, real numbers, free software. No login.",
+      "dur": 5,
+      "chapter": "Your full PLS-SEM analysis, free",
+      "say": [
+        "Your supervisor wants a full PLS-SEM analysis. Reliability, validity, hypotheses, mediation, moderation, and a results chapter that survives the reviewers. And the software licence costs more than your laptop.",
+        "In the next quarter of an hour, you'll run every step on real example data, and you'll know exactly which number goes into which table of your thesis. All of it free."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "What PLS-SEM does and when to use it",
+      "dur": 12,
+      "chapter": "What PLS-SEM is and when to use it",
+      "items": [
+        "Two models in one: measurement (items → constructs) + structural (paths)",
+        "Example: technology acceptance, 300 users: PE, EE, SI, Trust → Intention → Use",
+        "Choose PLS-SEM to explain AND predict, for complex models, formative constructs",
+        "Confirming a theory's overall fit (χ², CFI)? → CB-SEM instead"
+      ],
+      "say": [
+        "PLS-SEM, partial least squares structural equation modelling, estimates two models at once.",
+        "The measurement model checks your survey items; the structural model tests the arrows between constructs, your hypotheses.",
+        "Our example is a technology acceptance study built on the UTAUT model. Three hundred users rated performance expectancy, effort expectancy, social influence and trust. Do these drive their intention to use a system, and does intention drive actual use?",
+        "Choose PLS-SEM when you want to explain and predict an outcome, when your model is complex, or when some constructs are formative.",
+        "To confirm that a theory fits the data as a whole, with chi-square and C F I, use covariance-based SEM instead."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Before you start: data requirements",
+      "dur": 12,
+      "chapter": "Data requirements and assumptions",
+      "items": [
+        "One row per respondent; items share a prefix: PE1, PE2, PE3 …",
+        "Sample size: inverse square root method → ~155 cases for paths of 0.2",
+        "Missing data under ~5% per item · reverse-code negative items first",
+        "No normality assumption, but report skewness and kurtosis"
+      ],
+      "say": [
+        "Check four things before you load your file.",
+        "One. Layout. One row per respondent, one column per item, and item names that share a prefix, like P E one, P E two. That prefix is how the tool groups items into constructs.",
+        "Two. Sample size. Forget the ten times rule. The inverse square root method says about one hundred and fifty five cases detect a path of point two at the five percent level. We have three hundred.",
+        "Three. Missing data. Keep it under about five percent per item, and reverse-code negatively worded items first, with the free data cleaning tool on the site.",
+        "Four. PLS-SEM doesn't assume normal data, because significance comes from bootstrapping. But reviewers still expect skewness and kurtosis in your methods section."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load and screen the data",
+      "chapter": "Step 1: Load and screen the data",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "#dataSummary",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "PE1 300",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "EE4 300",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Highlighted: |skewness|",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "#missingMode",
+            "point": true
+          }
+        ]
+      },
+      "say": [
+        "Step one. Go to freestatisticaltools dot com, P L S dash S E M, and click try it with sample data. It's free, it runs in your browser, there's no login, and your data never leaves your device.",
+        "The sample study loads: three hundred cases, twenty one numeric columns, and zero missing cells. With your own study, you drop a CSV or Excel file into the box on the left.",
+        "The descriptive table follows. Performance expectancy item one has a mean of four point six three on a seven point scale, and a standard deviation of one point two four.",
+        "The most skewed item is effort expectancy four, at minus point two seven. Across all items, skewness runs from minus point two seven to point one zero, and excess kurtosis from minus point seven five to point two five.",
+        "Any item with absolute skewness above two, or excess kurtosis above seven, would be highlighted. None are, so there's nothing to worry about.",
+        "If your data has gaps, choose here whether to drop incomplete cases or replace them with the item mean."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Build the model",
+      "chapter": "Step 2: Draw the model",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "[data-cc=PE]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "[data-cc=PE] .seg",
+            "point": true
+          },
+          {
+            "do": "highlight",
+            "selector": "#pool",
+            "point": false,
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Paths\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "moderates",
+            "point": false,
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Mediation\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Step two, the model.",
+        "Click build the model. Constructs sit on the left, and the path diagram on the right.",
+        "Each construct is a set of items. Performance expectancy, P E, holds items one to four. With your own file, click an unassigned item and it joins the construct named after its prefix.",
+        "Each construct has a reflective or formative switch. All six here are reflective.",
+        "Age is a demographic, not a survey item, so it stays unassigned.",
+        "Paths run from cause to effect. Pick a cause, pick an effect, click add. There are six: four predictors of intention, then intention and effort expectancy predicting use behaviour.",
+        "Moderation has its own box: trust moderates the effect of performance expectancy on intention.",
+        "And mediation is detected for you. Every indirect route, such as performance expectancy through intention to use, is listed and tested automatically."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Reflective or formative? One test",
+      "dur": 10,
+      "chapter": "Reflective or formative constructs",
+      "items": [
+        "Ask: if I drop one item, does the construct's meaning change?",
+        "No → REFLECTIVE: interchangeable, correlated items (Trust: TR1–TR3)",
+        "Yes → FORMATIVE: each item a separate facet (SES: income, education, job)",
+        "Reflective → loadings, α, AVE, HTMT · Formative → weights, VIF"
+      ],
+      "say": [
+        "How do you choose? Ask one question.",
+        "If I dropped one item, would the meaning of the construct change?",
+        "If not, it's reflective. The construct causes its items, so they're interchangeable. Three trust items saying the same thing in different words.",
+        "If it would, it's formative. Income, education and occupation each build socioeconomic status; drop one and you measure something else.",
+        "Reflective constructs are judged by loadings, reliability, AVE and HTMT, as in this video. Formative ones by weights and VIF."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · Run with 5,000 bootstraps",
+      "chapter": "Step 3: Run the analysis with bootstrapping",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "selector": "#setBoot",
+            "point": true
+          },
+          {
+            "do": "click",
+            "text": "Advanced settings",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "selector": "#setScheme",
+            "point": true
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 600
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 600
+          },
+          {
+            "do": "highlight",
+            "text": "Finished in",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Step three: estimate the model.",
+        "Click build the model,",
+        "then continue to run. The summary confirms three hundred cases, six constructs, twenty items and six paths.",
+        "Bootstrap subsamples is already at five thousand, the recommended number. Resampling your data gives p values and confidence intervals without assuming normality.",
+        "Open advanced settings.",
+        "The defaults follow current guidance: the standard PLS algorithm, the path weighting scheme, percentile confidence intervals and two-tailed tests. Most studies keep them.",
+        "Click run analysis.",
+        "All five thousand bootstrap samples run right here in your browser tab, in seconds.",
+        "Finished: converged after five iterations, five thousand valid subsamples. Now the results, measurement model first, then structural."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 4 · Loadings and reliability",
+      "chapter": "Step 4: Indicator loadings and reliability",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Outer loadings and weights\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"PE1\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Outer loadings and weights\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"BI1\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Loadings ≥ 0.708 are preferred",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Construct reliability and validity\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Construct reliability and validity\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"PE\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Construct reliability and validity\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"BI\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "AVE ≥ 0.50 shows convergent validity",
+            "point": false
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 500
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Measurement",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Open measurement. The first question: does each item really measure its construct?",
+        "Outer loadings. Performance expectancy item one loads point eight four seven, with a t value of forty six point seven and p below point zero zero one.",
+        "The rule is a loading of point seven zero eight or more. Square it and you get point five, so the construct explains at least half of the item's variance. All twenty items pass, from point eight one four for P E three up to point nine three two for B I one.",
+        "Between point four and point seven zero eight, keep an item unless deleting it lifts composite reliability or AVE over its threshold. Below point four, delete it.",
+        "Next, construct reliability and validity.",
+        "For performance expectancy: Cronbach's alpha point eight seven five, rho A point eight eight one, composite reliability, rho C, point nine one four, and AVE point seven two eight.",
+        "Reliability between point seven and point nine five is satisfactory. Above point nine five, items are so similar they're probably redundant. Intention is the highest, with rho C at point nine four one, still fine.",
+        "AVE, the average variance extracted, needs at least point five for convergent validity. All six constructs pass, from point seven two three for effort expectancy to point eight four three for intention."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 5 · Discriminant validity",
+      "chapter": "Step 5: Discriminant validity with HTMT",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Heterotrait–monotrait ratio (HTMT)\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Heterotrait–monotrait ratio (HTMT)\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"UB\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Values above 0.85 (conservative)",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"HTMT confidence intervals\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"BI ↔ UB\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Fornell–Larcker criterion\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"PE\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Cross-loadings\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"PE1\"]])[1]",
+            "point": false
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 500
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Measurement",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Discriminant validity asks a different question: are your constructs really distinct from each other?",
+        "Scroll to the heterotrait-monotrait ratio, HTMT. It's the criterion reviewers now expect.",
+        "Read it row by row. The highest value is intention with use behaviour, point five four four, in the bottom row.",
+        "Every value must stay below point eight five, or below point nine for constructs that are conceptually close.",
+        "To be rigorous, check the bootstrap interval too. For intention and use, it runs from point four five four to point six two seven, well under point eight five. Every pair says yes in the last column.",
+        "Fornell-Larcker is printed too: each diagonal square root of AVE should beat the correlations below it. It does, but lead with HTMT; Fornell-Larcker misses many real problems.",
+        "Cross-loadings confirm it at item level: P E one loads point eight four seven on its own construct, and at most point four zero three on any other."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 6 · Structural model",
+      "chapter": "Step 6: Structural model: VIF, paths, f², R²",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Path coefficients and hypothesis tests\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Path coefficients and hypothesis tests\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"H1\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Path coefficients and hypothesis tests\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"H5\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Path coefficients and hypothesis tests\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"H6\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Path coefficients and hypothesis tests\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//th[normalize-space()='Decision'])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "f²: 0.02 small, 0.15 medium",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Explanatory and predictive power\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"BI\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "R² of 0.75, 0.50 and 0.25",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Model fit\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 500
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Structural",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Now the structural model. Open structural.",
+        "This table holds your hypothesis tests, one row per path.",
+        "Hypothesis one, performance expectancy to intention. Beta point three five one, t eight point zero seven, p below point zero zero one, and a confidence interval of point two six six to point four three five. The interval excludes zero, so H one is supported.",
+        "The strongest path is intention to use behaviour, with a beta of point four four zero.",
+        "Now look at hypothesis six, effort expectancy to use. p is point zero four three, and the interval, point zero zero six to point two one zero, only just excludes zero. Supported. But f squared is point zero one three, below even the small benchmark. Significant, yet practically negligible. Say so in your discussion.",
+        "Scroll right for two more columns. Inner VIF checks collinearity between the predictors. Every value is below three, the highest is one point one six seven, so no predictor is redundant. And the decision column marks all seven hypotheses as supported, because every interval excludes zero.",
+        "f squared benchmarks are point zero two small, point one five medium and point three five large. Performance expectancy has a medium effect on intention, point one eight two.",
+        "Explanatory power. R squared for intention is point four one three, adjusted point four zero three. The four predictors explain about forty one percent of its variance. Use behaviour has point two four one.",
+        "Point seven five, point five and point two five are read as substantial, moderate and weak, but judge R squared against your field.",
+        "Model fit. SRMR is point zero four six for the saturated model, under the point zero eight cut-off. Report it with care: fit in PLS-SEM is still debated."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 7 · Mediation",
+      "chapter": "Step 7: Mediation analysis",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Mediation analysis summary\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"PE → BI → UB\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Indirect-only (full) mediation",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Mediation analysis summary\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"EE → BI → UB\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "An indirect effect is significant when",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Specific indirect effects\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 500
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Mediation",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Mediation. Open the mediation page: every indirect route in the model is already tested.",
+        "Performance expectancy affects use behaviour through intention. The indirect effect is point one five five, with an interval from point one zero eight to point two zero five. Zero is outside, so the mediation is significant.",
+        "There's no direct path from performance expectancy to use in this model, so the tool classifies it as indirect-only, or full, mediation, following Zhao, Lynch and Chen.",
+        "Effort expectancy is different. Its indirect effect is point zero nine nine, and it also has a significant direct effect of point one zero seven, both positive. That's complementary, or partial, mediation. The V A F is point four seven nine, so about forty eight percent of its total effect runs through intention.",
+        "Don't use the old Baron and Kenny steps or a Sobel test. The bootstrap confidence interval of the indirect effect is the test.",
+        "The specific indirect effects table adds t and p values for each route."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 8 · Moderation",
+      "chapter": "Step 8: Moderation and moderated mediation",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Interaction effects\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"PE × TR → BI\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Simple slopes\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"TR at −1 SD\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Simple slopes\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"TR at +1 SD\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Simple slope plot: PE → BI by TR",
+            "point": false,
+            "parent": 2
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Moderated mediation\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"Index of moderated mediation\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Moderated mediation\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"Conditional indirect, TR at +1 SD\"]])[1]",
+            "point": false
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 500
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Moderation",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Moderation. Here, trust moderates the effect of performance expectancy on intention.",
+        "The interaction term, P E times T R, has a beta of point two one one, p below point zero zero one, interval point one two zero to point two nine seven. Trust strengthens the effect. The tool uses the two-stage approach, the recommended default.",
+        "Simple slopes show by how much. When trust is low, one standard deviation below the mean, the slope is only point one four zero.",
+        "When trust is high, one standard deviation above, it's point five six two, four times as strong.",
+        "The simple slope plot shows the same thing at a glance. Save it as an SVG or PNG for your thesis.",
+        "Because intention also mediates, the moderation carries through to use behaviour. The index of moderated mediation is point zero nine three, interval point zero four nine to point one four zero, excluding zero.",
+        "The indirect effect grows from point zero six two at low trust to point two four eight at high trust."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 9 · Predictive power",
+      "chapter": "Step 9: Predictive power with Q²",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Blindfolding\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tr[td[normalize-space()=\"BI\"]])[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "PLSpredict is not run for models with interaction terms",
+            "point": false
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 500
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Prediction",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Reviewers increasingly ask about prediction, not just explanation. Open prediction.",
+        "Blindfolding Q squared is point three three two for intention, and point one seven nine for use behaviour. Both are above zero, so the model has predictive relevance for both outcomes.",
+        "For out-of-sample prediction, PLSpredict, the tool needs a main-effects model, so it isn't run while the interaction term is in. Remove the moderator, run again, and PLSpredict compares your model with a linear benchmark."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "fsQCA: which combinations work?",
+      "dur": 10,
+      "chapter": "Step 10: fsQCA configurations",
+      "items": [
+        "PLS-SEM: the average net effect of each predictor",
+        "fsQCA: which COMBINATIONS of conditions lead to high intention",
+        "Calibrate scores at the 95th, 50th and 5th percentiles",
+        "Solution consistency ≥ 0.80 · coverage = share of the outcome explained"
+      ],
+      "say": [
+        "Many journals now pair PLS-SEM with fsQCA, fuzzy-set qualitative comparative analysis.",
+        "PLS-SEM gives the average net effect of each predictor.",
+        "fsQCA asks a different question: which combinations of conditions lead to high intention? Different people can get there by different routes.",
+        "Each construct score becomes a fuzzy set, calibrated at the ninety fifth, fiftieth and fifth percentiles: full membership, the crossover point, and full non-membership.",
+        "A solution needs consistency of at least point eight. Coverage tells you how much of the outcome it explains."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 10 · fsQCA",
+      "chapter": "Run fsQCA and read the solution",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "#qOutcome",
+            "point": true
+          },
+          {
+            "do": "click",
+            "text": "Set anchors from percentiles",
+            "after": 1300
+          },
+          {
+            "do": "click",
+            "text": "Run fsQCA",
+            "after": 3000
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Necessary conditions for BI\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=(//h3[normalize-space()=\"Truth table for BI\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]//tbody/tr)[1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Intermediate solution for BI\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Configurations for BI\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 500
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "fsQCA",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Open fsQCA, in the configurations section.",
+        "The outcome is intention. The conditions are the four predictors.",
+        "Click set anchors from percentiles,",
+        "then run fsQCA.",
+        "First, necessity. A condition is necessary at a consistency of point nine. None gets there; performance expectancy is highest, at point seven seven five.",
+        "The truth table sorts all three hundred cases into the sixteen possible combinations. The top row, all four conditions high, holds thirty nine cases with a consistency of point nine two three. Only two rows pass the cut-offs: at least three cases, consistency of point eight, and PRI of point seven.",
+        "The solution: high performance expectancy, high effort expectancy and high trust together lead to high intention. Consistency is point nine zero four, and it covers about fifty two percent of the outcome. Social influence doesn't matter in this recipe.",
+        "The configuration chart is the format journals print. Large black dots are core conditions."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 11 · Diagram and export",
+      "chapter": "Step 11: Diagram, Word report and methods text",
+      "screen": {
+        "url": "https://freestatisticaltools.com/pls-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "#diagPaper",
+            "point": false
+          },
+          {
+            "do": "select",
+            "selector": "#dPath",
+            "value": "β [CI]",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "#diagPaper",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Save PNG · 300 dpi",
+            "point": true
+          },
+          {
+            "do": "click",
+            "text": "Export",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "text": "Word report",
+            "point": false,
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()=\"Methods paragraph\"]/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Copy APA",
+            "point": true
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 500
+          },
+          {
+            "do": "wait_text",
+            "text": "valid bootstrap subsamples",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Diagram",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Last step: your write-up.",
+        "Open diagram. Here's your path model: loadings on the item arrows, betas with significance stars on the paths, and R squared inside intention and use.",
+        "Many journals prefer intervals, so switch the path labels to beta with confidence interval.",
+        "Now every path shows its interval. Performance expectancy to intention reads point three five one, from point two seven to point four three.",
+        "Save the figure as an SVG, or a three hundred D P I PNG, for your results chapter.",
+        "Then open export.",
+        "The Word report puts every table, with notes, and the diagram into one editable document. Excel, LaTeX and CSV files are here too.",
+        "And the methods paragraph: algorithm, bootstrap settings and every criterion, with citations. Copy it into your methodology chapter and adapt it.",
+        "If the tool helped, please cite it. The APA reference is one click away."
+      ]
+    },
+    {
+      "type": "quote",
+      "heading": "How to report a path (APA style)",
+      "dur": 9,
+      "chapter": "How to write up the results",
+      "text": "Performance expectancy had a significant positive effect on behavioural intention (β = 0.351, t = 8.07, p < .001, 95% CI [0.266, 0.435], f² = 0.182), supporting H1.",
+      "caption": "Repeat for every hypothesis; numbers from the Structural table",
+      "say": [
+        "In your results chapter, report each hypothesis in one sentence like this.",
+        "Performance expectancy had a significant positive effect on behavioural intention: beta point three five one, t eight point zero seven, p below point zero zero one, confidence interval point two six six to point four three five, f squared point one eight two. H one is supported.",
+        "Every number comes straight from the structural table. Do the same for mediation with the indirect effect and its interval."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Five common mistakes",
+      "dur": 12,
+      "chapter": "Five common mistakes",
+      "items": [
+        "✗ Fornell–Larcker only → lead with HTMT and its interval",
+        "✗ Deleting items to push α up → only if loading < 0.708 AND it helps",
+        "✗ Significant = important → report f² (EE → UB: f² = 0.013)",
+        "✗ Sobel or Baron & Kenny → bootstrap CI of the indirect effect",
+        "✗ 500 bootstraps for final results → use 5,000"
+      ],
+      "say": [
+        "Five mistakes that get PLS-SEM papers sent back.",
+        "One. Reporting only Fornell-Larcker. Lead with HTMT and its interval.",
+        "Two. Deleting items just to push alpha up. Drop an item only if its loading is below point seven zero eight and removing it helps.",
+        "Three. Treating significant as important. Effort expectancy to use was significant, yet f squared was point zero one three. Always report effect sizes.",
+        "Four. Testing mediation with Sobel or Baron and Kenny. Use the bootstrap interval of the indirect effect.",
+        "Five. Five hundred bootstraps in final results. Report five thousand."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Recap: the thresholds",
+      "dur": 10,
+      "chapter": "Recap: every threshold in one place",
+      "items": [
+        "Loadings ≥ 0.708 · α, ρA, ρC 0.70–0.95 · AVE ≥ 0.50",
+        "HTMT < 0.85 (0.90 similar constructs), CI below too",
+        "Inner VIF < 3 · path CI excludes 0 · f² 0.02 / 0.15 / 0.35",
+        "R² 0.25 / 0.50 / 0.75 · Q² > 0 · SRMR < 0.08",
+        "fsQCA: necessity ≥ 0.90 · solution consistency ≥ 0.80"
+      ],
+      "say": [
+        "Here's every threshold from this tutorial, in one place. Pause and screenshot it.",
+        "Loadings at least point seven zero eight. Reliability between point seven and point nine five. AVE at least point five.",
+        "HTMT below point eight five, and its interval too.",
+        "Inner VIF below three. A path is supported when its interval excludes zero. f squared of point zero two, point one five and point three five for small, medium and large.",
+        "R squared of point two five, point five and point seven five. Q squared above zero. SRMR below point zero eight.",
+        "And for fsQCA: necessity at point nine, and solution consistency of at least point eight."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Run your own PLS-SEM now",
+      "url": "freestatisticaltools.com/pls-sem",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "chapter": "Run it on your own data",
+      "say": [
+        "Run your own model at freestatisticaltools dot com, slash P L S dash S E M. Free, browser-based, no login.",
+        "Want each step in more depth? The PLS-SEM step by step series goes one stage per episode. And if you'd like an expert to analyse your thesis data, the link is in the description."
+      ]
+    }
+  ]
+}

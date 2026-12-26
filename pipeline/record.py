@@ -7,7 +7,7 @@ to each result and the result is outlined. Every step writes a time mark so
 the renderer can sync each step to its narration line.
 
 Usage: python3 record.py screen.json out_dir [--format tutorial|short]
-screen.json: {"url": ..., "steps": [ {"do": "click"|"select"|"scroll"|"highlight"|"wait", ...}, ... ]}
+screen.json: {"url": ..., "pre": [setup steps, not shown], "steps": [ {"do": "click"|"select"|"scroll"|"highlight"|"wait", ...}, ... ]}
 Output: out_dir/clip.mp4 + out_dir/marks.json
 """
 import json, sys, os, time, glob, argparse, shutil
@@ -133,12 +133,28 @@ def record(spec, out_dir, fmt):
             loc = page.get_by_role("button", name=txt)
             if loc.count(): loc.first.click(); break
         page.wait_for_timeout(600)
+        # "pre": setup steps done before the first mark (trimmed out of the video), e.g. run the analysis first
+        for st in spec.get("pre", []):
+            wait_ready(page, t0, cuts)
+            if st["do"] == "wait": page.wait_for_timeout(int(st.get("ms", 1500))); continue
+            if st["do"] == "wait_text":
+                page.wait_for_function("(t) => document.body.innerText.includes(t)", arg=st["text"], timeout=int(st.get("ms", 120000)))
+                page.wait_for_timeout(int(st.get("after", 500))); continue
+            el = find(page, st)
+            if st["do"] == "click": el.click()
+            elif st["do"] == "select": el.select_option(label=st["value"])
+            page.wait_for_timeout(int(st.get("after", 900)))
+        if spec.get("pre"):
+            page.evaluate("() => window.scrollTo(0, 0)"); page.wait_for_timeout(700)
         for st in spec["steps"]:
             wait_ready(page, t0, cuts)
             marks.append(round(time.time() - t0, 3))
             do = st["do"]
             if do == "wait":
                 page.wait_for_timeout(int(st.get("ms", 1500))); continue
+            if do == "wait_text":  # e.g. until a long computation reports it has finished
+                page.wait_for_function("(t) => document.body.innerText.includes(t)", arg=st["text"], timeout=int(st.get("ms", 120000)))
+                page.wait_for_timeout(int(st.get("after", 500))); continue
             el = find(page, st)
             if do in ("click", "select"):
                 smooth_scroll(page, el); page.evaluate("() => (window.__fst && window.__fst.hl(null))")
