@@ -260,6 +260,20 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "standard",
+   "key": "Exploratory Factor Analysis",
+   "tutorial": "jvSLPbrRQdQ",
+   "short": "Kg8DIWDSS-0",
+   "short_format": "apa",
+   "publish_at": {
+    "tutorial": "2026-12-27T13:00:00Z",
+    "short": "2026-12-27T11:15:00Z"
+   },
+   "cover": "C (eigenvalue chart)",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:15Z; '<' is not allowed in YouTube descriptions (use 'below')"
   }
  ]
 }
