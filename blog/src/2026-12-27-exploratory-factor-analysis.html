@@ -1,0 +1,95 @@
+<div class="fst-tool"><span><span class="t-eyebrow">Free tool · runs in your browser</span><a class="t-name" href="https://freestatisticaltools.com/exploratory-factor-analysis/" style="text-decoration:none;color:inherit">Exploratory Factor Analysis (EFA) Online</a><span class="t-desc">KMO, Bartlett’s test, scree plot, varimax rotation and a sorted loading table.</span></span><a class="btn accent" href="https://freestatisticaltools.com/exploratory-factor-analysis/" data-tool="exploratory-factor-analysis">Open the tool →</a></div>
+
+<p>You can run an <strong>exploratory factor analysis online</strong> in a few minutes, without SPSS and without an account. This tutorial follows one real example from raw survey answers to the finished APA sentence: 180 respondents, 11 items and three expected constructs. Watch the video, or work through the written steps with the same example data.</p>
+
+[fst_video id="jvSLPbrRQdQ" title="Exploratory Factor Analysis Step by Step: KMO to APA"]
+
+<div class="fst-takeaways"><b>Key takeaways</b><ul>
+<li>Check KMO and Bartlett’s test first. Here KMO = .869, so the items are suitable for factoring.</li>
+<li>Decide the number of factors with the eigenvalues <strong>and</strong> the scree plot. Both point to three.</li>
+<li>All 11 items load on the construct they were written for, with one small cross-loading (SAT2).</li>
+<li>The three factors explain 58.0% of the variance.</li>
+</ul></div>
+
+<h2>The example: 11 items, three constructs</h2>
+<p>The built-in data set has 180 respondents who answered 11 items: four about <strong>trust</strong> (TR1–TR4), four about <strong>satisfaction</strong> (SAT1–SAT4) and three about <strong>loyalty</strong> (LOY1–LOY3). The question is whether the answers really group that way.</p>
+<p>EFA suits this situation when a questionnaire is new or adapted. If theory already fixes which item belongs to which construct, use <a href="https://freestatisticaltools.com/confirmatory-factor-analysis/">confirmatory factor analysis</a> instead. For the reasoning behind each choice, such as extraction methods and oblique rotation, read our <a href="https://freestatisticaltools.com/blog/exploratory-factor-analysis-guide/">complete guide to exploratory factor analysis</a>.</p>
+
+<h2>Before you start: three quick checks</h2>
+<ul>
+<li><strong>Sample size.</strong> Aim for at least 5–10 respondents per item, and ideally 150 or more in total. This example has about 16 per item.</li>
+<li><strong>Related items.</strong> Items need to correlate with each other. KMO and Bartlett’s test check this for you in step 3.</li>
+<li><strong>Roughly linear relationships.</strong> Look for items that correlate with nothing in the <a href="https://freestatisticaltools.com/correlation-calculator/">correlation calculator</a>.</li>
+</ul>
+
+<h2>How to run exploratory factor analysis online, step by step</h2>
+<h3>Step 1: Load your data</h3>
+<p>Open the <a href="https://freestatisticaltools.com/exploratory-factor-analysis/">free EFA tool</a> and click <strong>Load example data</strong> to follow along. For your own survey, paste the columns from Excel or upload a CSV or Excel file, with one row per respondent and item names in the first row. Your data stays in the browser tab.</p>
+<h3>Step 2: Choose the items and options</h3>
+<ol>
+<li>Select the items. Leave out the respondent ID and any demographic columns.</li>
+<li>Leave <strong>Number of factors</strong> at 0 for the first run. The tool then keeps every factor with an eigenvalue above 1. You can type a fixed number later.</li>
+<li>Keep <strong>Varimax</strong> rotation, and hide loadings below .30 to make the table easier to read.</li>
+<li>Click <strong>Run analysis</strong>.</li>
+</ol>
+<h3>Step 3: Check KMO and Bartlett’s test</h3>
+<figure class="wp-block-table"><table><thead><tr><th>Check</th><th>Result</th><th>What you need</th><th>Verdict</th></tr></thead><tbody>
+<tr><td>KMO</td><td>.869</td><td>.60 or higher</td><td>Meritorious</td></tr>
+<tr><td>Bartlett’s test</td><td>χ²(55) = 878.45, p &lt; .001</td><td>p &lt; .05</td><td>Significant</td></tr>
+</tbody></table></figure>
+<p>Both checks pass. If your KMO is below .60, remove items that barely correlate with the others, or collect more responses, before you interpret anything else.</p>
+<h3>Step 4: Decide how many factors to keep</h3>
+<figure class="wp-block-table"><table><thead><tr><th>Factor</th><th>Eigenvalue</th><th>Keep?</th></tr></thead><tbody>
+<tr><td>1</td><td>4.976</td><td>Yes</td></tr><tr><td>2</td><td>1.515</td><td>Yes</td></tr><tr><td>3</td><td>1.127</td><td>Yes</td></tr><tr><td>4</td><td>0.598</td><td>No</td></tr>
+</tbody></table></figure>
+<p>Three eigenvalues are above 1, and the scree plot bends after the third factor. The two rules agree, and three factors also match the theory. When they disagree, run the solution with one factor more and one fewer, and keep the version that makes sense for your constructs.</p>
+<h3>Step 5: Read the rotated loadings</h3>
+<figure class="wp-block-table"><table><thead><tr><th>Item</th><th>Factor 1: Trust</th><th>Factor 2: Satisfaction</th><th>Factor 3: Loyalty</th><th>Communality</th></tr></thead><tbody>
+<tr><td>TR3</td><td>.760</td><td></td><td></td><td>.613</td></tr>
+<tr><td>TR2</td><td>.698</td><td></td><td></td><td>.561</td></tr>
+<tr><td>TR1</td><td>.692</td><td></td><td></td><td>.534</td></tr>
+<tr><td>TR4</td><td>.673</td><td></td><td></td><td>.578</td></tr>
+<tr><td>SAT1</td><td></td><td>.711</td><td></td><td>.571</td></tr>
+<tr><td>SAT3</td><td></td><td>.689</td><td></td><td>.589</td></tr>
+<tr><td>SAT2</td><td></td><td>.661</td><td>.315</td><td>.574</td></tr>
+<tr><td>SAT4</td><td></td><td>.563</td><td></td><td>.417</td></tr>
+<tr><td>LOY1</td><td></td><td></td><td>.755</td><td>.654</td></tr>
+<tr><td>LOY3</td><td></td><td></td><td>.737</td><td>.672</td></tr>
+<tr><td>LOY2</td><td></td><td></td><td>.726</td><td>.618</td></tr>
+</tbody></table></figure>
+<p>Read the table one row at a time. Every item has its highest loading on the expected factor, and all of those loadings are above .50. The factor names are ours, not the software’s: you name each factor from the wording of its items.</p>
+<p>Two rows deserve a closer look:</p>
+<ul>
+<li><strong>SAT2</strong> also loads .315 on loyalty. Its main loading (.661) is about twice as large, so keeping it is reasonable. Mention the cross-loading and check the item again in your CFA.</li>
+<li><strong>SAT4</strong> has the lowest communality, .417. The three factors explain about 42% of this item, which is still above the usual .40 guideline.</li>
+</ul>
+
+<h2>How to report this result in APA style</h2>
+<div class="fst-report"><b>How to report it (APA 7)<button type="button" data-copy-report>Copy</button></b><div><p>An exploratory factor analysis using principal axis factoring with varimax rotation was conducted on 11 items (N = 180). Sampling adequacy was good (KMO = .87), and Bartlett’s test of sphericity was significant, χ²(55) = 878.45, p &lt; .001. Eigenvalues above 1 and the scree plot supported three factors, which explained 58.0% of the variance. All items loaded on their expected factor (.56 to .76). One item (SAT2) had a secondary loading of .32 on the loyalty factor.</p></div></div>
+<p>Put the rotated loading table below this paragraph. The <strong>Copy table</strong> button gives you a version for Word. This 1-minute video shows the parts the sentence must contain:</p>
+
+[fst_video id="Kg8DIWDSS-0" title="Factor Analysis Results in APA: One Sentence" short="1"]
+
+<h2>What to do after the EFA</h2>
+<ol>
+<li><strong>Check reliability.</strong> Run each factor’s items separately through the <a href="https://freestatisticaltools.com/cronbachs-alpha-calculator/">Cronbach’s alpha calculator</a>. Our guide explains <a href="https://freestatisticaltools.com/blog/cronbachs-alpha/">what counts as a good alpha</a>.</li>
+<li><strong>Confirm the structure on new respondents.</strong> Build the same three factors in the free <a href="https://freestatisticaltools.com/cb-sem/">CB-SEM Studio</a>. Using the same sample for EFA and CFA does not confirm anything.</li>
+<li><strong>Test convergent validity</strong> with <a href="https://freestatisticaltools.com/blog/composite-reliability-ave-convergent-validity/">composite reliability and AVE</a>.</li>
+</ol>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Keeping factors only because the eigenvalue is above 1, without looking at the scree plot.</li>
+<li>Running a <a href="https://freestatisticaltools.com/principal-component-analysis/">principal component analysis</a> and calling the components factors.</li>
+<li>Using varimax without a reason. It assumes the factors are uncorrelated, while attitudes such as trust and satisfaction often are correlated. Explain your choice, or use an oblique rotation in other software if your supervisor asks for one.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<div class="fst-faq">
+<details><summary>Can I run factor analysis without SPSS?</summary><div class="a"><p>Yes. The free EFA tool runs in your browser and gives KMO, Bartlett’s test, eigenvalues, a scree plot and rotated loadings. No installation or login is needed.</p></div></details>
+<details><summary>What if an item loads on two factors?</summary><div class="a"><p>Compare the two loadings. If the main one is clearly larger, as with SAT2 (.661 against .315), you can usually keep the item and report the cross-loading. If they are close, consider rewording or removing the item, and run the analysis again.</p></div></details>
+<details><summary>Is 58% of variance explained enough?</summary><div class="a"><p>For survey research, 50–60% is often considered adequate. Judge it together with the loadings and whether the factors make sense.</p></div></details>
+<details><summary>How many respondents do I need for EFA?</summary><div class="a"><p>A common minimum is 5–10 respondents per item, and larger samples give more stable loadings. For 11 items, 150 or more is a sensible target.</p></div></details>
+</div>
+
+<aside class="fst-cta"><span class="eyebrow">Free · No sign-up · Private</span><h3>Run it on your own survey data</h3><p>Paste your items and get KMO, the scree plot, a loading table and an APA sentence. Need someone to check or run the full analysis? <a href="https://freestatisticaltools.com/get-your-data-analysed/">Get your data analysed</a>.</p><a class="btn" href="https://freestatisticaltools.com/exploratory-factor-analysis/">Open the EFA tool →</a></aside>
