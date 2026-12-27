@@ -273,7 +273,31 @@
     "short": "2026-12-27T11:15:00Z"
    },
    "cover": "C (eigenvalue chart)",
-   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:15Z; '<' is not allowed in YouTube descriptions (use 'below')"
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:15Z; '<' is not allowed in YouTube descriptions (use 'below')",
+   "crossposted": [
+    {
+     "platform": "instagram",
+     "short": "18122022881115096",
+     "tutorial": "18226269481350164"
+    },
+    {
+     "platform": "facebook_page",
+     "short": "1187429744007991",
+     "tutorial": "1897033611332627"
+    },
+    {
+     "platform": "linkedin_page",
+     "skipped": "connection lacks organization posting permission (w_organization_social)"
+    },
+    {
+     "platform": "x",
+     "skipped": "not connected"
+    },
+    {
+     "platform": "threads",
+     "skipped": "not connected"
+    }
+   ]
   }
  ]
 }
