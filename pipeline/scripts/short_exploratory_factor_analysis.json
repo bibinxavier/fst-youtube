@@ -1,0 +1,111 @@
+{
+  "format": "short",
+  "seed": 28,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Factor Analysis Results in APA: One Sentence #shorts",
+    "description": "Factor analysis (EFA) in APA style: the one results sentence and the five things it must contain - extraction and rotation method, KMO, Bartlett's test with degrees of freedom, number of factors and variance explained. Real example: principal axis factoring with varimax rotation extracted 3 factors (KMO = .87; Bartlett's χ²(55) = 878.45, p < .001), explaining 58.0% of the variance.\n\nFree EFA tool, no SPSS, no login: https://freestatisticaltools.com/exploratory-factor-analysis/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #factoranalysis #research",
+    "tags": [
+      "factor analysis apa",
+      "exploratory factor analysis",
+      "efa apa style",
+      "kmo bartlett test",
+      "how to report factor analysis",
+      "factor analysis results",
+      "statistics",
+      "free statistics calculator"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "factor analysis",
+      "apa",
+      "kmo"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "APA in 45 seconds",
+      "title": "Report factor analysis in one sentence",
+      "subtitle": "Exploratory factor analysis: the five things it needs.",
+      "dur": 3.5,
+      "say": [
+        "Your factor analysis needs one sentence in the results chapter.",
+        "Miss one part and your reviewer will ask for it."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/exploratory-factor-analysis/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "text": "KMO",
+            "parent": 2,
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Principal axis factoring with varimax rotation extracted",
+            "parent": 1,
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Real data: eleven survey items, one hundred and eighty respondents.",
+        "Load the example data.",
+        "KMO, point eight seven. Bartlett's test, p below point zero zero one. Three factors, fifty-eight percent of the variance.",
+        "And the tool writes the sentence for you. Copy it."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Your sentence needs",
+      "items": [
+        "Method: principal axis factoring, varimax",
+        "KMO = .87",
+        "Bartlett's χ²(55) = 878.45, p < .001",
+        "3 factors, 58.0% of variance"
+      ],
+      "dur": 8,
+      "say": [
+        "So the sentence needs five things.",
+        "The extraction and rotation method.",
+        "KMO.",
+        "Bartlett's chi square with its degrees of freedom and p.",
+        "And the number of factors with the variance explained. The loading table goes right below it."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Run EFA free",
+      "url": "freestatisticaltools.com/exploratory-factor-analysis",
+      "subtitle": "KMO, scree plot, loadings and the APA sentence. No SPSS.",
+      "dur": 5,
+      "say": [
+        "Run yours free at freestatisticaltools dot com. It runs in your browser, no login, and your data stays on your device.",
+        "Full tutorial linked below."
+      ]
+    }
+  ],
+  "thumbnail": {
+    "test": "Factor Analysis (EFA)",
+    "category": "Multivariate analysis",
+    "hook": "REPORT EFA RIGHT",
+    "number": "KMO = .87",
+    "number_label": "χ²(55) = 878.45, p < .001",
+    "verdict": "3 factors · 58%"
+  }
+}

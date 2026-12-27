@@ -1,0 +1,305 @@
+{
+  "format": "tutorial",
+  "seed": 27,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "Exploratory Factor Analysis Step by Step: KMO to APA",
+    "description": "Exploratory factor analysis (EFA) with KMO, factor loadings and APA reporting, free: https://freestatisticaltools.com/exploratory-factor-analysis/ Check sampling adequacy, decide how many factors, read the rotated loading table and copy the APA sentence. No SPSS needed.\n\nIn this tutorial 180 respondents answer 11 survey items written for three constructs: trust, satisfaction and loyalty. You check sample size, KMO and Bartlett's test, then run principal axis factoring with varimax rotation, decide the number of factors with eigenvalues and the scree plot, read every loading and communality, spot a cross-loading, and report the result the way reviewers expect.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/exploratory-factor-analysis/\nCheck item correlations first: https://freestatisticaltools.com/correlation-calculator/\nReliability of each factor: https://freestatisticaltools.com/cronbachs-alpha-calculator/\nConfirm the structure on a new sample (CFA): https://freestatisticaltools.com/cb-sem/\n\nChapters\n0:00 Do your items measure what you think?\n\n#statistics #factoranalysis #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "exploratory factor analysis",
+      "efa",
+      "factor analysis",
+      "exploratory factor analysis step by step",
+      "kmo and bartlett test",
+      "factor loadings",
+      "principal axis factoring",
+      "varimax rotation",
+      "scree plot",
+      "communalities",
+      "factor analysis apa",
+      "questionnaire validation",
+      "spss alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "exploratory factor analysis",
+      "kmo",
+      "factor loadings"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "Exploratory Factor Analysis",
+      "subtitle": "Do your questionnaire items measure what you think?",
+      "dur": 5,
+      "say": [
+        "You wrote eleven survey items for three constructs, and your reviewer asks for proof that they really group that way.",
+        "By the end of this video you'll run an exploratory factor analysis free, decide how many factors to keep, and write it up in APA style."
+      ],
+      "chapter": "Do your items measure what you think?"
+    },
+    {
+      "type": "bullets",
+      "heading": "What EFA answers",
+      "items": [
+        "How many constructs do my items measure?",
+        "Which items belong together?",
+        "Example: 180 respondents · 11 items on trust, satisfaction, loyalty",
+        "New or adapted scale → EFA · known structure → CFA"
+      ],
+      "dur": 12,
+      "say": [
+        "Exploratory factor analysis finds the hidden factors behind a set of items. It answers two questions: how many constructs do my items measure, and which items belong together?",
+        "Our example: one hundred and eighty customers answer eleven items, four on trust, four on satisfaction and three on loyalty.",
+        "Use EFA when you develop or adapt a questionnaire. When the structure is already set by theory, test it with confirmatory factor analysis instead."
+      ],
+      "chapter": "What EFA is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "5–10 cases per item, ideally 150+ (here 180 for 11 items)",
+        "Items correlated enough: KMO ≥ .60, Bartlett's test p < .05",
+        "Roughly linear relations → correlation calculator",
+        "Fails → drop items that correlate with nothing, or collect more data"
+      ],
+      "dur": 14,
+      "say": [
+        "Check three things.",
+        "Sample size: five to ten cases per item, and ideally a hundred and fifty or more. We have one hundred and eighty for eleven items, about sixteen per item.",
+        "Enough shared variance: a KMO of point six or more and a significant Bartlett's test. The tool reports both.",
+        "Roughly linear relationships between items. Look at the correlation matrix with the free correlation calculator on the same site.",
+        "If KMO is too low, drop items that barely correlate with any other, or collect more responses."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load data, set options, run",
+      "screen": {
+        "url": "https://freestatisticaltools.com/exploratory-factor-analysis/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": ".lab:has-text('Items')",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Number of factors",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "parent": 1,
+            "selector": "label:has-text('Rotation')"
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "This is the exploratory factor analysis tool on freestatisticaltools dot com. It's free, runs in your browser, needs no login, and your data never leaves your device.",
+        "Load the example data. For your own survey, paste the item columns from Excel or upload a CSV, one row per respondent.",
+        "Select the items. The respondent ID column is text, so it stays out.",
+        "Number of factors: zero means keep every factor with an eigenvalue above one. Once you've decided, type the number here.",
+        "Extraction is principal axis factoring, with varimax rotation. Loadings below point three are hidden to keep the table clean.",
+        "Click run analysis."
+      ],
+      "chapter": "Run it free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Adequacy and number of factors",
+      "screen": {
+        "url": "https://freestatisticaltools.com/exploratory-factor-analysis/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "scroll",
+            "to": "Results",
+            "after": 600
+          },
+          {
+            "do": "highlight",
+            "text": "KMO",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Bartlett’s test",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[contains(.,'Total variance explained')]/following::tr[td][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Scree plot",
+            "parent": 2,
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//span[normalize-space(.)='Variance explained']/..",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "First, can these items be factored at all?",
+        "KMO is point eight six nine, which Kaiser calls meritorious. Anything above point six is acceptable.",
+        "Bartlett's test: chi square with fifty-five degrees of freedom equals eight hundred seventy-eight point four five, p below point zero zero one. The items are correlated enough.",
+        "Now, how many factors? Three eigenvalues are above one: four point nine eight, one point five two and one point one three. The fourth drops to point six.",
+        "The scree plot agrees: a steep fall, then the elbow after factor three. Never rely on eigenvalues above one alone; check the scree plot too.",
+        "Together the three factors explain fifty-eight percent of the variance, a solid result for survey data."
+      ],
+      "chapter": "Interpret KMO, Bartlett and the number of factors"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · Read the loadings",
+      "screen": {
+        "url": "https://freestatisticaltools.com/exploratory-factor-analysis/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "scroll",
+            "to": "Rotated factor loadings",
+            "after": 600
+          },
+          {
+            "do": "highlight",
+            "text": "TR3 .760"
+          },
+          {
+            "do": "highlight",
+            "text": "LOY1 .755"
+          },
+          {
+            "do": "highlight",
+            "text": "SAT2 .661"
+          },
+          {
+            "do": "highlight",
+            "text": "SAT4 .563"
+          },
+          {
+            "do": "highlight",
+            "text": "Principal axis factoring with varimax rotation extracted",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Now the rotated loading table. A loading is how strongly an item reflects a factor: point four is the minimum, point five is good, point seven is excellent.",
+        "All four trust items load on factor one, from point six seven to point seven six. So factor one is trust.",
+        "Factor two holds the satisfaction items, and factor three the loyalty items, with loadings above point seven.",
+        "Watch SAT2: point six six on satisfaction, but also point three one five on loyalty. That's a cross-loading. Its main loading is twice as large, so most researchers keep it, but mention it and check it again in your CFA.",
+        "The last column is the communality, the share of each item explained by the factors. SAT4 is lowest at point four one seven, still above the usual point four.",
+        "And here is your APA sentence: principal axis factoring with varimax rotation extracted three factors, KMO point eight seven, Bartlett's chi square fifty-five equals eight seventy-eight point four five, p less than point zero zero one, explaining fifty-eight percent of the variance. Click copy, and copy table for the loadings."
+      ],
+      "chapter": "Interpret loadings, communalities and the APA sentence"
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistakes",
+      "items": [
+        "✗ Keeping factors by eigenvalue > 1 alone → check the scree plot",
+        "✗ Calling PCA components 'factors'",
+        "✗ Running EFA and CFA on the same sample",
+        "Here: eigenvalues 4.976 · 1.515 · 1.127 · then 0.598"
+      ],
+      "dur": 12,
+      "say": [
+        "Three mistakes reviewers catch.",
+        "Keeping factors only because their eigenvalue is above one. Here the scree plot agrees, but often it doesn't.",
+        "Running principal component analysis and calling the components factors. They are different methods.",
+        "And confirming your EFA structure with a CFA on the same respondents. Split your sample, or collect a new one."
+      ],
+      "chapter": "Common mistakes"
+    },
+    {
+      "type": "bullets",
+      "heading": "What to report",
+      "items": [
+        "KMO and Bartlett's χ²(df), p",
+        "Extraction (principal axis) and rotation (varimax)",
+        "Number of factors and the rule used (eigenvalues + scree)",
+        "Variance explained and the rotated loading table with communalities"
+      ],
+      "dur": 10,
+      "say": [
+        "In your results, report KMO and Bartlett's test with its degrees of freedom.",
+        "The extraction and rotation methods.",
+        "How many factors you kept, and the rule you used.",
+        "The variance explained, and the loading table with communalities. Then check each factor's reliability with Cronbach's alpha."
+      ],
+      "chapter": "What to report"
+    },
+    {
+      "type": "cta",
+      "title": "Run it on your own data",
+      "url": "freestatisticaltools.com/exploratory-factor-analysis",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "say": [
+        "Run your own factor analysis at freestatisticaltools dot com, and if you'd like your whole thesis analysis done for you, that's on the site too.",
+        "Subscribe for a new free statistics tutorial every day."
+      ]
+    }
+  ],
+  "thumbnail": {
+    "test": "Factor Analysis (EFA)",
+    "category": "Multivariate analysis",
+    "hook": "HOW MANY FACTORS?",
+    "number": "KMO = .869",
+    "number_label": "χ²(55) = 878.45, p < .001",
+    "verdict": "3 factors · 58%",
+    "a": "11 ITEMS",
+    "b": "3 FACTORS",
+    "groups": [
+      {
+        "name": "F1",
+        "mean": 4.976
+      },
+      {
+        "name": "F2",
+        "mean": 1.515
+      },
+      {
+        "name": "F3",
+        "mean": 1.127
+      },
+      {
+        "name": "F4",
+        "mean": 0.598
+      }
+    ]
+  }
+}
