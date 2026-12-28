@@ -1,0 +1,123 @@
+{
+  "format": "short",
+  "seed": 29,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Paired or Independent t-test? One Question Decides #shorts",
+    "description": "Paired t test or independent t test? Ask one question: are the two columns from the same people? Same people measured twice, or matched pairs, means a paired samples t-test; two separate groups means an independent samples t-test. Real example: 90 students before and after a course, correlation between measurements r = .82, t(89) = 7.35, p below .001, dz = 0.78.\n\nFree tool, no SPSS, no login: https://freestatisticaltools.com/paired-t-test-calculator/\nTwo separate groups: https://freestatisticaltools.com/independent-t-test-calculator/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #ttest #research",
+    "tags": [
+      "paired t test",
+      "independent t test",
+      "paired vs independent t test",
+      "paired samples t test",
+      "before and after",
+      "which t test to use",
+      "statistics",
+      "free statistics calculator"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "paired t test",
+      "independent t test",
+      "same people"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Which test?",
+      "title": "Paired or independent t-test?",
+      "subtitle": "One question decides it.",
+      "dur": 3.5,
+      "say": [
+        "Paired or independent t-test? Ask one question: are both columns from the same people?"
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The rule",
+      "items": [
+        "Same people twice (before/after) → PAIRED",
+        "Matched pairs (twins, couples) → PAIRED",
+        "Two separate groups → INDEPENDENT"
+      ],
+      "dur": 8,
+      "say": [
+        "Same people measured twice, like before and after? Paired.",
+        "Matched pairs, like twins or couples? Also paired.",
+        "Two separate groups of different people? Independent."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/paired-t-test-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1200
+          },
+          {
+            "do": "highlight",
+            "text": "Correlation between measurements",
+            "parent": 1,
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "t(89) = 7.35",
+            "parent": 1,
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Real data: ninety students, before and after a course.",
+        "Load the example.",
+        "The two scores correlate at point eight two. The paired test uses that link, so differences between people cancel out.",
+        "Result: t of seven point three five, p below point zero zero one, a medium effect."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Why it matters",
+      "items": [
+        "Independent test on paired data ignores the pairing",
+        "You lose power and can miss a real change",
+        "3+ time points → repeated measures ANOVA"
+      ],
+      "dur": 6,
+      "say": [
+        "Use the independent test on paired data and you throw that power away.",
+        "Three or more time points? Use repeated measures ANOVA."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Run it free",
+      "url": "freestatisticaltools.com/paired-t-test-calculator",
+      "subtitle": "Free · in your browser · no login",
+      "dur": 5,
+      "say": [
+        "Free, no login, freestatisticaltools dot com. Your data stays on your device.",
+        "Full tutorial linked below."
+      ]
+    }
+  ],
+  "thumbnail": {
+    "test": "Paired T-Test",
+    "category": "Compare means",
+    "hook": "PAIRED OR INDEPENDENT?",
+    "number": "r = .82",
+    "number_label": "same people, twice",
+    "verdict": "use PAIRED",
+    "a": "PAIRED",
+    "b": "INDEPENDENT"
+  }
+}

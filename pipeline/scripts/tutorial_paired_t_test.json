@@ -1,0 +1,265 @@
+{
+  "format": "tutorial",
+  "seed": 28,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "Paired Samples t-test: Before vs After, Step by Step + APA",
+    "description": "Paired samples t test for before and after data, with Cohen's dz and APA reporting, free: https://freestatisticaltools.com/paired-t-test-calculator/ Load pre and post scores, run the test, read every table and copy the APA sentence. No SPSS needed.\n\nIn this tutorial 90 students are tested before and after a course. You check the assumptions (normal differences, paired and independent pairs), run the paired t-test in your browser, read the means, the correlation between measurements, the mean difference with its 95% confidence interval, t, df, p and Cohen's dz, avoid the most common mistake, and report the result in APA style.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/paired-t-test-calculator/\nCheck normality of the differences: https://freestatisticaltools.com/shapiro-wilk-test-calculator/\nDifferences not normal? Wilcoxon signed-rank test: https://freestatisticaltools.com/wilcoxon-signed-rank-test-calculator/\nThree or more time points: https://freestatisticaltools.com/repeated-measures-anova-calculator/\n\nChapters\n0:00 Did the change really happen?\n\n#statistics #ttest #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "paired samples t test",
+      "paired t test",
+      "dependent t test",
+      "pre post analysis",
+      "before and after t test",
+      "cohen's dz",
+      "paired t test apa",
+      "paired vs independent t test",
+      "wilcoxon signed rank",
+      "spss alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "paired samples t test",
+      "before and after",
+      "cohen's dz"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "Paired Samples t-test",
+      "subtitle": "Same people, measured twice. Did the change really happen?",
+      "dur": 5,
+      "say": [
+        "You measured the same students before and after your course, the scores went up, and your supervisor asks: is that change real, or just noise?",
+        "In the next few minutes you'll run a paired samples t-test for free, read every number it gives you, and write it up in APA style."
+      ],
+      "chapter": "Did the change really happen?"
+    },
+    {
+      "type": "bullets",
+      "heading": "What the paired t-test answers",
+      "items": [
+        "Is the average change within pairs different from zero?",
+        "Same people twice (pre/post) or matched pairs",
+        "Example: 90 students · exam score before and after a course",
+        "Two separate groups → independent t-test instead"
+      ],
+      "dur": 12,
+      "say": [
+        "The paired t-test asks one question: is the average change within each pair different from zero?",
+        "Use it when the same people are measured twice, like a pre-test and a post-test, or when every case is matched with a partner.",
+        "Our example: ninety students sit an exam before and after a course.",
+        "If your two sets of scores come from different people, use the independent samples t-test instead. Mixing these up is the classic mistake."
+      ],
+      "chapter": "What the paired t-test is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "Each row = one person's two measurements",
+        "Pairs independent of each other",
+        "DIFFERENCES roughly normal, or n ≥ 30 → Shapiro-Wilk on the difference column",
+        "Not normal and small n → Wilcoxon signed-rank test"
+      ],
+      "dur": 14,
+      "say": [
+        "Three assumptions.",
+        "Each row holds one person's two measurements, so the pairs line up.",
+        "The pairs are independent of each other: one student's change doesn't depend on another's.",
+        "And the differences, not the raw scores, are roughly normal, or you have thirty or more pairs. Make a column of after minus before, and paste it into the free Shapiro-Wilk tool on the same site.",
+        "If the differences are clearly not normal and your sample is small, run the Wilcoxon signed-rank test instead. It's free on the site too."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load data, choose measurements",
+      "screen": {
+        "url": "https://freestatisticaltools.com/paired-t-test-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "label:has-text('Measurement 1')",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "selector": "label:has-text('Measurement 2')",
+            "parent": 1
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Here's the paired samples t-test on freestatisticaltools dot com. It's free, runs in your browser, needs no login or sign-up, and your data never leaves your device.",
+        "Click load example data. For your own study, paste two columns from Excel or upload a CSV, one row per person.",
+        "Measurement one is the later score: post score.",
+        "Measurement two is the earlier one: pre score. The order matters, because the tool subtracts two from one, so a positive difference means scores went up.",
+        "Click run analysis."
+      ],
+      "chapter": "Run it free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Read and report the results",
+      "screen": {
+        "url": "https://freestatisticaltools.com/paired-t-test-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Post_Score 90 65.09"
+          },
+          {
+            "do": "highlight",
+            "text": "Correlation between measurements",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Post_Score − Pre_Score 4.91"
+          },
+          {
+            "do": "highlight",
+            "text": "Means with 95% CI",
+            "parent": 2,
+            "block": "center"
+          },
+          {
+            "do": "highlight",
+            "text": "was significantly higher than",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "t(89) = 7.35",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Table one: post score averaged sixty-five point zero nine, pre score sixty point one eight, with ninety students in each.",
+        "Below it, the correlation between the two measurements is point eight two. People who scored high before also scored high after. That's exactly why the paired test is more powerful: those stable differences between people cancel out.",
+        "Table two is the test. The mean difference is four point nine one points, with a ninety-five percent confidence interval from three point five eight to six point two four. The interval doesn't include zero. t is seven point three five on eighty-nine degrees of freedom, p below point zero zero one, and Cohen's d z is zero point seven eight.",
+        "The chart shows both means with their confidence intervals, so readers see the size of the change, not just a p-value.",
+        "The interpretation spells it out in plain English: post scores were significantly higher, a medium effect.",
+        "And here's your APA line. Click copy and paste it into your results chapter."
+      ],
+      "chapter": "Interpret the output"
+    },
+    {
+      "type": "bullets",
+      "heading": "Effect size: Cohen's dz",
+      "items": [
+        "dz = mean difference ÷ SD of differences",
+        "0.2 small · 0.5 medium · 0.8 large",
+        "Here: 4.91 ÷ 6.34 = 0.78 → medium, close to large",
+        "Report it with the 95% CI of the difference"
+      ],
+      "dur": 12,
+      "say": [
+        "Now the effect size. Cohen's d z is the mean difference divided by the standard deviation of the differences.",
+        "Benchmarks: point two is small, point five medium, point eight large.",
+        "Here, four point nine one divided by six point three four gives zero point seven eight: a medium effect, close to large.",
+        "Report it next to the confidence interval of the difference. Reviewers want both."
+      ],
+      "chapter": "Effect size and benchmarks"
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistakes",
+      "items": [
+        "Running an independent t-test on paired data",
+        "Testing normality of raw scores, not the differences",
+        "Claiming the course caused the gain without a control group"
+      ],
+      "dur": 10,
+      "say": [
+        "Three mistakes I see in theses all the time.",
+        "Running an independent t-test on before and after data. It ignores the pairing and throws away power.",
+        "Checking normality of the raw scores. The assumption is about the differences.",
+        "And claiming the course caused the improvement. Without a control group, practice effects could explain part of it. Say the scores increased, not that the course caused it."
+      ],
+      "chapter": "Common mistakes"
+    },
+    {
+      "type": "quote",
+      "heading": "How to report it (APA style)",
+      "dur": 9,
+      "text": "Post-test scores (M = 65.09, SD = 11.05) were significantly higher than pre-test scores (M = 60.18, SD = 8.75), t(89) = 7.35, p < .001, dz = 0.78, mean difference = 4.91, 95% CI [3.58, 6.24].",
+      "caption": "All numbers from the tool's Table 1, Table 2 and APA line",
+      "say": [
+        "Put it together like this.",
+        "Both means with their standard deviations, then t with its degrees of freedom, p, d z, and the mean difference with its confidence interval."
+      ],
+      "chapter": "Report it in APA style"
+    },
+    {
+      "type": "cta",
+      "title": "Run your paired t-test",
+      "url": "freestatisticaltools.com/paired-t-test-calculator",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "say": [
+        "Try it on your own pre and post data at freestatisticaltools dot com. It's free, browser-based, no login.",
+        "And if you'd like your whole thesis analysis done for you, the link to the analysis service is in the description."
+      ],
+      "chapter": "Try it on your data"
+    }
+  ],
+  "thumbnail": {
+    "test": "Paired T-Test",
+    "category": "Compare means",
+    "hook": "BEFORE VS AFTER",
+    "number": "t(89) = 7.35",
+    "number_label": "Paired t-test · dz = 0.78",
+    "verdict": "p < .001",
+    "a": "BEFORE",
+    "b": "AFTER",
+    "groups": [
+      {
+        "name": "Pre",
+        "mean": 60.18,
+        "ci": 1.83
+      },
+      {
+        "name": "Post",
+        "mean": 65.09,
+        "ci": 2.3
+      }
+    ]
+  }
+}
