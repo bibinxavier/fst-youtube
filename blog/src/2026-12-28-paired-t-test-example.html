@@ -1,0 +1,111 @@
+<div class="fst-tool"><span><span class="t-eyebrow">Free tool · runs in your browser</span><a class="t-name" href="https://freestatisticaltools.com/paired-t-test-calculator/" style="text-decoration:none;color:inherit">Paired Samples T-Test Calculator</a><span class="t-desc">Mean difference, 95% CI, t, df, p, Cohen’s d<sub>z</sub> and an APA sentence.</span></span><a class="btn accent" href="https://freestatisticaltools.com/paired-t-test-calculator/" data-tool="paired-t-test-calculator">Open the tool →</a></div>
+
+<p>In this <strong>paired t-test example</strong>, 90 students take a test twice, and their average score rises from 60.18 to 65.09. The test shows that a gain of 4.91 points is very unlikely to be chance alone: t(89) = 7.35, p &lt; .001, d<sub>z</sub> = 0.78. Below you can repeat the analysis with the same data, read each number, and see why the gain does not yet prove that the teaching worked.</p>
+
+[fst_video id="gOv_P_6P-uQ" title="Paired Samples t-test: Before vs After, Step by Step + APA"]
+
+<div class="fst-takeaways"><b>Key takeaways</b><ul>
+<li>Post-test scores were 4.91 points higher on average, 95% CI [3.58, 6.24].</li>
+<li>Normality is checked on the <strong>differences</strong>. Here they pass: W = .987, p = .548.</li>
+<li>Treating the same scores as two separate groups cuts t from 7.35 to 3.31.</li>
+<li>The control group improved too, by 1.77 points. Part of the overall gain may have nothing to do with the teaching.</li>
+</ul></div>
+
+<h2>The data: one row per student, two scores</h2>
+<p>The calculator’s built-in data set has 90 students. The two columns we need are <strong>Pre_Score</strong> and <strong>Post_Score</strong>. These are the first four rows:</p>
+<figure class="wp-block-table"><table><thead><tr><th>ID</th><th>Pre_Score</th><th>Post_Score</th><th>Difference (post − pre)</th></tr></thead><tbody>
+<tr><td>S001</td><td>60</td><td>62</td><td>2</td></tr>
+<tr><td>S002</td><td>54</td><td>70</td><td>16</td></tr>
+<tr><td>S003</td><td>55</td><td>57</td><td>2</td></tr>
+<tr><td>S004</td><td>52</td><td>55</td><td>3</td></tr>
+</tbody></table></figure>
+<p>The last column is what the test really uses. It asks whether the average of those 90 differences could plausibly be zero. This page stays with one data set. For the formula, the theory and a second example, see our <a href="https://freestatisticaltools.com/blog/paired-samples-t-test/">guide to the paired samples t-test</a>.</p>
+
+<h2>Check the assumptions first</h2>
+<p>There are three things to confirm, and only the last one needs a calculation:</p>
+<ol>
+<li><strong>The scores are paired.</strong> Both values in a row belong to the same student.</li>
+<li><strong>The pairs are independent.</strong> One student’s change does not affect another’s.</li>
+<li><strong>The differences are roughly normal.</strong> With 30 or more pairs, moderate departures matter much less.</li>
+</ol>
+<p>For the third check, add a difference column in Excel (for example, <code>=C2-B2</code>), copy it down, and paste it into the <a href="https://freestatisticaltools.com/shapiro-wilk-test-calculator/">Shapiro-Wilk test calculator</a>. We did this for all 90 students:</p>
+<figure class="wp-block-table"><table><thead><tr><th>Variable</th><th>n</th><th>Shapiro-Wilk W</th><th>p</th><th>Skewness</th><th>Kurtosis</th></tr></thead><tbody>
+<tr><td>Difference</td><td>90</td><td>.987</td><td>.548</td><td>-0.22</td><td>0.44</td></tr>
+</tbody></table></figure>
+<p>The p-value is above .05, so there is no sign of a problem. Our article on <a href="https://freestatisticaltools.com/blog/normality-test-shapiro-wilk/">testing for normality</a> explains how to read the Q-Q plot that comes with this result.</p>
+
+<h2>Run the paired t-test example yourself</h2>
+<ol>
+<li>Open the <a href="https://freestatisticaltools.com/paired-t-test-calculator/">free paired t-test calculator</a> and click <strong>Load example data</strong>. For your own study, paste your columns from Excel or click <strong>Upload file</strong>, with variable names in the first row.</li>
+<li>Set <strong>Measurement 1 (e.g. after)</strong> to Post_Score.</li>
+<li>Set <strong>Measurement 2 (e.g. before)</strong> to Pre_Score.</li>
+<li>Click <strong>Run analysis</strong>.</li>
+<li>Use <strong>Copy table</strong> for each table, or <strong>Word report</strong> to download the tables, chart and interpretation together.</li>
+</ol>
+<p><strong>Check the order when you use your own data.</strong> The tool subtracts Measurement 2 from Measurement 1. When we pasted a file with the pre-test column first, it picked the pre-test as Measurement 1. The result is then the same with the signs reversed: a mean difference of -4.91 and t = -7.35. Nothing is wrong, but a minus sign on an improvement confuses readers, so swap the two boxes.</p>
+
+<h2>Read the output line by line</h2>
+<h3>Table 1: the two averages</h3>
+<figure class="wp-block-table"><table><thead><tr><th>Measurement</th><th>n</th><th>M</th><th>SD</th><th>SE</th></tr></thead><tbody>
+<tr><td>Post_Score</td><td>90</td><td>65.09</td><td>11.05</td><td>1.16</td></tr>
+<tr><td>Pre_Score</td><td>90</td><td>60.18</td><td>8.75</td><td>0.92</td></tr>
+</tbody></table></figure>
+<p>First confirm that n is the number of complete pairs you expected. The note under this table gives the correlation between the two measurements, r = .820. Students who scored high the first time tended to score high again.</p>
+<h3>Table 2: the test</h3>
+<figure class="wp-block-table"><table><thead><tr><th>Pair</th><th>Mean difference</th><th>SD</th><th>SE</th><th>95% CI</th><th>t</th><th>df</th><th>p</th><th>Cohen’s d<sub>z</sub></th></tr></thead><tbody>
+<tr><td>Post_Score − Pre_Score</td><td>4.91</td><td>6.34</td><td>0.67</td><td>[3.58, 6.24]</td><td>7.35</td><td>89</td><td>&lt; .001</td><td>0.78</td></tr>
+</tbody></table></figure>
+<ul>
+<li><strong>Mean difference (4.91):</strong> the average gain in test points. This is the number your readers care about most.</li>
+<li><strong>SD (6.34):</strong> how much the gain varied between students. It is larger than the mean gain, so individual results differ a lot around that average.</li>
+<li><strong>95% CI [3.58, 6.24]:</strong> the range of average gains that fits the data. Zero is not in it.</li>
+<li><strong>t, df and p:</strong> t is the mean difference divided by its standard error, and df is the number of pairs minus one. A p-value below .001 is strong evidence against “no change”.</li>
+<li><strong>Cohen’s d<sub>z</sub> (0.78):</strong> the mean difference divided by the SD of the differences, calculated from the unrounded values. The tool labels this a medium effect, and it is just under the usual .80 mark for large. See <a href="https://freestatisticaltools.com/blog/effect-size-cohens-d-eta-squared/">effect sizes explained</a> for the other versions of d.</li>
+</ul>
+<p>How many students actually improved? The <a href="https://freestatisticaltools.com/wilcoxon-signed-rank-test-calculator/">Wilcoxon signed-rank test</a>, run on the same columns, counts them: 70 went up, 18 went down and 2 stayed the same. It reaches the same conclusion (z = 6.06, p &lt; .001). You would report it <em>instead of</em> the t-test only if the differences were clearly not normal in a small sample.</p>
+
+<h2>What happens if you pick the wrong t-test?</h2>
+<p>To show the cost, we stacked the same 180 scores in one column and ran them through the <a href="https://freestatisticaltools.com/independent-t-test-calculator/">independent samples t-test</a>, as if the pre-test and post-test came from different people.</p>
+<figure class="wp-block-table"><table><thead><tr><th></th><th>Paired (correct)</th><th>Independent (wrong here)</th></tr></thead><tbody>
+<tr><td>Mean difference</td><td>4.91</td><td>4.91</td></tr>
+<tr><td>Standard error</td><td>0.67</td><td>1.49</td></tr>
+<tr><td>t</td><td>7.35</td><td>3.31</td></tr>
+<tr><td>df</td><td>89</td><td>178</td></tr>
+<tr><td>p</td><td>&lt; .001</td><td>.001</td></tr>
+<tr><td>95% CI</td><td>[3.58, 6.24]</td><td>[1.98, 7.84]</td></tr>
+</tbody></table></figure>
+<p>The gain is identical, but the standard error more than doubles. The independent test counts the ordinary gap between strong and weak students as noise, while the paired test compares each student with themselves. This sample is large enough to survive the mistake. A smaller study could lose its result. The Short below gives you the one question that decides between the two tests:</p>
+
+[fst_video id="e07Gl_GN9_I" title="Paired or Independent t-test? One Question Decides" short="1"]
+
+<h2>Did the teaching cause the gain? Look at the control group</h2>
+<p>A significant pre-post change tells you that scores rose, not why. This data set lets us look further, because it also has a <strong>Group</strong> column with 30 students each in Control, Online and Workshop. We ran the same paired test in each group:</p>
+<figure class="wp-block-table"><table><thead><tr><th>Group</th><th>Pre M</th><th>Post M</th><th>Mean gain</th><th>95% CI</th><th>t(29)</th><th>p</th><th>d<sub>z</sub></th></tr></thead><tbody>
+<tr><td>Control</td><td>59.27</td><td>61.03</td><td>1.77</td><td>[0.04, 3.50]</td><td>2.09</td><td>.046</td><td>0.38</td></tr>
+<tr><td>Online</td><td>60.70</td><td>65.53</td><td>4.83</td><td>[2.22, 7.44]</td><td>3.79</td><td>&lt; .001</td><td>0.69</td></tr>
+<tr><td>Workshop</td><td>60.57</td><td>68.70</td><td>8.13</td><td>[6.03, 10.24]</td><td>7.89</td><td>&lt; .001</td><td>1.44</td></tr>
+</tbody></table></figure>
+<p>Even the control group gained 1.77 points, and that gain is statistically significant. Taking a test a second time, or simply the passing of time, can raise scores. So the overall 4.91 mixes any teaching effect with improvement that would have happened anyway.</p>
+<p>Do not stop at three separate p-values, though. They show that each group changed, not that the groups changed by <em>different amounts</em>. To test that, compare post-test scores between groups while controlling for the pre-test with the <a href="https://freestatisticaltools.com/ancova-calculator/">ANCOVA calculator</a>.</p>
+
+<h2>Write it up in APA style</h2>
+<div class="fst-report"><b>How to report it (APA 7)<button type="button" data-copy-report>Copy</button></b><div><p>A paired samples t-test was conducted to compare pre-test and post-test scores (N = 90). The differences were approximately normally distributed, W = .987, p = .548. Post-test scores (M = 65.09, SD = 11.05) were significantly higher than pre-test scores (M = 60.18, SD = 8.75), t(89) = 7.35, p &lt; .001, d<sub>z</sub> = 0.78. The mean difference was 4.91 points, 95% CI [3.58, 6.24].</p></div></div>
+<p>The tool’s own <strong>Copy</strong> button gives you the statistics line. Add the two standard deviations from Table 1 and the normality result yourself. Note the wording: scores <em>were higher</em>, not “the course improved scores”.</p>
+
+<h2>Mistakes that examiners notice</h2>
+<ul>
+<li><strong>Testing the normality of each column.</strong> The assumption is about the differences.</li>
+<li><strong>Sorting one column on its own.</strong> This breaks the pairs, and the tool cannot detect it. Keep an ID column and always sort whole rows.</li>
+<li><strong>Reporting only p.</strong> Without the mean difference and its interval, nobody can judge whether the change matters.</li>
+<li><strong>Running several paired tests across three or more time points.</strong> Use a <a href="https://freestatisticaltools.com/repeated-measures-anova-calculator/">repeated measures ANOVA</a> instead.</li>
+</ul>
+
+<h2>Questions about pre-test and post-test analysis</h2>
+<div class="fst-faq">
+<details><summary>Should I subtract pre from post, or post from pre?</summary><div class="a"><p>Either is correct, because only the sign changes. Post minus pre is easier to read when higher scores are better, since a positive number then means improvement. State the direction in your text.</p></div></details>
+<details><summary>What if some students missed the post-test?</summary><div class="a"><p>A paired test needs both scores, so those students cannot be part of it. Report how many pairs were complete, and compare the pre-test scores of students who stayed and students who left.</p></div></details>
+<details><summary>Can the result be significant if some students got worse?</summary><div class="a"><p>Yes. In this example, 18 of the 90 students scored lower the second time. The test is about the average change, not about every person.</p></div></details>
+<details><summary>Is a paired t-test enough for a study with a control group?</summary><div class="a"><p>Not by itself. It shows change within a group. To compare the change between groups, use ANCOVA with the pre-test as the covariate, or a mixed ANOVA.</p></div></details>
+</div>
+
+<aside class="fst-cta"><span class="eyebrow">Free · No sign-up · Private</span><h3>Try it with your own before and after scores</h3><p>Paste two columns and get both tables, a chart and the APA line. Your data stays in your browser. If you would like an expert to run or check the whole analysis, you can <a href="https://freestatisticaltools.com/get-your-data-analysed/">get your data analysed</a>.</p><a class="btn" href="https://freestatisticaltools.com/paired-t-test-calculator/">Open the paired t-test calculator →</a></aside>
