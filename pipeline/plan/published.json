@@ -298,6 +298,20 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "standard",
+   "key": "Paired Samples T-Test",
+   "tutorial": "gOv_P_6P-uQ",
+   "short": "e07Gl_GN9_I",
+   "short_format": "when",
+   "publish_at": {
+    "tutorial": "2026-12-28T13:00:00Z",
+    "short": "2026-12-28T11:15:00Z"
+   },
+   "cover": "A (result card)",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:15Z"
   }
  ]
 }
