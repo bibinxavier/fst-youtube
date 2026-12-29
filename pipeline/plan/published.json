@@ -336,6 +336,21 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "process",
+   "key": "process-m1",
+   "tutorial": "hH0O7IZAGFM",
+   "short": "PklINcVPAx0",
+   "short_format": "rule",
+   "publish_at": {
+    "tutorial": "2026-12-29T13:00:00Z",
+    "short": "2026-12-29T11:10:00Z"
+   },
+   "playlist": "PLJP7Y6sticOM",
+   "cover": "C (conditional effects chart)",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:10Z"
   }
  ]
 }
