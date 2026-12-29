@@ -1,0 +1,114 @@
+{
+  "format": "short",
+  "seed": 19,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Moderation in PROCESS? One Row Decides It #shorts",
+    "description": "Moderation in PROCESS Model 1 is decided by one row: the interaction (X × W). If its p is below .05 and its CI excludes zero, you have moderation; then probe the conditional effects. Example: leadership predicts performance more strongly with more autonomy (b = 0.140, p = .023).\n\nFree tool, no SPSS: https://freestatisticaltools.com/process-macro-online/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #moderation #processmacro",
+    "tags": [
+      "moderation analysis",
+      "process model 1",
+      "interaction effect",
+      "process macro",
+      "simple moderation",
+      "conditional effects",
+      "statistics",
+      "free statistics calculator"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "moderation",
+      "process model 1",
+      "interaction"
+    ]
+  },
+  "thumbnail": {
+    "test": "PROCESS Model 1",
+    "category": "Correlation and regression",
+    "hook": "ONE ROW DECIDES",
+    "number": "b = 0.140",
+    "number_label": "X × W, p = .023",
+    "verdict": "moderated"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "One rule · 45 seconds",
+      "title": "Is it moderation? Read one row",
+      "subtitle": "PROCESS Model 1: the interaction row decides.",
+      "dur": 3.5,
+      "say": [
+        "Ran a moderation in PROCESS? One row decides it."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 700
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 1",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "text": "Leadership × Autonomy 0.1397",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "2.989 0.2245",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "5.092 0.5183",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Does autonomy change how much leadership boosts performance?",
+        "Load the example data.",
+        "Pick Model 1.",
+        "Go straight to the interaction row, X times W. b, point one four zero, p, point zero two three, interval without zero. That's moderation.",
+        "Then probe it. Low autonomy: leadership's effect is point two two.",
+        "High autonomy: point five two. More than double."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The rule",
+      "items": [
+        "Interaction p < .05, CI excludes 0 → moderation",
+        "Then report the conditional effects",
+        "Not significant → no moderation; don't probe"
+      ],
+      "dur": 7,
+      "say": [
+        "The rule.",
+        "Interaction significant: moderation.",
+        "Then report the effect at low, middle and high moderator values.",
+        "Not significant? No moderation. Don't probe."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Run PROCESS free",
+      "url": "freestatisticaltools.com/process-macro-online",
+      "subtitle": "Model 1 and every other model. No SPSS, no login.",
+      "dur": 5,
+      "say": [
+        "Free at freestatisticaltools dot com. Runs in your browser, no login, data stays on your device. Full tutorial below."
+      ]
+    }
+  ]
+}

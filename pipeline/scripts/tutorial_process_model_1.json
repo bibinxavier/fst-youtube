@@ -1,0 +1,395 @@
+{
+  "format": "tutorial",
+  "seed": 37,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "PROCESS Model 1: Simple Moderation | Free, No Login",
+    "description": "PROCESS Model 1 simple moderation: test the interaction (X × W), probe conditional effects and the Johnson-Neyman region, no SPSS. Free tool: https://freestatisticaltools.com/process-macro-online/\n\nPart 2 of the PROCESS macro series. With real example data (250 employees) you test whether autonomy changes how strongly leadership predicts performance: check the assumptions, run Model 1, read the interaction row and ΔR², see why mean-centering changes the main effects (the most common moderation mistake), probe the effect at the 16th, 50th and 84th percentiles, read the Johnson-Neyman region and the interaction plot, and copy the APA-style sentence.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/process-macro-online/\nCheck linearity and residuals: https://freestatisticaltools.com/multiple-regression-calculator/\nCheck scale reliability first: https://freestatisticaltools.com/cronbachs-alpha-calculator/\n\nPrevious part: PROCESS Model 4 simple mediation https://youtu.be/yE0EZ-LUQrU\nNext in the series: Part 3, PROCESS Model 4 parallel mediation (multiple mediators).\n\nChapters\n\n#statistics #moderation #processmacro\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "process model 1",
+      "process macro",
+      "moderation analysis",
+      "simple moderation",
+      "interaction effect",
+      "johnson neyman",
+      "conditional effects",
+      "simple slopes",
+      "mean centering moderation",
+      "hayes process macro",
+      "process macro without spss",
+      "moderation analysis apa",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "process model 1",
+      "moderation",
+      "interaction"
+    ]
+  },
+  "thumbnail": {
+    "test": "PROCESS Model 1",
+    "category": "Correlation and regression",
+    "hook": "IT DEPENDS!",
+    "number": "b = 0.140",
+    "number_label": "interaction, p = .023",
+    "verdict": "moderated",
+    "a": "MAIN EFFECT",
+    "b": "INTERACTION",
+    "groups": [
+      {
+        "name": "Low W",
+        "mean": 0.2245,
+        "ci": 0.1573
+      },
+      {
+        "name": "Mid W",
+        "mean": 0.3707,
+        "ci": 0.1243
+      },
+      {
+        "name": "High W",
+        "mean": 0.5183,
+        "ci": 0.1959
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "PROCESS macro series · Part 2",
+      "title": "PROCESS Model 1: Simple Moderation",
+      "subtitle": "Interaction, conditional effects, Johnson-Neyman. Free, no SPSS.",
+      "dur": 5,
+      "say": [
+        "Good leadership lifts performance. But does it work the same for everyone, or only for employees who have real autonomy? Your reviewer calls that moderation, and wants PROCESS Model 1.",
+        "This is part two of our PROCESS macro series. In the next few minutes you'll run Model 1 free, read the interaction, probe it, and write it up in APA style."
+      ],
+      "chapter": "Moderation without SPSS"
+    },
+    {
+      "type": "bullets",
+      "heading": "What Model 1 tests",
+      "items": [
+        "Example: does Autonomy (W) change Leadership (X) → Performance (Y)?",
+        "Model: Y = b1·X + b2·W + b3·X×W",
+        "b3, the interaction, is the test of moderation",
+        "\"How or through what?\" → mediation (Model 4, Part 1)"
+      ],
+      "dur": 12,
+      "say": [
+        "Moderation asks when, or for whom, an effect is stronger or weaker.",
+        "Our example: two hundred and fifty employees rated their leader, their autonomy at work, and their performance. Does autonomy change how strongly leadership predicts performance?",
+        "Model 1 is one regression: X, the moderator W, and their product, X times W.",
+        "The coefficient of that product is the whole test. If it's significant, the effect of X depends on W.",
+        "If instead you're asking how, or through what, X affects Y, that's mediation, Model 4, part one of this series."
+      ],
+      "chapter": "What moderation and Model 1 are"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "Linear relationships, normal residuals → Multiple Regression Calculator",
+        "Residuals fan out? → choose HC3 standard errors",
+        "Independent cases · reliable scales → Cronbach's Alpha Calculator",
+        "W continuous or coded 0/1, measured, not caused by X"
+      ],
+      "dur": 12,
+      "say": [
+        "Model 1 is ordinary regression, so check four things.",
+        "One. Linear relationships and roughly normal residuals. Run the same predictors in the free multiple regression calculator on the site and look at the residual plot, the Q-Q plot and Shapiro-Wilk.",
+        "Two. Constant residual variance. If the residual plot fans out, switch the standard errors to HC3 in the PROCESS tool.",
+        "Three. Independent cases and reliable scales. Check each scale with the Cronbach's alpha calculator first.",
+        "Four. The moderator is continuous or coded zero and one, and it shouldn't be caused by X. Theory decides which variable is the moderator, not the software."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Set up Model 1",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1200
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 1",
+            "after": 1500
+          },
+          {
+            "do": "select",
+            "label": "X (predictor)",
+            "value": "Leadership"
+          },
+          {
+            "do": "select",
+            "label": "Moderator W",
+            "value": "Autonomy"
+          },
+          {
+            "do": "select",
+            "label": "Y (outcome)",
+            "value": "Performance"
+          },
+          {
+            "do": "highlight",
+            "selector": "#in-probe",
+            "point": false
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "On freestatisticaltools dot com, open PROCESS macro online. It's free, it runs in your browser, there's no login, and your data never leaves your device.",
+        "Click load example data. With your own study, paste your columns from Excel or upload a CSV.",
+        "Under PROCESS model, choose Model 1, simple moderation.",
+        "X, the predictor, is leadership.",
+        "Moderator W is autonomy.",
+        "Y, the outcome, is performance.",
+        "Keep the moderator values at the sixteenth, fiftieth and eighty-fourth percentiles, the PROCESS default. That's where the effect gets probed.",
+        "Click run analysis. Results also update whenever you change an option."
+      ],
+      "chapter": "Run Model 1 free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · The interaction test",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 900
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 1 · Simple moderation",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "xpath=//*[contains(text(),'Conceptual diagram')]/ancestor::div[2]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Leadership × Autonomy 0.1397"
+          },
+          {
+            "do": "highlight",
+            "text": "Highest-order interaction test",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Now the output. Start with the only row that decides whether you have moderation.",
+        "The diagram confirms the setup: autonomy points at the arrow from leadership to performance.",
+        "In table one, read the interaction row, leadership times autonomy. b equals point one four zero, p equals point zero two three, and the confidence interval, point zero one nine to point two six zero, excludes zero. Autonomy moderates the effect. Positive means the more autonomy, the stronger leadership's effect.",
+        "The note under the table gives the effect size: the interaction adds R squared change of point zero one eight five, about one point eight five percent of the variance, F one, two forty-six, equals five point two zero."
+      ],
+      "chapter": "Read the interaction test"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · The centering mistake",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 900
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 1 · Simple moderation",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Leadership -0.1932"
+          },
+          {
+            "do": "click",
+            "text": "Mean-center variables that define products",
+            "after": 1800
+          },
+          {
+            "do": "highlight",
+            "text": "Leadership 0.3650"
+          },
+          {
+            "do": "highlight",
+            "text": "Leadership × Autonomy 0.1397"
+          }
+        ]
+      },
+      "say": [
+        "Here's the mistake students make most often with this table.",
+        "Look at leadership's own row: minus point one nine three, not significant. Many people write: leadership has no effect. Wrong. With a product term in the model, this is the effect of leadership when autonomy equals zero, and nobody in this sample has zero autonomy. The observed range is about one to seven.",
+        "Tick mean-center variables that define products.",
+        "Now leadership's coefficient is point three six five, p below point zero zero one: the effect of leadership at average autonomy. That's a number you can interpret.",
+        "And notice the interaction didn't change at all: still point one four zero, p equals point zero two three. Centering changes what the lower-order terms mean, never the moderation test."
+      ],
+      "chapter": "Common mistake: uncentered main effects"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 4 · Probe the interaction",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 900
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 1 · Simple moderation",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Mean-center variables that define products",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "2.989 0.2245"
+          },
+          {
+            "do": "highlight",
+            "text": "5.092 0.5183"
+          },
+          {
+            "do": "highlight",
+            "text": "2.6885 10.4"
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//*[normalize-space(text())='Conditional effect of Leadership across Autonomy']/ancestor::div[.//canvas or .//svg][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//*[normalize-space(text())='Interaction plot']/ancestor::div[.//canvas or .//svg][1]",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "A significant interaction tells you the effect changes. Probing tells you how.",
+        "Table two gives the conditional effects. At low autonomy, the sixteenth percentile, leadership's effect is point two two five, p equals point zero zero five.",
+        "At high autonomy, the eighty-fourth percentile, it more than doubles to point five one eight. The middle row, point three seven one, sits in between.",
+        "Table three is the Johnson-Neyman region. The effect changes significance at autonomy two point six nine. Above that value, eighty-nine point six percent of the sample, leadership significantly predicts performance. Below it, ten point four percent, it doesn't.",
+        "This plot shows the same thing: the effect of leadership rising across autonomy, with its confidence band crossing zero only at the low end.",
+        "And the interaction plot: three lines, one per autonomy level. The steeper the line, the stronger leadership works. Save PNG puts it straight into your thesis."
+      ],
+      "chapter": "Conditional effects and Johnson-Neyman"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 5 · The APA sentence",
+      "screen": {
+        "url": "https://freestatisticaltools.com/process-macro-online/",
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 900
+          },
+          {
+            "do": "select",
+            "label": "PROCESS model",
+            "value": "Model 1 · Simple moderation",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Mean-center variables that define products",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "adds 1.85% to the explained variance",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "The Leadership × Autonomy interaction was significant",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "Word report"
+          }
+        ]
+      },
+      "say": [
+        "Finally, the write-up.",
+        "The interpretation box explains the result in plain English: significant, adding one point eight five percent to the explained variance.",
+        "Below it, the APA-style sentence: the leadership by autonomy interaction was significant, R squared change point zero one eight, F one, two forty-six, equals five point two zero, p equals point zero two three. Click copy.",
+        "Copy table pastes each table into Word, and Word report downloads the whole analysis."
+      ],
+      "chapter": "Copy the APA sentence"
+    },
+    {
+      "type": "bullets",
+      "heading": "Effect size and what to report",
+      "items": [
+        "Interaction: b = 0.140, 95% CI [0.019, 0.260], p = .023",
+        "Effect size: ΔR² = .018 (1.85% extra variance)",
+        "Conditional effects: 0.225 → 0.371 → 0.518 (16th, 50th, 84th pct.)",
+        "Johnson-Neyman: significant above Autonomy = 2.69",
+        "Say it was mean-centered; add the interaction plot"
+      ],
+      "dur": 12,
+      "say": [
+        "So what goes in your results chapter?",
+        "The interaction coefficient with its confidence interval and p value.",
+        "Its effect size, R squared change. One point eight five percent sounds small, but interaction effects in field data usually are, so compare it with similar studies instead of fixed cut-offs.",
+        "The conditional effects at the three moderator values, rising from point two two five to point five one eight.",
+        "The Johnson-Neyman point, two point six nine.",
+        "And state that the variables were mean-centered, with the interaction plot as a figure."
+      ],
+      "chapter": "Effect size and what to report"
+    },
+    {
+      "type": "cta",
+      "title": "Run your own moderation",
+      "url": "freestatisticaltools.com/process-macro-online",
+      "subtitle": "Free · runs in your browser · no login · Next: Part 3, parallel mediation",
+      "dur": 6,
+      "say": [
+        "Run your own Model 1 at freestatisticaltools dot com. Next in the PROCESS series, part three: Model 4 with several mediators, parallel mediation.",
+        "If you'd rather have your whole thesis analysis done for you, that's on the site too. Subscribe for a new free statistics tutorial every day."
+      ],
+      "chapter": "Next: parallel mediation"
+    }
+  ]
+}
