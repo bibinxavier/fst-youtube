@@ -375,6 +375,20 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "standard",
+   "key": "Correlation Coefficient",
+   "tutorial": "G59AQdWd4Mo",
+   "short": "08Y9HmuNLaI",
+   "short_format": "mistake",
+   "publish_at": {
+    "tutorial": "2026-12-30T13:00:00Z",
+    "short": "2026-12-30T11:10:00Z"
+   },
+   "cover": "A (result card)",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:10Z"
   }
  ]
 }
