@@ -1,0 +1,134 @@
+{
+  "format": "short",
+  "seed": 31,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Significant Correlation? Check for a Third Variable #shorts",
+    "description": "Pearson correlation mistake: scan the correlation matrix for a third variable before you claim cause. A significant r between study hours and exam scores doesn't mean studying caused the scores; motivation is linked to both. Control it with partial correlation.\n\nFree correlation matrix tool, no SPSS: https://freestatisticaltools.com/correlation-calculator/\nPartial correlation: https://freestatisticaltools.com/partial-correlation-calculator/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/\n\n#statistics #correlation #research",
+    "tags": [
+      "pearson correlation",
+      "correlation vs causation",
+      "correlation matrix",
+      "third variable",
+      "partial correlation",
+      "statistics",
+      "research methods",
+      "spss alternative"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "pearson correlation",
+      "correlation matrix",
+      "third variable"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Stats mistake",
+      "title": "r = .36, p < .001. So studying works?",
+      "subtitle": "Not from a correlation alone.",
+      "dur": 3.5,
+      "say": [
+        "Study hours correlate with exam scores, p below point zero zero one. So studying causes higher scores?",
+        "Check the rest of the matrix first."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/correlation-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Exam_Score – Hours_Study 90",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Hours_Study – Motivation 90",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Exam_Score – Motivation 90",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Ninety students, real example data.",
+        "Exam score and study hours: r equals point three six. Significant.",
+        "But study hours and motivation: point six five, the strongest pair.",
+        "And motivation with exam score: point four zero. Motivated students may just study more and score higher."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The fix",
+      "items": [
+        "Correlation ≠ cause",
+        "Scan the matrix for a third variable",
+        "Control it → partial correlation",
+        "Write \"was associated with\", not \"increased\""
+      ],
+      "dur": 8,
+      "say": [
+        "So a correlation alone never proves cause.",
+        "Look for a third variable linked to both.",
+        "Control it with a partial correlation, free on the site.",
+        "And write was associated with, not increased."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build your matrix free",
+      "url": "freestatisticaltools.com/correlation-calculator",
+      "subtitle": "Pearson, Spearman, CIs and the APA line. No login.",
+      "dur": 5,
+      "say": [
+        "Build your matrix free at freestatisticaltools dot com. No login, data stays on your device.",
+        "Full tutorial linked below."
+      ]
+    }
+  ],
+  "thumbnail": {
+    "test": "Correlation",
+    "category": "Correlation and regression",
+    "hook": "THIRD VARIABLE?",
+    "number": "r = .65",
+    "number_label": "Study hours – Motivation",
+    "verdict": "p < .001",
+    "a": "STUDY HOURS",
+    "b": "MOTIVATION",
+    "groups": [
+      {
+        "name": "Study hours",
+        "mean": 0.362,
+        "ci": 0.181
+      },
+      {
+        "name": "Motivation",
+        "mean": 0.398,
+        "ci": 0.175
+      }
+    ]
+  }
+}

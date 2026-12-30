@@ -1,0 +1,313 @@
+{
+  "format": "tutorial",
+  "seed": 30,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "Pearson Correlation: Matrix, r, 95% CI and APA (Free)",
+    "description": "Pearson correlation coefficient with a correlation matrix and Spearman option, free: https://freestatisticaltools.com/correlation-calculator/ Load your variables, build the matrix with significance stars, read r, the 95% CI and p for every pair, and copy the APA sentence. No SPSS needed.\n\nIn this tutorial 90 students' exam scores, study hours, motivation and anxiety are correlated. You check the assumptions (linearity, outliers, normality, independent pairs), run the correlation matrix in your browser, read Table 1 and Table 2, judge the strength with r and r squared, switch to Spearman's rho when Pearson's assumptions fail, avoid the most common mistakes, and report the result in APA style.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/correlation-calculator/\nCheck normality first: https://freestatisticaltools.com/shapiro-wilk-test-calculator/\nControl for a third variable: https://freestatisticaltools.com/partial-correlation-calculator/\nPredict one variable from another: https://freestatisticaltools.com/linear-regression-calculator/\n\nChapters\n0:00 Are your variables related?\n\n#statistics #correlation #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "pearson correlation",
+      "correlation coefficient",
+      "correlation matrix",
+      "pearson r",
+      "spearman correlation",
+      "pearson vs spearman",
+      "correlation apa format",
+      "how to interpret correlation",
+      "r squared",
+      "spss alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "pearson correlation",
+      "correlation matrix",
+      "spearman"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "Correlation Coefficient",
+      "subtitle": "Pearson, Spearman and a full matrix, read and reported",
+      "dur": 5,
+      "say": [
+        "Your questionnaire has study hours, motivation, anxiety and exam scores, and chapter four needs a correlation table with stars, confidence intervals and an APA sentence.",
+        "By the end of this video you'll build that table for free, know what every number means, and know when Pearson is the wrong choice."
+      ],
+      "chapter": "Are your variables related?"
+    },
+    {
+      "type": "bullets",
+      "heading": "What a correlation coefficient tells you",
+      "items": [
+        "Strength and direction of a relationship: −1 to +1",
+        "Sign = direction · size = strength",
+        "Example: 90 students · exam score, study hours, motivation, anxiety",
+        "Want to predict one from the other? → regression"
+      ],
+      "dur": 12,
+      "say": [
+        "A correlation coefficient tells you how strongly two variables move together, on a scale from minus one to plus one.",
+        "The sign gives the direction: positive means both rise together, negative means one falls as the other rises. The size gives the strength.",
+        "Our example is a typical thesis data set: ninety students, with exam score, weekly study hours, motivation and test anxiety.",
+        "Correlation only describes a relationship. If you want to predict exam scores from study hours, that's regression, which is a different tool on the same site."
+      ],
+      "chapter": "What correlation is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "Pearson r: two continuous variables, LINEAR relationship",
+        "No extreme outliers → look at the scatter plot",
+        "Roughly normal → free Shapiro-Wilk tool",
+        "Independent pairs of observations",
+        "Fails? → Spearman ρ or Kendall τ-b (same tool)"
+      ],
+      "dur": 15,
+      "say": [
+        "Pearson's r has four assumptions.",
+        "Both variables are continuous, and the relationship is a straight line, not a curve.",
+        "There are no extreme outliers. The tool draws a scatter plot for you, and one stray point can create or destroy a correlation.",
+        "The variables are roughly normal. Check each one with the free Shapiro-Wilk tool on the same site.",
+        "And each pair of scores comes from a different person, independent of the others.",
+        "If your data are ordinal, like a single Likert item, or the plot is curved or has outliers, switch to Spearman's rho or Kendall's tau-b. It's one dropdown in the same tool."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load data, choose variables and coefficient",
+      "screen": {
+        "url": "https://freestatisticaltools.com/correlation-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "text": "4 selected",
+            "parent": 2
+          },
+          {
+            "do": "select",
+            "label": "Coefficient",
+            "value": "Pearson r"
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Here's the correlation calculator on freestatisticaltools dot com. It's free, runs in your browser, needs no login or sign-up, and your data never leaves your device.",
+        "Click load example data. For your own study, paste columns from Excel with the variable names in the first row, or upload a CSV file.",
+        "Now pick the variables. Click each chip you want in the matrix: here, study hours, anxiety, motivation and exam score. You need at least two.",
+        "Under coefficient, keep Pearson r for continuous, linear data.",
+        "Click run analysis."
+      ],
+      "chapter": "Run it free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Read the matrix and every pair",
+      "screen": {
+        "url": "https://freestatisticaltools.com/correlation-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "table:has-text('1. Exam_Score')"
+          },
+          {
+            "do": "highlight",
+            "text": "Exam_Score – Hours_Study 90"
+          },
+          {
+            "do": "highlight",
+            "text": "Exam_Score – Anxiety 90"
+          },
+          {
+            "do": "highlight",
+            "text": "Hours_Study – Anxiety 90"
+          },
+          {
+            "do": "highlight",
+            "text": "Hours_Study by Exam_Score",
+            "parent": 2,
+            "block": "center"
+          },
+          {
+            "do": "highlight",
+            "text": "were significantly correlated",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Table one is the matrix you paste into your thesis. Exam score correlates point three six with study hours and point four zero with motivation, and three stars mean p is below point zero zero one.",
+        "Table two gives the details for every pair. Exam score and study hours: ninety students, r equals point three six two, ninety-five percent confidence interval from point one six seven to point five two nine, p below point zero zero one. The tool labels it moderate.",
+        "Exam score and anxiety: r equals minus point three four eight. The minus sign means more anxious students tended to score lower.",
+        "Now study hours and anxiety: r equals point two zero one, but p is point zero five eight and the interval runs from just below zero to point three nine one. It crosses zero, so this one is not significant.",
+        "The scatter plot shows study hours against exam score. Look for a straight-line trend and for single points far from the cloud. Here the points follow the line without an obvious outlier driving it.",
+        "Finally, the interpretation in plain English, and the APA sentence: r of eighty-eight equals point three six, p below point zero zero one. Click copy."
+      ],
+      "chapter": "Interpret the output"
+    },
+    {
+      "type": "bullets",
+      "heading": "Effect size: r and r²",
+      "items": [
+        "|r| ≈ .10 small · .30 medium · .50 large",
+        "Exam score – study hours: r = .36 → medium",
+        "r² = .362² ≈ .13 → about 13% shared variance",
+        "Degrees of freedom = n − 2 = 88"
+      ],
+      "dur": 12,
+      "say": [
+        "r is already an effect size. Rough benchmarks: point one is small, point three medium, point five large.",
+        "So exam score and study hours, at point three six, is a medium relationship.",
+        "Square it to get r squared: point three six two squared is about point one three. The two variables share about thirteen percent of their variance, which leaves most of exam performance explained by other things.",
+        "And the number in brackets in the APA line is the degrees of freedom: the sample size minus two, so eighty-eight."
+      ],
+      "chapter": "Effect size and benchmarks"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · Assumptions doubtful? Switch to Spearman",
+      "screen": {
+        "url": "https://freestatisticaltools.com/correlation-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "select",
+            "label": "Coefficient",
+            "value": "Spearman ρ",
+            "after": 1800
+          },
+          {
+            "do": "highlight",
+            "text": "Exam_Score – Hours_Study 90"
+          },
+          {
+            "do": "highlight",
+            "text": "were significantly correlated",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "If your scatter plot is curved or your data are ranks, change the coefficient to Spearman rho. The results update automatically.",
+        "Exam score and study hours now give rho equals point three seven four, still moderate and significant. When Pearson and Spearman agree like this, your conclusion is robust.",
+        "The APA sentence switches to rho as well, so you report the coefficient you actually used."
+      ],
+      "chapter": "Pearson vs Spearman"
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistakes",
+      "items": [
+        "Reading correlation as causation",
+        "Pearson r on a clearly curved relationship",
+        "Never looking at the scatter plot",
+        "Pooling groups with different means (Simpson's paradox)"
+      ],
+      "dur": 12,
+      "say": [
+        "Four mistakes examiners pick up on.",
+        "Writing that study hours cause higher scores. Correlation never establishes cause; even the tool reminds you of that.",
+        "Using Pearson's r on a curved relationship. It only measures straight-line association.",
+        "Skipping the scatter plot. One outlier can move r a long way.",
+        "And pooling groups with very different averages into one correlation, which can create a relationship that doesn't exist inside any group."
+      ],
+      "chapter": "Common mistakes"
+    },
+    {
+      "type": "quote",
+      "heading": "How to report it (APA style)",
+      "dur": 9,
+      "text": "Exam scores were positively correlated with weekly study hours, r(88) = .36, 95% CI [.17, .53], p < .001, and negatively correlated with test anxiety, r(88) = −.35, 95% CI [−.52, −.15], p < .001.",
+      "caption": "All numbers from the tool's Table 2 and APA line",
+      "say": [
+        "Put it together like this.",
+        "The direction in words, then r with its degrees of freedom, the confidence interval and p. Add the matrix as a table, and say which coefficient you used."
+      ],
+      "chapter": "Report it in APA style"
+    },
+    {
+      "type": "cta",
+      "title": "Build your correlation matrix",
+      "url": "freestatisticaltools.com/correlation-calculator",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "say": [
+        "Run it on your own data at freestatisticaltools dot com. It's free, browser-based, no login.",
+        "And if you'd like your whole thesis analysis done for you, the link to the analysis service is in the description."
+      ],
+      "chapter": "Try it on your data"
+    }
+  ],
+  "thumbnail": {
+    "test": "Correlation Coefficient",
+    "category": "Correlation and regression",
+    "hook": "READ EVERY NUMBER",
+    "number": "r = .36",
+    "number_label": "95% CI [.17, .53]",
+    "verdict": "p < .001",
+    "a": "PEARSON",
+    "b": "SPEARMAN",
+    "groups": [
+      {
+        "name": "Study hours",
+        "mean": 0.362,
+        "ci": 0.181
+      },
+      {
+        "name": "Motivation",
+        "mean": 0.398,
+        "ci": 0.175
+      }
+    ]
+  }
+}

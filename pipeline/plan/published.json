@@ -350,7 +350,31 @@
    },
    "playlist": "PLJP7Y6sticOM",
    "cover": "C (conditional effects chart)",
-   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:10Z"
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:10Z",
+   "crossposted": [
+    {
+     "platform": "instagram",
+     "short": "18125874040991122",
+     "tutorial": "17989067831901039"
+    },
+    {
+     "platform": "facebook_page",
+     "short": "1017772344340986",
+     "tutorial": "1144620768579111"
+    },
+    {
+     "platform": "linkedin_page",
+     "skipped": "connection lacks organization posting permission (w_organization_social)"
+    },
+    {
+     "platform": "x",
+     "skipped": "not connected"
+    },
+    {
+     "platform": "threads",
+     "skipped": "not connected"
+    }
+   ]
   }
  ]
 }
