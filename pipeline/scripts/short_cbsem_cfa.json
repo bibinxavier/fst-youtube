@@ -1,0 +1,174 @@
+{
+  "format": "short",
+  "seed": 53,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "CFA Factor Loadings: Read the Right Column #shorts",
+    "description": "CFA factor loadings: read the standardized loading, not the estimate column. In CB-SEM the first item of each construct is fixed to 1, so report standardized λ (≥ 0.70 is good) and its square, the variance explained.\n\nFree CB-SEM tool (free, runs in your browser, no login): https://freestatisticaltools.com/cb-sem/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\n#cfa #sem #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "cfa factor loadings",
+      "confirmatory factor analysis",
+      "standardized loadings",
+      "cb-sem",
+      "structural equation modeling",
+      "factor loading interpretation",
+      "research methods",
+      "free statistics software"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "cfa factor loadings",
+      "standardized",
+      "cb-sem"
+    ]
+  },
+  "thumbnail": {
+    "test": "CFA loadings",
+    "category": "Structural equation modeling",
+    "hook": "READ THE RIGHT COLUMN",
+    "number": "λ = .850",
+    "number_label": "PE2 · standardized",
+    "verdict": "not 1.075",
+    "a": "ESTIMATE",
+    "b": "STANDARDIZED λ"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "CFA in 40 seconds",
+      "title": "Which loading do you report?",
+      "subtitle": "Most students read the wrong column.",
+      "dur": 3.5,
+      "say": [
+        "Two loadings per item in your CFA table. Only one goes in your thesis."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide",
+          "#card-loadings th:nth-child(1)",
+          "#card-loadings td:nth-child(1)",
+          "#card-loadings th:nth-child(4)",
+          "#card-loadings td:nth-child(4)",
+          "#card-loadings th:nth-child(5)",
+          "#card-loadings td:nth-child(5)",
+          "#card-loadings th:nth-child(6)",
+          "#card-loadings td:nth-child(6)"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "selector": "[data-delm]",
+            "after": 700
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 2500
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=measurement]",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "PE1 1.000",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "PE2 1.075",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "PE3 1.010",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "BI1 1.000",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "A free CB-SEM CFA on three hundred responses.",
+        "Item one: estimate one, fixed. That's only the scale setting. Skip that column.",
+        "Read standardized lambda. Item two loads point eight five zero; squared, the construct explains seventy two percent of it.",
+        "The weakest, item three, is point seven four two. Above point seven, so it's good.",
+        "The strongest is point nine one one. Report that range, all p below point zero zero one."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The rule",
+      "dur": 6,
+      "items": [
+        "Report Standardized λ, not Estimate",
+        "≥ 0.70 good · 0.50–0.70 check CR/AVE",
+        "< 0.50 → drop one item at a time, rerun"
+      ],
+      "say": [
+        "Between point five and point seven, check reliability. Below point five, drop one item at a time."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Try it free",
+      "url": "freestatisticaltools.com/cb-sem",
+      "subtitle": "Free · no login · runs in your browser",
+      "dur": 4,
+      "say": [
+        "Free, in your browser, no login, data stays on your device: freestatisticaltools dot com."
+      ]
+    }
+  ]
+}

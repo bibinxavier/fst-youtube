@@ -1,0 +1,598 @@
+{
+  "format": "tutorial",
+  "seed": 47,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "Confirmatory Factor Analysis: CB-SEM Part 1 | Free, No Login",
+    "description": "Confirmatory factor analysis (CFA) step by step in CB-SEM, free, with standardized loadings and maximum likelihood: https://freestatisticaltools.com/cb-sem/ Build the measurement model from your item names, run ML like AMOS or lavaan, read every loading and copy the methods paragraph.\n\nPart 1 of the CB-SEM Step by Step series. Using a technology acceptance survey (300 respondents, 20 items, 6 constructs), you check the data requirements and Mardia's multivariate normality, turn a structural model into a pure CFA, see why the model has 155 degrees of freedom, run maximum likelihood, read the factor loadings table (estimate, SE, z, p, standardized loading, R²), decide what to do with a weak item, avoid the most common reporting mistake and copy the drafted methods paragraph.\n\nFree CB-SEM software (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/cb-sem/\nTry it with sample data: https://freestatisticaltools.com/cb-sem/app/?sample=1\nNot sure of your factor structure yet? Run EFA first: https://freestatisticaltools.com/exploratory-factor-analysis/\nReverse-code or clean items first: https://freestatisticaltools.com/data-cleaning-tool/\n\nNext in the series: Part 2, reliability and validity (Cronbach's alpha, CR, AVE, MSV, HTMT, Fornell-Larcker).\n\nChapters\n\n#cfa #sem #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "confirmatory factor analysis",
+      "cfa",
+      "cb-sem",
+      "cfa tutorial",
+      "factor loadings",
+      "standardized loadings",
+      "structural equation modeling",
+      "amos alternative free",
+      "lavaan",
+      "measurement model",
+      "maximum likelihood",
+      "mardia multivariate normality",
+      "thesis data analysis",
+      "free statistics software"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "confirmatory factor analysis",
+      "cb-sem",
+      "standardized loadings"
+    ]
+  },
+  "thumbnail": {
+    "test": "CB-SEM Part 1: CFA",
+    "category": "Structural equation modeling",
+    "hook": "CFA WITHOUT AMOS",
+    "number": "λ = .742–.911",
+    "number_label": "20 CFA loadings",
+    "verdict": "all ≥ 0.70",
+    "a": "ESTIMATE",
+    "b": "STANDARDIZED λ",
+    "groups": [
+      {
+        "name": "PE3",
+        "mean": 0.742
+      },
+      {
+        "name": "EE3",
+        "mean": 0.768
+      },
+      {
+        "name": "SI1",
+        "mean": 0.82
+      },
+      {
+        "name": "BI1",
+        "mean": 0.911
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "CB-SEM series · Part 1",
+      "title": "Confirmatory Factor Analysis",
+      "subtitle": "Build it, run it, read every loading. Free, no login.",
+      "dur": 5,
+      "chapter": "Your CFA, without an AMOS licence",
+      "say": [
+        "Your reviewer wrote one line: run a confirmatory factor analysis before you test any hypotheses. And the AMOS licence is not in your budget.",
+        "This is part one of our CB-SEM step by step series. In the next few minutes you'll build a CFA from your item names, run it by maximum likelihood, and know exactly which loading goes in your thesis."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "What CFA does and when to use it",
+      "dur": 12,
+      "chapter": "What CFA is and when to use it",
+      "items": [
+        "Tests a factor structure you specify BEFORE seeing the data",
+        "Example: technology acceptance survey, 300 users, 20 items → 6 constructs",
+        "Structure unknown? → EFA first (explores) · CFA confirms",
+        "CB-SEM: confirm a theory, global fit (χ², CFI) · PLS-SEM: predict"
+      ],
+      "say": [
+        "Confirmatory factor analysis tests a measurement structure you decide in advance: which survey items measure which construct.",
+        "Our example is a technology acceptance survey based on the UTAUT model. Three hundred users answered twenty items meant to measure six constructs: performance expectancy, effort expectancy, social influence, trust, intention to use, and use behaviour.",
+        "If you don't know the structure yet, run exploratory factor analysis first. E F A explores; C F A confirms.",
+        "And CFA is covariance-based SEM. Choose it when you want to confirm a theory and report global model fit, like chi-square and C F I. If your goal is prediction, that's our PLS-SEM series."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and data checks",
+      "dur": 14,
+      "chapter": "Assumptions and data requirements",
+      "items": [
+        "One row per respondent · items share a prefix: PE1, PE2, PE3 …",
+        "At least 3 items per construct · N ≥ 200 is a common minimum",
+        "Multivariate normality for ML → Mardia's test (in the tool)",
+        "Missing data low · negatively worded items reverse-coded"
+      ],
+      "say": [
+        "Check four things before you run a CFA.",
+        "One. Layout. One row per respondent, one column per item, and item names that share a prefix, like P E one, P E two. That's how the tool builds constructs for you.",
+        "Two. Size. Give each construct at least three items, so it's identified, and aim for at least two hundred cases. We have three hundred.",
+        "Three. Maximum likelihood assumes multivariate normality. The tool runs Mardia's test for you. If kurtosis is a problem, the estimates stay usable, but treat chi-square and the standard errors with care.",
+        "Four. Keep missing data low, and reverse-code negatively worded items first, with the free data cleaning tool on the site."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load and screen the data",
+      "chapter": "Load and screen data free on freestatisticaltools.com",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "#dataSummary",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "EE4 300",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "Highlighted: |skewness|",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "#missingMode"
+          }
+        ]
+      },
+      "say": [
+        "Open freestatisticaltools dot com, C B dash S E M, and click try it with sample data. It's free, it runs in your browser, there's no login, and your data never leaves your device.",
+        "The sample loads: three hundred cases, twenty one numeric columns, zero missing cells. For your own study, drop a CSV or Excel file in the box on the left.",
+        "The descriptive statistics table screens every item. The most skewed one is effort expectancy item four, at minus point two seven.",
+        "Any item with absolute skewness above two, or excess kurtosis above seven, would be highlighted. None are.",
+        "If your file has gaps, choose here: remove incomplete cases, or replace with the item mean."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Build the measurement model",
+      "chapter": "Build the CFA model from your item names",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "selector": "[data-delm]",
+            "after": 700
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "[data-cc=PE]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "#pool",
+            "parent": 1,
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()='Paths (hypotheses)']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 900
+          },
+          {
+            "do": "highlight",
+            "text": "No paths: the model is a CFA.",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()='Covariances']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "#modelSummary",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Click build the model.",
+        "Each construct is a group of items. Performance expectancy, P E, holds items one to four. With your own file, click an item and the tool places it in a construct named after its prefix.",
+        "Age is not a survey item, so it stays unassigned. Keep demographics out of the measurement model.",
+        "The sample study also has hypothesis arrows and a moderation, for later parts of this series. A CFA has no arrows between constructs, so remove each one with its little x. I've removed all but the last one.",
+        "Remove it.",
+        "With no paths, the tool says it plainly: the model is a C F A.",
+        "You don't add covariances yourself. In a CFA every pair of constructs is allowed to correlate automatically.",
+        "The summary reads six constructs, zero paths, and one hundred fifty five degrees of freedom. Twenty items give two hundred ten variances and covariances; the model estimates fifty five parameters; two hundred ten minus fifty five is one hundred fifty five. Positive degrees of freedom means the model is identified."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · Run maximum likelihood",
+      "chapter": "Run maximum likelihood and check Mardia",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "selector": "[data-delm]",
+            "after": 700
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 800
+          }
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1300
+          },
+          {
+            "do": "highlight",
+            "selector": "#runCheck",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "#setScale"
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 2200
+          },
+          {
+            "do": "highlight",
+            "selector": "#runMsg",
+            "point": false
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=fit]",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "#card-mardia",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Step three, the estimation.",
+        "Click continue to run.",
+        "Check the summary before you run: three hundred cases, six constructs, twenty items, one hundred fifty five degrees of freedom.",
+        "Scale latent variables by fixing the first loading to one. That's the AMOS default, and it's why one item per construct will show no test. Fixing the variance to one gives the same standardized results.",
+        "Click run analysis.",
+        "It finished in a fraction of a second: C F I one point zero zero zero, R M S E A zero, S R M R point zero three two. This sample is simulated, so the fit is unusually perfect. Real survey data rarely gives exactly one. Part three explains every fit index.",
+        "Open model fit, and scroll to Mardia's test.",
+        "Multivariate kurtosis has a critical ratio of minus two point eight one. Above five would suggest non-normality, so maximum likelihood is fine here."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 4 · Read the factor loadings",
+      "chapter": "Interpret the factor loadings table",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "selector": "[data-delm]",
+            "after": 700
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 2500
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=measurement]",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "selector": "#card-loadings",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "PE PE1",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "PE PE2",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "PE PE3",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "BI BI1",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "selector": "#card-reliability",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Step four, the part your examiner reads. Open measurement.",
+        "The factor loadings table has one row per item.",
+        "P E one shows an estimate of one, marked fixed. That's the scaling we just chose, not a result. Its standardized loading is point seven eight three.",
+        "P E two: unstandardized estimate one point zero seven five, standard error point zero seven zero, z of fifteen point two six, p below point zero zero one. The standardized loading, point eight five zero, is the number you report. Its square, R squared point seven two three, says the construct explains seventy two percent of this item's variance.",
+        "The weakest item is P E three, at point seven four two. That's still above the point seven zero benchmark, so it stays.",
+        "The strongest is intention item one, at point nine one one. All twenty loadings range from point seven four two to point nine one one, and every one is significant at p below point zero zero one.",
+        "The next table already shows Cronbach's alpha, composite reliability and AVE. That's part two of the series."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Reading a standardized loading",
+      "dur": 12,
+      "chapter": "Loading benchmarks and weak items",
+      "items": [
+        "λ ≥ 0.70 → good (item shares ≥ 49% variance with its construct)",
+        "0.50–0.70 → keep if CR and AVE are adequate",
+        "< 0.50 → consider deleting, ONE item at a time, then rerun",
+        "Never delete an item only to improve fit · report every change"
+      ],
+      "say": [
+        "Here's how to judge a standardized loading.",
+        "Point seven zero or higher is good. Squared, that's about half the item's variance explained by its construct.",
+        "Between point five and point seven, keep the item if composite reliability and AVE are adequate.",
+        "Below point five, consider deleting it, but one item at a time, rerunning after each change, because every other loading moves.",
+        "And never delete an item only to improve fit. Report every change you make, with the reason."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistake",
+      "dur": 10,
+      "chapter": "Common mistake: reporting the wrong column",
+      "items": [
+        "✗ Reporting the Estimate column (1.000 'fixed', 1.075 …) as loadings",
+        "Unstandardized values depend on the item's scale",
+        "✓ Report Standardized λ (0.742–0.911) with p values"
+      ],
+      "say": [
+        "The most common mistake with this table: copying the estimate column into the thesis as the loadings.",
+        "Those are unstandardized. They depend on each item's scale, and the marker item is always exactly one, so they can't be compared with the point seven zero benchmark.",
+        "Report the standardized loading column instead: here from point seven four two to point nine one one, each with its p value."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 5 · Copy the methods paragraph",
+      "chapter": "Report it: methods paragraph and APA",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "selector": "[data-delm]",
+            "after": 700
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 600
+          },
+          {
+            "do": "click",
+            "selector": "#pathList [data-delp]",
+            "after": 800
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 2500
+          }
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "selector": "button[data-tab=export]",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "selector": "xpath=//h3[normalize-space()='Methods paragraph']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]",
+            "point": false
+          },
+          {
+            "do": "click",
+            "selector": "#btnCopyMethods",
+            "after": 900
+          }
+        ]
+      },
+      "say": [
+        "Now the write-up.",
+        "Open export and cite. Here you can save every table to Word or Excel, and even the lavaan syntax to reproduce the analysis in R.",
+        "The tool drafts your methods paragraph: confirmatory factor analysis, maximum likelihood, six constructs, twenty indicators, three hundred cases, Mardia's kurtosis, and the fit statistics with Hu and Bentler's criteria.",
+        "Click copy, paste it into your methods chapter, and check it against your own study."
+      ]
+    },
+    {
+      "type": "quote",
+      "heading": "How to report the CFA (APA style)",
+      "dur": 9,
+      "chapter": "APA sentence and what to report",
+      "text": "The six-factor CFA model fit the data well, χ²(155) = 153.73, p = .514, CFI = 1.000, TLI = 1.000, RMSEA = 0.000, 90% CI [0.000, 0.026], SRMR = 0.032. All standardized loadings were significant (p < .001) and ranged from 0.742 to 0.911.",
+      "caption": "Numbers from the tool's Model fit and Factor loadings tables",
+      "say": [
+        "In your results chapter, report the CFA in two sentences like this.",
+        "The fit statistics come straight from the model fit summary, and the range of standardized loadings from the loadings table. Add the full loadings table as a table in your thesis."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Run your CFA now",
+      "url": "freestatisticaltools.com/cb-sem",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "chapter": "Next: Part 2, reliability and validity",
+      "say": [
+        "Run your own CFA at freestatisticaltools dot com, slash C B dash S E M. Free, browser-based, no login.",
+        "Next is part two: reliability and validity, with alpha, composite reliability, AVE, MSV and HTMT. And if you need your thesis analysed, the link is in the description."
+      ]
+    }
+  ]
+}
