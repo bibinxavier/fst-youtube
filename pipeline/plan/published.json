@@ -413,6 +413,21 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "sem",
+   "key": "cbsem-cfa",
+   "tutorial": "Pw61v4V87OY",
+   "short": "SBIYH50r-Nw",
+   "short_format": "read",
+   "publish_at": {
+    "tutorial": "2026-12-31T13:00:00Z",
+    "short": "2026-12-31T11:10:00Z"
+   },
+   "playlist": "PLP4232AppwVE",
+   "cover": "A (result card)",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:10Z"
   }
  ]
 }
