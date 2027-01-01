@@ -1,0 +1,116 @@
+<div class="fst-tool"><span><span class="t-eyebrow">Free tool · runs in your browser</span><a class="t-name" href="https://freestatisticaltools.com/mann-whitney-u-test-calculator/" style="text-decoration:none;color:inherit">Mann-Whitney U Test Calculator</a><span class="t-desc">Medians, mean ranks, U, z, p-value, effect size r and a ready APA sentence.</span></span><a class="btn accent" href="https://freestatisticaltools.com/mann-whitney-u-test-calculator/" data-tool="mann-whitney-u-test-calculator">Open the tool →</a></div>
+
+<p>In this <strong>Mann-Whitney U test example</strong>, 30 students from a standard course and 30 from a workshop rate their satisfaction from 1 to 5. Workshop students gave clearly higher ratings: U = 160.5, z = −4.47, p &lt; .001, r = .58. Below you run the same test for free, trace U back to the raw ratings, and turn the output into one APA sentence. You will also see a second comparison where both medians are 3 and the test is still significant.</p>
+
+[fst_video id="UfDIaJvRSzQ" title="Mann-Whitney U Test: Run, Interpret and Report (Free)"]
+
+<div class="fst-takeaways"><b>Key takeaways</b><ul>
+<li>The test compares ranks, not means. Workshop has a mean rank of 40.15 and Control 20.85.</li>
+<li>The effect is large: r = .58. A random Workshop student outranks a random Control student about 82% of the time, counting ties as half.</li>
+<li>The sign of z only depends on which group you enter first. U, p and r stay the same.</li>
+<li>Control and Online have the same median (3.00) but still differ, p = .031. Look at mean ranks too.</li>
+<li>If your study has three groups, start with Kruskal-Wallis, not with three separate U tests.</li>
+</ul></div>
+
+<h2>The data: one rating, two groups</h2>
+<p>The calculator’s example file has 90 students in three groups of 30. We compare two of them, <strong>Control</strong> and <strong>Workshop</strong>, on a single question about satisfaction. This is how the ratings are spread:</p>
+<figure class="wp-block-table"><table><thead><tr><th>Group</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>Total</th></tr></thead><tbody>
+<tr><td>Control</td><td>3</td><td>10</td><td>14</td><td>3</td><td>0</td><td>30</td></tr>
+<tr><td>Workshop</td><td>0</td><td>2</td><td>10</td><td>11</td><td>7</td><td>30</td></tr>
+</tbody></table></figure>
+<p>You can already see the pattern. Nobody in Control gave a 5, and nobody in Workshop gave a 1. The test tells you whether a shift like this could easily be chance.</p>
+<p>This page follows one analysis from start to finish. For the theory, and for when to prefer this test over a t-test, read our <a href="https://freestatisticaltools.com/blog/mann-whitney-u-test/">guide to the Mann-Whitney U test</a>.</p>
+
+<h2>Does this data suit the test?</h2>
+<ul>
+<li><strong>Two independent groups: yes.</strong> Each student took one course only. If the same students had rated both courses, you would need the <a href="https://freestatisticaltools.com/wilcoxon-signed-rank-test-calculator/">Wilcoxon signed-rank test</a>.</li>
+<li><strong>An outcome that can be ranked: yes.</strong> A 1–5 rating is ordinal. A 4 is higher than a 3, even if the steps are not equal in size.</li>
+<li><strong>Similar shapes, if you want to talk about medians: reasonable here.</strong> The <a href="https://freestatisticaltools.com/box-plot-maker/">box plot maker</a> shows the middle half of Control between 2 and 3, and of Workshop between 3 and 4. Both boxes are 1 point wide, neither group has outliers, and Workshop simply sits higher.</li>
+</ul>
+<p>We also ran the <a href="https://freestatisticaltools.com/shapiro-wilk-test-calculator/">Shapiro-Wilk test</a> on each group. Both depart from normality: W = .865, p = .001 for Control and W = .873, p = .002 for Workshop. That is expected when answers can only take five values. The main reason for choosing a rank test is the ordinal rating itself, not this p-value.</p>
+
+<h2>Run the Mann-Whitney U test example yourself</h2>
+<ol>
+<li>Open the <a href="https://freestatisticaltools.com/mann-whitney-u-test-calculator/">free Mann-Whitney U calculator</a> and click <strong>Load example data</strong>. For your own study, paste columns from Excel with the variable names in the first row, or click <strong>Upload file</strong>. Use one row per person.</li>
+<li>Set <strong>Dependent variable</strong> to Satisfaction.</li>
+<li>Set <strong>Grouping variable</strong> to Group.</li>
+<li>Set <strong>Group 1</strong> to Control and <strong>Group 2</strong> to Workshop. You need this step whenever the grouping column has more than two values.</li>
+<li>Click <strong>Run analysis</strong>. After that, the results update each time you change an option.</li>
+</ol>
+
+<h2>Table 1: start with the ranks</h2>
+<figure class="wp-block-table"><table><thead><tr><th>Group</th><th>n</th><th>Median</th><th>Mean rank</th><th>Sum of ranks</th></tr></thead><tbody>
+<tr><td>Control</td><td>30</td><td>3.00</td><td>20.85</td><td>625.5</td></tr>
+<tr><td>Workshop</td><td>30</td><td>4.00</td><td>40.15</td><td>1204.5</td></tr>
+</tbody></table></figure>
+<p>The tool puts all 60 ratings in one line from lowest to highest and gives each a rank. Equal ratings share the average rank. If the groups did not differ, both mean ranks would be close to 30.5. Here they are almost 20 places apart, and the higher one belongs to Workshop. That is your direction.</p>
+
+<h2>Table 2: U, W, z, p and r</h2>
+<figure class="wp-block-table"><table><thead><tr><th>Mann-Whitney U</th><th>Wilcoxon W</th><th>z</th><th>p</th><th>Effect size r</th></tr></thead><tbody>
+<tr><td>160.5</td><td>625.5</td><td>−4.47</td><td>&lt; .001</td><td>.577</td></tr>
+</tbody></table></figure>
+<p><em>Note.</em> Asymptotic p with tie and continuity corrections.</p>
+<ul>
+<li><strong>U = 160.5</strong> is small. It can run from 0 to 900 (30 × 30 pairs), and 450 would mean no difference.</li>
+<li><strong>W = 625.5</strong> is the rank sum of the lower group. You saw it in Table 1. Most papers leave it out.</li>
+<li><strong>z = −4.47</strong> is U on a standard scale. It is negative because Control, the lower group, was entered first.</li>
+<li><strong>p &lt; .001</strong> means a gap this large would be very unlikely if the two courses were rated alike.</li>
+<li><strong>r = .577</strong> is the effect size. By the usual guideline (.10 small, .30 medium, .50 large), this is a large effect.</li>
+</ul>
+<p>The note under the table matters for ratings. With only five possible answers, many students are tied, so the tool uses the corrected z instead of an exact p-value. Small samples without ties get an exact p.</p>
+
+<h3>Check U by hand</h3>
+<p>You can rebuild U from the first table on this page. When all 60 ratings are ranked, every 1 gets rank 2, every 2 gets 9.5, every 3 gets 27.5 and every 4 gets 46.5. For Control:</p>
+<ul>
+<li>Rank sum = (3 × 2) + (10 × 9.5) + (14 × 27.5) + (3 × 46.5) = 625.5</li>
+<li>U = 625.5 − (30 × 31 ÷ 2) = 625.5 − 465 = <strong>160.5</strong></li>
+<li>r = 4.47 ÷ √60 = <strong>.577</strong></li>
+</ul>
+
+<h3>Say the effect in plain words</h3>
+<p>U has a second use. Divide it by the number of possible pairs: 160.5 ÷ 900 = .18. Turn it around and you get .82. Pick one student from each course at random, and the Workshop student has the higher rating about 82% of the time, with ties counted as half. Readers often understand this faster than r.</p>
+
+<h2>Write it up in APA style</h2>
+<div class="fst-report"><b>How to report it (APA 7)<button type="button" data-copy-report>Copy</button></b><div><p>A Mann-Whitney U test was used to compare satisfaction ratings in the two courses. Satisfaction was significantly higher in the Workshop group (Mdn = 4.00, n = 30) than in the Control group (Mdn = 3.00, n = 30), U = 160.5, z = −4.47, p &lt; .001, r = .58.</p></div></div>
+<p>The tool writes a similar sentence under <strong>Interpretation</strong>, with its own <strong>Copy</strong> button. Ours adds the direction (“higher in the Workshop group”) and rounds r to two decimals. This short video goes through the five parts the sentence needs:</p>
+
+[fst_video id="3chS_GSUFS8" title="Mann-Whitney U in APA Style: 5 Numbers" short="1"]
+
+<h2>Same medians, significant result: how?</h2>
+<p>Now change Group 2 to Online. The result surprises many people:</p>
+<figure class="wp-block-table"><table><thead><tr><th>Comparison</th><th>Medians</th><th>Mean ranks</th><th>U</th><th>z</th><th>p</th><th>r</th></tr></thead><tbody>
+<tr><td>Control vs Workshop</td><td>3.00 and 4.00</td><td>20.85 and 40.15</td><td>160.5</td><td>−4.47</td><td>&lt; .001</td><td>.577</td></tr>
+<tr><td>Control vs Online</td><td>3.00 and 3.00</td><td>25.88 and 35.12</td><td>311.5</td><td>−2.16</td><td>.031</td><td>.279</td></tr>
+<tr><td>Online vs Workshop</td><td>3.00 and 4.00</td><td>25.57 and 35.43</td><td>302.0</td><td>−2.28</td><td>.023</td><td>.294</td></tr>
+</tbody></table></figure>
+<p>Control and Online share a median of 3.00, yet p = .031. This is not an error. The median only looks at the middle student, while the test uses everyone. Online has 10 students who answered 4 or 5; Control has 3. On a five-point scale this happens often. When it does, report the mean ranks, because “Mdn = 3.00 and Mdn = 3.00” explains nothing.</p>
+
+<h2>If your study has three groups</h2>
+<p>We compared two courses to show the test. With all three courses in your research question, three separate U tests would raise the risk of a false positive. Run the <a href="https://freestatisticaltools.com/kruskal-wallis-test-calculator/">Kruskal-Wallis test</a> first. For this data it gives H(2) = 20.03, p &lt; .001, and its Dunn comparisons adjust for multiple testing:</p>
+<figure class="wp-block-table"><table><thead><tr><th>Comparison</th><th>p</th><th>Bonferroni-adjusted p</th></tr></thead><tbody>
+<tr><td>Control − Online</td><td>.031</td><td>.092</td></tr>
+<tr><td>Control − Workshop</td><td>&lt; .001</td><td>&lt; .001</td></tr>
+<tr><td>Online − Workshop</td><td>.021</td><td>.063</td></tr>
+</tbody></table></figure>
+<p>Only Control and Workshop still differ after the adjustment. The <a href="https://freestatisticaltools.com/blog/kruskal-wallis-test/">Kruskal-Wallis guide</a> shows how to report that result.</p>
+
+<h2>Would a t-test have said the same?</h2>
+<p>For this data, yes. The <a href="https://freestatisticaltools.com/independent-t-test-calculator/">independent t-test</a> gives t(58) = −5.41, p &lt; .001, with means of 2.57 and 3.77. Choose the test for your type of data before you see the results, and report that one. For a single rating item, many supervisors expect the rank test. For a scale score averaged from several items, a t-test is usually accepted. Our article on <a href="https://freestatisticaltools.com/blog/how-to-analyze-likert-scale-data/">analysing Likert scale data</a> explains the difference.</p>
+
+<h2>Mistakes to avoid</h2>
+<ul>
+<li><strong>Writing that the means differ.</strong> The test never uses the means. Write about ratings, ranks or, with similar shapes, medians.</li>
+<li><strong>Reading the minus sign as a bad result.</strong> Enter Workshop first and z becomes 4.47. Nothing else in Table 2 changes.</li>
+<li><strong>Reporting p without the direction.</strong> “There was a significant difference” leaves the reader asking which group was higher.</li>
+<li><strong>Claiming the workshop caused it.</strong> The test shows a difference between groups. Cause depends on how students were assigned to the courses.</li>
+</ul>
+
+<h2>Questions about this example</h2>
+<div class="fst-faq">
+<details><summary>What does a small U value mean?</summary><div class="a"><p>It means the two groups overlap little. U = 0 would mean every score in one group is below every score in the other. Half the number of pairs, here 450, would mean no difference at all.</p></div></details>
+<details><summary>Should I report the median or the mean rank?</summary><div class="a"><p>Report medians when the two groups have a similar shape and the medians differ, as with Control and Workshop. Report mean ranks when the shapes differ or the medians are equal, as with Control and Online.</p></div></details>
+<details><summary>Why does another program show a different U?</summary><div class="a"><p>There are two U values, and they add up to the number of pairs. Here they are 160.5 and 739.5. This tool reports the smaller one, while some programs report the one for the first group. The p-value should match if the same corrections are used.</p></div></details>
+<details><summary>Can the groups have different sizes?</summary><div class="a"><p>Yes. The ranking works the same way with unequal groups. Report n for each group so readers can judge the comparison.</p></div></details>
+</div>
+
+<aside class="fst-cta"><span class="eyebrow">Free · No sign-up · Private</span><h3>Try it with your own ratings</h3><p>Paste two columns, one with the group and one with the score, and get the ranks, U, z, p, r and an APA sentence. Want a second pair of eyes on your thesis results? <a href="https://freestatisticaltools.com/get-your-data-analysed/">Get your data analysed</a>.</p><a class="btn" href="https://freestatisticaltools.com/mann-whitney-u-test-calculator/">Open the Mann-Whitney U tool →</a></aside>
