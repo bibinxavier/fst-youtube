@@ -452,6 +452,20 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "standard",
+   "key": "Mann-Whitney U",
+   "tutorial": "UfDIaJvRSzQ",
+   "short": "3chS_GSUFS8",
+   "short_format": "apa",
+   "publish_at": {
+    "tutorial": "2027-01-01T13:00:00Z",
+    "short": "2027-01-01T11:07:00Z"
+   },
+   "cover": "A (result card)",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:07Z"
   }
  ]
 }
