@@ -1,0 +1,135 @@
+{
+  "format": "short",
+  "seed": 37,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "Mann-Whitney U in APA Style: 5 Numbers #shorts",
+    "description": "Mann-Whitney U test in APA style: report the two medians, U, z, p and effect size r. The free calculator writes the sentence for you, with every number filled in.\n\nFree Mann-Whitney U tool (free, runs in your browser, no login): https://freestatisticaltools.com/mann-whitney-u-test-calculator/\n\nFull step-by-step tutorial: TUTORIAL_LINK\n\n#statistics #nonparametric #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "mann whitney u test",
+      "mann whitney apa",
+      "apa style",
+      "nonparametric test",
+      "effect size r",
+      "statistics",
+      "research methods",
+      "spss alternative"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "mann-whitney u test",
+      "apa style",
+      "effect size"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "APA in 45 seconds",
+      "title": "Mann-Whitney U: what goes in the sentence?",
+      "subtitle": "Five numbers. Not the means.",
+      "dur": 3.5,
+      "say": [
+        "You ran a Mann-Whitney U test. Now, what goes in the APA sentence?",
+        "Five things, and the means aren't one of them."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/mann-whitney-u-test-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Control 30",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "160.5 625.5",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "A Mann-Whitney U test indicated",
+            "parent": 1,
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "Real example data: satisfaction ratings, Control versus Workshop.",
+        "One, the two medians from the ranks table: three and four.",
+        "Then U, one sixty point five. z, minus four point four seven. p below point zero zero one. And effect size r, point five eight.",
+        "The tool writes the full sentence for you. Click copy."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The APA recipe",
+      "items": [
+        "Direction in words",
+        "Mdn for each group",
+        "U, z, p",
+        "Effect size r (.1 / .3 / .5)"
+      ],
+      "dur": 8,
+      "say": [
+        "So: the direction in words.",
+        "The median for each group.",
+        "U, z and p.",
+        "And r, where point one is small, point three medium, point five large."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Get your APA line free",
+      "url": "freestatisticaltools.com/mann-whitney-u-test-calculator",
+      "subtitle": "Ranks, U, z, p, r and the sentence. No login.",
+      "dur": 5,
+      "say": [
+        "Free, no login, at freestatisticaltools dot com. Your data stays on your device.",
+        "Full tutorial linked below."
+      ]
+    }
+  ],
+  "thumbnail": {
+    "test": "Mann-Whitney U",
+    "category": "Nonparametric tests",
+    "hook": "APA IN 5 NUMBERS",
+    "number": "U = 160.5",
+    "number_label": "z = −4.47 · r = .58",
+    "verdict": "p < .001",
+    "a": "T-TEST",
+    "b": "MANN-WHITNEY",
+    "groups": [
+      {
+        "name": "Control",
+        "mean": 20.85,
+        "ci": 0
+      },
+      {
+        "name": "Workshop",
+        "mean": 40.15,
+        "ci": 0
+      }
+    ]
+  }
+}

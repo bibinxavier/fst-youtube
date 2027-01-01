@@ -1,0 +1,275 @@
+{
+  "format": "tutorial",
+  "seed": 36,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "Mann-Whitney U Test: Run, Interpret and Report (Free)",
+    "description": "Mann-Whitney U test, the nonparametric alternative to the independent t-test, free: https://freestatisticaltools.com/mann-whitney-u-test-calculator/ Compare two groups on Likert or skewed data, read the ranks table, U, z, p and effect size r, and copy the APA sentence. No SPSS needed.\n\nIn this tutorial 60 students rate their satisfaction on a 1 to 5 scale after a Control course or a Workshop. You learn when to choose Mann-Whitney over the t-test, check its assumptions, run it in your browser, read Table 1 (medians and mean ranks) and Table 2 (U, Wilcoxon W, z, p, r), judge the effect size, avoid the most common mistakes, and report the result in APA style.\n\nFree tool (runs in your browser, no login, data stays on your device): https://freestatisticaltools.com/mann-whitney-u-test-calculator/\nCheck normality first: https://freestatisticaltools.com/shapiro-wilk-test-calculator/\nCompare distribution shapes: https://freestatisticaltools.com/box-plot-maker/\nData normal? Use the t-test: https://freestatisticaltools.com/independent-t-test-calculator/\nPaired data: https://freestatisticaltools.com/wilcoxon-signed-rank-test-calculator/\nThree or more groups: https://freestatisticaltools.com/kruskal-wallis-test-calculator/\n\nChapters\n0:00 Likert data and two groups\n\n#statistics #nonparametric #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "mann whitney u test",
+      "mann-whitney u",
+      "nonparametric test",
+      "wilcoxon rank sum test",
+      "mann whitney u test interpretation",
+      "mann whitney apa",
+      "likert scale analysis",
+      "t-test alternative",
+      "effect size r",
+      "spss alternative",
+      "free statistics software",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "mann-whitney u test",
+      "nonparametric",
+      "t-test"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Free tool tutorial",
+      "title": "Mann-Whitney U Test",
+      "subtitle": "Two groups, Likert or skewed data, read and reported",
+      "dur": 5,
+      "say": [
+        "You compared two groups on a one-to-five satisfaction scale, ran a t-test, and your supervisor wrote: Likert data, use a nonparametric test.",
+        "In the next few minutes you'll run the Mann-Whitney U test for free, read every number it gives you, and write the APA sentence."
+      ],
+      "chapter": "Likert data and two groups"
+    },
+    {
+      "type": "bullets",
+      "heading": "What the Mann-Whitney U test does",
+      "items": [
+        "Compares two INDEPENDENT groups using ranks",
+        "Nonparametric alternative to the independent t-test",
+        "Example: satisfaction 1–5 · Control vs Workshop · 30 + 30 students",
+        "Normal, continuous data? → t-test has more power"
+      ],
+      "dur": 13,
+      "say": [
+        "The Mann-Whitney U test compares two independent groups. Instead of the raw scores, it ranks all the values together and asks whether one group tends to have higher ranks.",
+        "That makes it the nonparametric alternative to the independent samples t-test.",
+        "Our example: sixty students, thirty took a standard course and thirty a hands-on workshop, and each rated satisfaction from one to five.",
+        "Choose it for ordinal outcomes like Likert ratings, or clearly skewed data in small groups. If your outcome is continuous and roughly normal, the t-test is more powerful, so use that instead."
+      ],
+      "chapter": "What it is and when to use it"
+    },
+    {
+      "type": "bullets",
+      "heading": "Assumptions and how to check them",
+      "items": [
+        "Two independent groups (different people)",
+        "Ordinal or continuous outcome",
+        "Similar distribution shapes → free box plot maker",
+        "Normal? Check with free Shapiro-Wilk → maybe t-test",
+        "Paired → Wilcoxon signed-rank · 3+ groups → Kruskal-Wallis"
+      ],
+      "dur": 16,
+      "say": [
+        "Three assumptions.",
+        "First, two independent groups: each person is in only one group.",
+        "Second, the outcome is ordinal or continuous, so values can be ranked.",
+        "Third, if you want to talk about a difference in medians, both groups need a similar distribution shape. Compare them with the free box plot maker on the same site.",
+        "Not sure whether you even need a nonparametric test? Run the free Shapiro-Wilk test on each group. If both are normal and the outcome is continuous, go back to the t-test.",
+        "If the same people were measured twice, use the Wilcoxon signed-rank test instead, and for three or more groups use Kruskal-Wallis. Both are free on the site."
+      ],
+      "chapter": "Assumptions and how to check them"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load data, choose variables and groups",
+      "screen": {
+        "url": "https://freestatisticaltools.com/mann-whitney-u-test-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "select",
+            "label": "Dependent variable",
+            "value": "Satisfaction"
+          },
+          {
+            "do": "select",
+            "label": "Grouping variable",
+            "value": "Group · text"
+          },
+          {
+            "do": "select",
+            "label": "Group 2",
+            "value": "Workshop"
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "This is the Mann-Whitney U calculator on freestatisticaltools dot com. It's free, runs in your browser, needs no login or sign-up, and your data never leaves your device.",
+        "Click load example data. For your own study, paste columns from Excel with variable names in the first row, or upload a CSV or Excel file.",
+        "Choose the dependent variable: Satisfaction, the one-to-five rating.",
+        "The grouping variable is Group. It has three levels, so the test needs to know which two to compare.",
+        "Group one is Control, and group two is Workshop.",
+        "Click run analysis. After this, results update automatically whenever you change an option."
+      ],
+      "chapter": "Run it free on freestatisticaltools.com"
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Read ranks, U, z, p and r",
+      "screen": {
+        "url": "https://freestatisticaltools.com/mann-whitney-u-test-calculator/",
+        "hide": [
+          ".fst-promo-slide",
+          ".fst-promo-bar"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Load example data",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 1500
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "Control 30"
+          },
+          {
+            "do": "highlight",
+            "text": "Workshop 30"
+          },
+          {
+            "do": "highlight",
+            "text": "160.5 625.5"
+          },
+          {
+            "do": "highlight",
+            "text": "Medians by group",
+            "parent": 2,
+            "block": "center"
+          },
+          {
+            "do": "highlight",
+            "text": "Satisfaction was significantly lower",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "text": "A Mann-Whitney U test indicated",
+            "parent": 1
+          }
+        ]
+      },
+      "say": [
+        "Table one shows the ranks. Control: thirty students, median three, mean rank twenty point eight five.",
+        "Workshop: thirty students, median four, mean rank forty point one five. Workshop students sit much higher in the ranking.",
+        "Table two is the test. U equals one hundred sixty point five, Wilcoxon W is six twenty-five point five, z is minus four point four seven, p is below point zero zero one, and effect size r is point five seven seven. The note says p is asymptotic, with tie and continuity corrections, which is right for rating data full of ties.",
+        "The chart shows the two medians side by side, so you can see the direction at a glance.",
+        "The interpretation says it in plain English: satisfaction was significantly lower in Control than in Workshop, and the effect is strong.",
+        "And here is the APA sentence with the medians, U, z, p and r already filled in. Click copy and paste it into your results chapter."
+      ],
+      "chapter": "Interpret the output"
+    },
+    {
+      "type": "bullets",
+      "heading": "Effect size: r and probability of superiority",
+      "items": [
+        "r = |z| / √N = 4.47 / √60 = .577",
+        "Benchmarks: .10 small · .30 medium · .50 large",
+        "U / (n₁ × n₂) = 160.5 / 900 ≈ .18",
+        "→ ≈ 82% chance a Workshop student ranks higher"
+      ],
+      "dur": 13,
+      "say": [
+        "The effect size r is z divided by the square root of the total sample: four point four seven over the square root of sixty gives point five seven seven.",
+        "Benchmarks: point one is small, point three medium, point five large. So this is a large effect.",
+        "There's a friendlier way to say it. Divide U by the number of possible pairs, thirty times thirty: one sixty point five over nine hundred is about point one eight.",
+        "So a randomly chosen Workshop student rates the course higher than a randomly chosen Control student about eighty-two percent of the time, counting ties as half."
+      ],
+      "chapter": "Effect size and benchmarks"
+    },
+    {
+      "type": "bullets",
+      "heading": "Common mistakes",
+      "items": [
+        "Writing that it compares MEANS",
+        "Reporting means and SDs instead of medians",
+        "Using it for paired data",
+        "Choosing it only because n is small, when data are normal"
+      ],
+      "dur": 12,
+      "say": [
+        "Four mistakes examiners spot.",
+        "Writing that the test compares means. It compares ranks, and with similar shapes, medians.",
+        "Reporting means and standard deviations next to it. Report the medians from Table one.",
+        "Using it for before-and-after data from the same people. That's the Wilcoxon signed-rank test.",
+        "And picking it just because the sample is small, when the data are actually normal. Then the t-test is the stronger choice."
+      ],
+      "chapter": "Common mistakes"
+    },
+    {
+      "type": "quote",
+      "heading": "How to report it (APA style)",
+      "dur": 12,
+      "text": "Satisfaction was significantly higher in the Workshop group (Mdn = 4.00) than in the Control group (Mdn = 3.00), U = 160.5, z = −4.47, p < .001, r = .58.",
+      "caption": "All numbers from the tool's Tables 1 and 2",
+      "say": [
+        "Put it together like this.",
+        "Say the direction in words, give the median for each group, then U, z and p, and finish with the effect size r, rounded to two decimals.",
+        "That's everything a reviewer expects to see."
+      ],
+      "chapter": "Report it in APA style"
+    },
+    {
+      "type": "cta",
+      "title": "Run your Mann-Whitney U test",
+      "url": "freestatisticaltools.com/mann-whitney-u-test-calculator",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "say": [
+        "Try it on your own data at freestatisticaltools dot com. Free, browser-based, no login.",
+        "And if you want your whole thesis analysis done for you, the analysis service is linked in the description."
+      ],
+      "chapter": "Try it on your data"
+    }
+  ],
+  "thumbnail": {
+    "test": "Mann-Whitney U",
+    "category": "Nonparametric tests",
+    "hook": "NOT A T-TEST",
+    "number": "U = 160.5",
+    "number_label": "z = −4.47 · r = .58",
+    "verdict": "p < .001",
+    "a": "T-TEST",
+    "b": "MANN-WHITNEY",
+    "groups": [
+      {
+        "name": "Control",
+        "mean": 20.85,
+        "ci": 0
+      },
+      {
+        "name": "Workshop",
+        "mean": 40.15,
+        "ci": 0
+      }
+    ]
+  }
+}
