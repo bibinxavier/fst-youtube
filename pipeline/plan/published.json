@@ -465,7 +465,31 @@
     "short": "2027-01-01T11:07:00Z"
    },
    "cover": "A (result card)",
-   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:07Z"
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:07Z",
+   "crossposted": [
+    {
+     "platform": "instagram",
+     "short": "18381013243214835",
+     "tutorial": "18142411540740955"
+    },
+    {
+     "platform": "facebook_page",
+     "short": "1426876919350198",
+     "tutorial": "1482316644077175"
+    },
+    {
+     "platform": "linkedin_page",
+     "skipped": "connection lacks organization posting permission (w_organization_social)"
+    },
+    {
+     "platform": "x",
+     "skipped": "not connected"
+    },
+    {
+     "platform": "threads",
+     "skipped": "not connected"
+    }
+   ]
   }
  ]
 }
