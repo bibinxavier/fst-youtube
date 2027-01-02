@@ -490,6 +490,21 @@
      "skipped": "not connected"
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "deep",
+   "key": "deep-cbsem",
+   "tutorial": "FL8fD1wQSIs",
+   "short": "rmVToA_K5AE",
+   "short_format": "when",
+   "publish_at": {
+    "tutorial": "2027-01-02T13:00:00Z",
+    "short": "2027-01-02T11:06:00Z"
+   },
+   "playlist": "PLKnjtGSwZ24A",
+   "cover": "A (result card)",
+   "note": "YouTube API quota exhausted until 08:00Z reset; uploaded after reset, so the Short moved from 07:30Z to 11:06Z"
   }
  ]
 }
