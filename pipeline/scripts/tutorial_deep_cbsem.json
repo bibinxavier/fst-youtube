@@ -1,0 +1,945 @@
+{
+  "format": "tutorial",
+  "seed": 59,
+  "voice": "am_michael",
+  "youtube": {
+    "title": "CB-SEM Complete Tutorial: CFA to Write-Up (Free, No Login)",
+    "description": "CB-SEM tutorial, complete and free: run a full covariance-based structural equation model from CFA to write-up, with free CB-SEM software: https://freestatisticaltools.com/cb-sem/\n\nOne video, every step, on a real technology acceptance (UTAUT) example with 300 respondents, 20 items and 6 constructs: data screening, building the measurement and structural model, maximum likelihood estimation like AMOS and lavaan, model fit (chi-square, CFI, TLI, RMSEA with 90% CI, SRMR, GFI), Mardia's multivariate normality, standardized factor loadings, Cronbach's alpha, composite reliability, AVE, MSV, HTMT and Fornell-Larcker, modification indices, six hypothesis tests with R², mediation with Monte Carlo confidence intervals (Zhao, Lynch & Chen), latent moderation with simple slopes, the index of moderated mediation, the path diagram, the Word report and the methods paragraph. Every number shown comes from the tool's own output.\n\nFree CB-SEM software (runs in your browser, no login, your data stays on your device): https://freestatisticaltools.com/cb-sem/\nTry it with the sample data: https://freestatisticaltools.com/cb-sem/app/?sample=1\nReverse-code or clean your items first: https://freestatisticaltools.com/data-cleaning-tool/\nPrediction instead of theory testing? PLS-SEM: https://freestatisticaltools.com/pls-sem/\n\nThresholds used: loadings ≥ 0.70, alpha and CR ≥ 0.70, AVE ≥ 0.50 and > MSV, HTMT below 0.85, CFI and TLI ≥ .95, RMSEA ≤ .06 (90% CI upper ≤ .08), SRMR ≤ .08, MI ≥ 3.84, effects supported when the 95% CI excludes zero.\n\nWant it one step at a time? See the CB-SEM Step by Step playlist (Part 1: CFA).\n\nChapters\n\n#sem #cbsem #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "cb-sem tutorial",
+      "cb-sem",
+      "covariance based sem",
+      "structural equation modeling",
+      "sem tutorial",
+      "amos alternative free",
+      "lavaan",
+      "confirmatory factor analysis",
+      "model fit indices cfi rmsea",
+      "htmt discriminant validity",
+      "composite reliability and ave",
+      "modification indices",
+      "mediation analysis sem",
+      "moderation sem interaction",
+      "thesis data analysis"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "cb-sem tutorial",
+      "structural equation model",
+      "cfa"
+    ]
+  },
+  "thumbnail": {
+    "test": "CB-SEM Complete",
+    "category": "Structural equation modeling",
+    "hook": "NO AMOS NEEDED",
+    "number": "CFI = .992",
+    "number_label": "RMSEA .020 · 300 cases",
+    "verdict": "5 of 6 supported",
+    "a": "MEASUREMENT",
+    "b": "STRUCTURAL",
+    "groups": [
+      {
+        "name": "PE→BI",
+        "mean": 0.4
+      },
+      {
+        "name": "EE→BI",
+        "mean": 0.239
+      },
+      {
+        "name": "BI→UB",
+        "mean": 0.504
+      },
+      {
+        "name": "EE→UB",
+        "mean": 0.093
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "Complete tutorial · CB-SEM",
+      "title": "CB-SEM From CFA to Write-Up",
+      "subtitle": "Fit, hypotheses, mediation, moderation. Free, no login.",
+      "dur": 5,
+      "chapter": "Your full CB-SEM analysis, free",
+      "say": [
+        "Your committee wants covariance-based SEM: a measurement model with good fit, six hypotheses, a mediator and a moderator. And the AMOS licence quote just landed in your inbox.",
+        "In this one tutorial you'll run the whole analysis, from raw survey data to the methods paragraph, with real numbers at every step, and know exactly what to report and why."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "What CB-SEM does and when to use it",
+      "dur": 14,
+      "chapter": "What CB-SEM is and when to use it",
+      "items": [
+        "Measurement model (items → constructs) + structural model (hypotheses) in one",
+        "Example: technology acceptance survey · 300 users · 20 items · 6 constructs",
+        "H1–H4: PE, EE, SI, TR → intention (BI) · H5: BI → use (UB) · H6: EE → UB",
+        "CB-SEM: confirm a theory, global fit (χ², CFI, RMSEA) · PLS-SEM: prediction"
+      ],
+      "say": [
+        "Covariance-based SEM tests two things at once. The measurement model: do your survey items really measure the constructs they were written for? And the structural model: do the constructs relate the way your hypotheses say?",
+        "Our example is a technology acceptance study built on the UTAUT model. Three hundred users answered twenty items on a seven point scale, measuring six constructs: performance expectancy, effort expectancy, social influence, trust, intention to use, and use behaviour.",
+        "Four constructs predict intention, that's hypotheses one to four. Intention predicts use, hypothesis five. And effort expectancy also predicts use directly, hypothesis six. Trust is tested as a moderator, and intention as a mediator.",
+        "Choose CB-SEM when you're confirming an established theory and your examiner expects global model fit, like chi-square, C F I and R M S E A. If your goal is prediction or your model is exploratory, PLS-SEM is the better fit, and we have a complete tutorial for that too."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Before you start: assumptions and data",
+      "dur": 16,
+      "chapter": "Assumptions and data requirements",
+      "items": [
+        "One row per respondent · items share a prefix: PE1, PE2, PE3 …",
+        "≥ 3 items per construct · N ≥ 200 (more for complex models)",
+        "Multivariate normality for ML → Mardia's test (in the tool)",
+        "Little missing data · reverse-code negative items first",
+        "Theory first: every path and covariance needs a reason"
+      ],
+      "say": [
+        "Five checks before you run anything.",
+        "One. Layout. One row per respondent, one column per item, and item names that share a prefix, like P E one, P E two. The tool uses the prefix to build your constructs.",
+        "Two. Size. At least three items per construct, and a common minimum of two hundred cases. Bigger models with interactions need more, and the tool will warn you, as you'll see.",
+        "Three. Maximum likelihood assumes multivariate normality. The tool runs Mardia's test automatically. If it fails, the estimates stay usable, but use the Bollen-Stine bootstrap on the advanced tab for the chi-square.",
+        "Four. Keep missing data low, and reverse-code negatively worded items first, with the free data cleaning tool on the site.",
+        "Five. CB-SEM is confirmatory. Every arrow you draw needs a reason from theory, written down before you look at the results."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 1 · Load and screen the data",
+      "chapter": "Step 1: Load and screen the data",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#dataSummary"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "EE4 300"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "Highlighted: |skewness|"
+          },
+          {
+            "do": "highlight",
+            "point": true,
+            "selector": "#missingMode"
+          }
+        ]
+      },
+      "say": [
+        "Go to freestatisticaltools dot com, C B dash S E M, and click try it with sample data. It's free, it runs in your browser, there's no login, and your data never leaves your device.",
+        "The sample file loads: three hundred rows, twenty one numeric columns, zero missing cells. For your own study, drop a CSV or Excel file in the box on the left.",
+        "The descriptive statistics screen every item. Means sit around four point six on the seven point scale, and the most skewed item, effort expectancy four, is only minus point two seven.",
+        "The rule of thumb: absolute skewness above two, or excess kurtosis above seven, gets highlighted. Nothing is highlighted here, so no item is a problem.",
+        "If your file has gaps, choose how to handle them here: remove incomplete cases, or replace with the item mean."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 2 · Build the model",
+      "chapter": "Step 2: Build the measurement and structural model",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "[data-cc=PE]"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#pool",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "xpath=//h3[normalize-space()='Paths (hypotheses)']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "xpath=//h3[normalize-space()='Moderation']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "xpath=//h3[normalize-space()='Mediation']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#modelSummary"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Click build the model.",
+        "Each construct is a box of items. Performance expectancy holds P E one to four. With your own file, click an item and the tool places it in a construct named after its prefix.",
+        "Age isn't a survey item, so it stays unassigned. Keep demographics out of the measurement model.",
+        "The hypotheses are the arrows. Pick a cause and an effect and click add. Here are all six, H one to H six, exactly as in our theory.",
+        "Moderation has its own box. Trust is set to moderate the path from performance expectancy to intention. The tool builds the latent interaction term for you.",
+        "You never add mediation by hand. The tool finds every indirect route in your arrows, here four routes through intention, and tests each one automatically.",
+        "The summary line reads: six constructs, six paths, one moderation, four mediation routes, and two hundred thirteen degrees of freedom. Positive degrees of freedom means the model is identified and can be tested."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The two-step approach",
+      "dur": 11,
+      "chapter": "Measurement first, structure second",
+      "items": [
+        "Step 1: measurement model → loadings, reliability, validity, fit",
+        "Step 2: structural model → paths, R², mediation, moderation",
+        "Pure CFA: delete the arrows → the tool runs a CFA (Part 1 of the series)",
+        "Fix measurement problems BEFORE you interpret any hypothesis"
+      ],
+      "say": [
+        "One rule shapes the rest of this video: measurement first, structure second. It's called the two-step approach, from Anderson and Gerbing.",
+        "First you prove the items measure your constructs: loadings, reliability, validity.",
+        "Only then do you read the hypotheses.",
+        "If you want the measurement model on its own, delete the arrows and the tool runs a pure confirmatory factor analysis. That's part one of our CB-SEM series. Here we'll read both stages from one run."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 3 · Run maximum likelihood",
+      "chapter": "Step 3: Run maximum likelihood",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1300
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#runCheck"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "There are fewer than five cases per free parameter"
+          },
+          {
+            "do": "highlight",
+            "point": true,
+            "selector": "#setScale"
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 2500
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#runMsg"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          }
+        ]
+      },
+      "say": [
+        "Step three, estimation.",
+        "Click continue to run.",
+        "Check the summary before you run: three hundred cases, six constructs, twenty items, two hundred thirteen degrees of freedom.",
+        "And read the warning. The model has sixty three free parameters, so there are fewer than five cases per parameter. It's a caution, not an error. Mention it as a limitation, or collect more data if you can.",
+        "Scale each latent variable by fixing its first loading to one. That's the AMOS default. Fixing the variance to one gives the same standardized results.",
+        "Click run analysis.",
+        "It finished in under a second, using maximum likelihood, as in AMOS and lavaan. C F I point nine nine two, R M S E A point zero two zero, S R M R point zero four zero. The tool already says: model fit is good. Let's check that properly."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 4 · Model fit",
+      "chapter": "Step 4: Model fit: chi-square, CFI, TLI, RMSEA, SRMR",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "χ² 239.807"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "CFI 0.992"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "RMSEA 0.020"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "SRMR 0.040"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "GFI 0.937"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-mardia"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-resid"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=fit]",
+            "after": 1800
+          }
+        ]
+      },
+      "say": [
+        "Step four. Open model fit.",
+        "Chi-square is two hundred thirty nine point eight one with two hundred thirteen degrees of freedom, p equals point one zero zero. Not significant, which is what you want: the model reproduces the data. With large samples, chi-square is almost always significant, so never judge fit on it alone.",
+        "C F I is point nine nine two and T L I point nine nine one. Both should be at least point nine five for good fit, or point nine zero for acceptable.",
+        "R M S E A is point zero two zero, with a ninety percent interval up to point zero three three. Good fit is point zero six or lower, and the upper bound should stay below point zero eight.",
+        "S R M R is point zero four zero, well below the point zero eight cut-off.",
+        "G F I is point nine three seven, marked acceptable. Many journals no longer ask for it, because it depends on sample size.",
+        "Below is Mardia's test. Multivariate kurtosis has a critical ratio of minus two point eight one. Only values above five suggest a problem, so maximum likelihood is fine.",
+        "And the largest residual correlations show which item pairs the model reproduces worst. One pair, effort expectancy three with use three, reaches point one zero zero, right at the threshold. We'll meet it again in the modification indices."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 5 · Factor loadings",
+      "chapter": "Step 5: Factor loadings",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-loadings"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "PE PE1"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "PE PE2"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "PE PE3"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "BI BI1"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=measurement]",
+            "after": 1800
+          }
+        ]
+      },
+      "say": [
+        "Step five, the measurement model. Open measurement.",
+        "The factor loadings table has one row per item.",
+        "P E one has an estimate of one, marked fixed. That's the scaling we chose, not a result, so it has no test. Its standardized loading is point seven eight two.",
+        "P E two: estimate one point zero eight two, z of fifteen point three two, p below point zero zero one. The number you report is the standardized loading, point eight five four. Squared, the construct explains seventy three percent of this item.",
+        "The weakest item in the whole model is P E three, at point seven four one. Still above the point seven zero benchmark, so it stays.",
+        "The strongest is intention item one, at point nine zero nine. All twenty loadings run from point seven four one to point nine zero nine, and every tested one is significant at p below point zero zero one."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 6 · Reliability and validity",
+      "chapter": "Step 6: Reliability, AVE, MSV and HTMT",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-reliability"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "PE 4 0.874"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "BI 3 0.907"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-htmt"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "UB 0.269"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-fl"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=measurement]",
+            "after": 1800
+          }
+        ]
+      },
+      "say": [
+        "Step six, reliability and validity.",
+        "This table gives, for each construct, Cronbach's alpha, composite reliability, average variance extracted, its square root, and M S V, the maximum shared variance.",
+        "Performance expectancy: alpha point eight seven four, composite reliability point eight seven five, AVE point six three eight. Reliability should be at least point seven, and AVE at least point five, which means the items share more variance with their construct than with error. That's convergent validity.",
+        "Intention is the most reliable: alpha and composite reliability both point nine zero seven, AVE point seven six five. And in the last column, AVE is larger than M S V for every construct. That's the first sign of discriminant validity.",
+        "Now HTMT, the heterotrait monotrait ratio. It asks whether two constructs are really distinct. Every value should be below point eight five, or point nine zero for conceptually similar constructs.",
+        "The highest here is intention with use, at point five four four. Far below point eight five, so discriminant validity holds.",
+        "Fornell-Larcker is the older check: the square root of AVE on the diagonal must beat every correlation in its row and column. It does. Report HTMT first; reviewers now expect it."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Measurement: the thresholds",
+      "dur": 10,
+      "chapter": "Measurement thresholds and the column mistake",
+      "items": [
+        "Standardized λ ≥ 0.70 · 0.50–0.70 keep if CR & AVE OK",
+        "α and CR ≥ 0.70 · AVE ≥ 0.50 · AVE > MSV",
+        "HTMT < 0.85 (0.90 similar constructs)",
+        "✗ Reporting the Estimate column as loadings → ✓ Standardized λ"
+      ],
+      "say": [
+        "To summarise the measurement checks.",
+        "Standardized loadings at least point seven zero. Between point five and point seven, keep the item if reliability and AVE are fine. Drop weak items one at a time and rerun.",
+        "Alpha and composite reliability at least point seven. AVE at least point five, and bigger than M S V.",
+        "HTMT below point eight five.",
+        "And the most common mistake: copying the estimate column into the thesis as the loadings. Those are unstandardized, and the marker item is always exactly one. Report standardized lambda."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 7 · Modification indices",
+      "chapter": "Step 7: Modification indices",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-mi"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "EE3 ~~ UB3"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "PE =~ SI3"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "SI1 ~~ SI2"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=modind]",
+            "after": 1800
+          }
+        ]
+      },
+      "say": [
+        "Step seven, modification indices. Open the tab.",
+        "Each row says how much chi-square would drop if you freed one fixed parameter. Only values of three point eight four or more are shown, that's p below point zero five with one degree of freedom.",
+        "The largest, six point nine five, is a residual covariance between effort expectancy three and use three, two items from different constructs. That's the same pair we saw in the residuals. With no theoretical reason for them to share error, leave it alone.",
+        "Cross-loadings like S I three on performance expectancy, six point four two, would break the clean factor structure. Don't free those either.",
+        "The most defensible kind is within one construct, like S I one with S I two, if the two items have very similar wording. But our fit is already good, so the right decision here is: change nothing. If you do add one, add one at a time, rerun, and report it with the reason."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Modification indices: the rules",
+      "dur": 9,
+      "chapter": "When to accept a modification",
+      "items": [
+        "Only with a theoretical or wording reason",
+        "Same-construct residuals are most defensible",
+        "Never cross-loadings or paths just to raise fit",
+        "One change at a time · report every change"
+      ],
+      "say": [
+        "The rules for modifications, because reviewers look for this.",
+        "Free a parameter only with a reason you could defend in a viva, like two items with almost identical wording.",
+        "Never add cross-loadings or new paths just to push the fit up. That turns a confirmatory test into a fishing trip.",
+        "And one change at a time, reported in your methods."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 8 · Structural model",
+      "chapter": "Step 8: Structural model: hypotheses and R²",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-paths"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "H1 PE → BI"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "H5 BI → UB"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "H6 EE → UB"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-r2"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=structural]",
+            "after": 1800
+          }
+        ]
+      },
+      "say": [
+        "Step eight. The measurement model passed, so now, and only now, we read the hypotheses. Open structural.",
+        "The path table gives each hypothesis with its unstandardized estimate, standard error, z, p, confidence interval, standardized beta, and a decision.",
+        "H one, performance expectancy to intention: beta point four zero zero, z six point six six, p below point zero zero one, interval point three four eight to point six three seven. Supported, and the strongest predictor of intention.",
+        "H five, intention to use: beta point five zero four, p below point zero zero one. Supported. H two, three and four are supported too, with betas from point one seven eight to point two three nine.",
+        "H six, effort expectancy directly to use: beta point zero nine three, p point one five six, and the interval crosses zero. Not supported. Keep it in the model and report it honestly; a non-significant path is still a finding.",
+        "R squared: the predictors explain fifty point six percent of the variance in intention, moderate, and thirty point two percent of use, weak. What counts as high depends on your field, so compare with similar studies."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 9 · Mediation",
+      "chapter": "Step 9: Mediation with Monte Carlo intervals",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-totals"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "EE → UB 0.092"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-indirect"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "PE → BI → UB 0.208"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=mediation]",
+            "after": 1800
+          }
+        ]
+      },
+      "say": [
+        "Step nine, mediation. Open the mediation tab.",
+        "The first table gives the direct, total indirect and total effect for every predictor of use.",
+        "Look at effort expectancy. Its direct effect on use, point zero nine two, isn't significant. But its indirect effect through intention is point one one eight, and the interval excludes zero. The tool classifies this as indirect-only, full mediation, following Zhao, Lynch and Chen. Effort expectancy affects use entirely through intention.",
+        "The second table tests each indirect route on its own, with delta-method and Monte Carlo intervals, from ten thousand draws. Report the Monte Carlo interval; it's more accurate than the Sobel test.",
+        "The strongest route: performance expectancy to intention to use, indirect effect point two zero eight, p below point zero zero one, Monte Carlo interval point one three one to point two nine four. It excludes zero, so intention mediates this effect."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 10 · Moderation",
+      "chapter": "Step 10: Moderation and moderated mediation",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "#card-interaction"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "TR Low (−1 SD) 0.176"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "TR High (+1 SD) 0.809"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "xpath=//h3[normalize-space()='Simple slope plot: PE → BI by TR']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]"
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "Index of moderated mediation 0.126"
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=moderation]",
+            "after": 1800
+          }
+        ]
+      },
+      "say": [
+        "Step ten, moderation. Open the moderation tab.",
+        "The interaction of performance expectancy and trust on intention has an estimate of point two nine nine, standardized beta point two six one, z four point zero eight, p below point zero zero one. Significant moderation. The tool built the latent interaction with double mean centred product indicators, so you don't have to.",
+        "A significant interaction always needs simple slopes. When trust is low, one standard deviation below the mean, the effect of performance expectancy is point one seven six, with p point zero seven nine. Not significant.",
+        "When trust is high, the slope jumps to point eight zero nine, p below point zero zero one. In words: usefulness only drives intention when users trust the system.",
+        "The simple slope plot shows it: the high trust line is much steeper. Save it as an SVG or PNG for your thesis.",
+        "And because intention is also a mediator, the tool reports moderated mediation. The index is point one two six, with an interval from point zero six two to point two zero zero. It excludes zero, so the indirect effect of performance expectancy on use depends on trust."
+      ]
+    },
+    {
+      "type": "screen",
+      "chip": "Step 11 · Diagram and export",
+      "chapter": "Step 11: Path diagram, Word report and methods paragraph",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "point": true,
+            "selector": "#btnSvg"
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=export]",
+            "after": 1500
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "text": "Word report",
+            "parent": 1
+          },
+          {
+            "do": "highlight",
+            "point": false,
+            "selector": "xpath=//h3[normalize-space()='Methods paragraph']/ancestor::div[contains(concat(' ',@class,' '),' card ')][1]"
+          },
+          {
+            "do": "click",
+            "selector": "#btnCopyMethods",
+            "after": 900
+          }
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=diagram]",
+            "after": 1800
+          }
+        ]
+      },
+      "say": [
+        "Step eleven, the write-up. The diagram tab draws your model with standardized estimates and stars. Solid arrows are significant, the dashed one isn't.",
+        "Save it as a vector SVG for the journal, or a three hundred d p i PNG for your thesis.",
+        "Then open export and cite.",
+        "Every table can go to Word, Excel, LaTeX or CSV, and the lavaan syntax reproduces the analysis in R.",
+        "The tool drafts your methods paragraph: maximum likelihood, the scaling, Mardia's test, fit with Hu and Bentler's criteria, validity checks, the latent interaction method, and Monte Carlo mediation.",
+        "Click copy, paste it into your methods chapter, and edit it to match your study."
+      ]
+    },
+    {
+      "type": "quote",
+      "heading": "How to report the results (APA style)",
+      "dur": 12,
+      "chapter": "How to write up the results",
+      "text": "The structural model fit the data well, χ²(213) = 239.81, p = .100, CFI = .992, TLI = .991, RMSEA = .020, 90% CI [.000, .033], SRMR = .040. Performance expectancy positively predicted behavioural intention (β = .40, p < .001), supporting H1. Trust moderated this effect (β = .26, p < .001).",
+      "caption": "Numbers from the tool's Model fit, Structural and Moderation tables",
+      "say": [
+        "In your results chapter, start with fit, then each hypothesis.",
+        "The structural model fit the data well: chi-square two hundred thirty nine point eight one on two hundred thirteen degrees of freedom, p point one zero zero, C F I point nine nine two, T L I point nine nine one, R M S E A point zero two zero, S R M R point zero four zero.",
+        "Then one sentence per hypothesis with beta and p, and for mediation and moderation the effect with its confidence interval. Put the full loadings, validity and path tables in your appendix or tables section."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Five common mistakes",
+      "dur": 13,
+      "chapter": "Five common mistakes",
+      "items": [
+        "✗ Reading paths before checking measurement",
+        "✗ Judging fit on χ² alone (or on GFI)",
+        "✗ Freeing modification indices to chase fit",
+        "✗ Sobel or Baron & Kenny → Monte Carlo CI of the indirect effect",
+        "✗ Significant interaction, no simple slopes"
+      ],
+      "say": [
+        "Five mistakes that get CB-SEM papers sent back.",
+        "One. Interpreting hypotheses before the measurement model passes. Loadings, reliability and HTMT come first.",
+        "Two. Judging fit on chi-square alone, or leaning on G F I. Report C F I, T L I, R M S E A with its interval, and S R M R.",
+        "Three. Freeing modification indices until the fit looks good. Every change needs a reason and a line in your methods.",
+        "Four. Testing mediation with Sobel or the Baron and Kenny steps. Use the Monte Carlo interval of the indirect effect.",
+        "Five. Reporting a significant interaction without simple slopes. Here the effect only exists when trust is high, and that's the real finding."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Recap: the thresholds",
+      "dur": 12,
+      "chapter": "Recap: every threshold in one place",
+      "items": [
+        "Loadings ≥ 0.70 · α and CR ≥ 0.70 · AVE ≥ 0.50 · AVE > MSV",
+        "HTMT < 0.85 (0.90 similar constructs)",
+        "CFI, TLI ≥ .95 · RMSEA ≤ .06 (CI upper ≤ .08) · SRMR ≤ .08",
+        "MI ≥ 3.84 shown · free only with theory, one at a time",
+        "Path, indirect, interaction: supported when the 95% CI excludes 0"
+      ],
+      "say": [
+        "Every threshold from this tutorial in one place. Pause and screenshot it.",
+        "Loadings at least point seven zero. Alpha and composite reliability at least point seven. AVE at least point five, and bigger than M S V.",
+        "HTMT below point eight five.",
+        "C F I and T L I at least point nine five, R M S E A at most point zero six, S R M R at most point zero eight.",
+        "Modification indices only with theory, one at a time.",
+        "And a path, an indirect effect or an interaction is supported when its ninety five percent interval excludes zero."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Run your own CB-SEM now",
+      "url": "freestatisticaltools.com/cb-sem",
+      "subtitle": "Free · runs in your browser · no login · your data stays on your device",
+      "dur": 6,
+      "chapter": "Run it on your own data",
+      "say": [
+        "Run your own model at freestatisticaltools dot com, slash C B dash S E M. Free, browser-based, no login.",
+        "Want each step in more depth? The CB-SEM step by step series takes one stage per episode, next with reliability and validity. And if you'd like an expert to analyse your thesis data, the link is in the description."
+      ]
+    }
+  ]
+}

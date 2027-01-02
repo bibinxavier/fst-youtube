@@ -1,0 +1,132 @@
+{
+  "format": "short",
+  "seed": 61,
+  "voice": "am_michael",
+  "cover_image": "out/thumbs_short/thumb_S_short_vertical.jpg",
+  "youtube": {
+    "title": "CB-SEM or PLS-SEM? One Question Decides #shorts",
+    "description": "CB-SEM or PLS-SEM? Ask one question: are you confirming a theory or predicting an outcome? CB-SEM confirms a theory and reports global model fit (chi-square, CFI, RMSEA, SRMR); PLS-SEM focuses on prediction and explained variance.\n\nFree CB-SEM tool (free, runs in your browser, no login): https://freestatisticaltools.com/cb-sem/\nFree PLS-SEM tool: https://freestatisticaltools.com/pls-sem/\n\nFull CB-SEM tutorial, every step: TUTORIAL_LINK\n\n#sem #cbsem #research\n\nNeed your thesis or paper analysed? https://freestatisticaltools.com/",
+    "tags": [
+      "cb-sem vs pls-sem",
+      "cb-sem",
+      "pls-sem",
+      "structural equation modeling",
+      "covariance based sem",
+      "model fit cfi rmsea",
+      "research methods",
+      "free statistics software"
+    ],
+    "categoryId": "27",
+    "keywords": [
+      "cb-sem",
+      "pls-sem",
+      "theory"
+    ]
+  },
+  "thumbnail": {
+    "test": "CB-SEM vs PLS-SEM",
+    "category": "Structural equation modeling",
+    "hook": "ONE QUESTION DECIDES",
+    "number": "CFI = .992",
+    "number_label": "CB-SEM global fit",
+    "verdict": "good fit",
+    "a": "CB-SEM",
+    "b": "PLS-SEM"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "SEM in 45 seconds",
+      "title": "CB-SEM or PLS-SEM?",
+      "subtitle": "One question decides.",
+      "dur": 3.5,
+      "say": [
+        "CB-SEM or PLS-SEM? Your supervisor will ask why you chose one. Here's the one question that decides."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Ask: confirm or predict?",
+      "dur": 8,
+      "items": [
+        "Confirm an established theory → CB-SEM",
+        "Predict an outcome, explore a model → PLS-SEM",
+        "CB-SEM: global fit · N ≥ 200"
+      ],
+      "say": [
+        "Are you confirming an established theory, or predicting an outcome?",
+        "Confirming, with a solid theory and a decent sample, means CB-SEM. Predicting, or an exploratory model, means PLS-SEM."
+      ]
+    },
+    {
+      "type": "screen",
+      "screen": {
+        "url": "https://freestatisticaltools.com/cb-sem/app/?sample=1",
+        "hide": [
+          ".fst-promo-slide"
+        ],
+        "pre": [
+          {
+            "do": "click",
+            "text": "Build the model →",
+            "after": 1500
+          },
+          {
+            "do": "click",
+            "text": "Continue to Run →",
+            "after": 1200
+          },
+          {
+            "do": "click",
+            "text": "Run analysis",
+            "after": 3000
+          },
+          {
+            "do": "click",
+            "selector": "button[data-tab=fit]",
+            "after": 1800
+          }
+        ],
+        "steps": [
+          {
+            "do": "highlight",
+            "text": "χ² 239.807",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "CFI 0.992",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "RMSEA 0.020",
+            "point": false
+          },
+          {
+            "do": "highlight",
+            "text": "SRMR 0.040",
+            "point": false
+          }
+        ]
+      },
+      "say": [
+        "What CB-SEM gives you is global fit. Free tool, three hundred responses.",
+        "Chi-square: is the whole model consistent with the data? Here p is point one zero zero, so yes.",
+        "C F I point nine nine two, above point nine five.",
+        "R M S E A point zero two zero.",
+        "S R M R point zero four zero. Good fit. That's the evidence a theory-testing paper needs."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Try it free",
+      "url": "freestatisticaltools.com/cb-sem",
+      "subtitle": "Free · no login · runs in your browser",
+      "dur": 4,
+      "say": [
+        "Free, in your browser, no login, data stays on your device: freestatisticaltools dot com."
+      ]
+    }
+  ]
+}
